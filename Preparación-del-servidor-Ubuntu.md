@@ -1,6 +1,13 @@
 # Preparación del servidor Ubuntu
 
-## 1. Instalación de Java
+## 1. Actualización de Ubuntu
+
+```
+sudo apt-get update
+sudo apt-get --assume-yes upgrade
+```
+
+## 2. Instalación de Java
 
 `sudo apt-get install default-jdk default-jre`
 
@@ -11,6 +18,25 @@ Verificación:
 En Ubuntu 18.04 se debería visualizar lo siguiente:
 
 `java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64`
+
+## 3. Instalación de Maven
+
+`sudo apt-get --assume-yes install maven`
+
+Verificación:
+
+`mvn -version`
+
+En Ubuntu 18.04 se debería visualizar lo siguiente:
+
+```
+Apache Maven 3.5.2
+Maven home: /usr/share/maven
+Java version: 1.8.0_191, vendor: Oracle Corporation
+Java home: /usr/lib/jvm/java-8-openjdk-amd64/jre
+Default locale: es_PE, platform encoding: UTF-8
+OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
+```
 
 ***
 
