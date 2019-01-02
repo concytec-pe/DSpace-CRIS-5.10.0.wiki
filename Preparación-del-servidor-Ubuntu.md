@@ -38,6 +38,38 @@ Default locale: es_PE, platform encoding: UTF-8
 OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 ```
 
+## 4. Instalación y configuración de Tomcat
+
+`sudo apt-get --assume-yes install tomcat7`
+
+**TODO: Falta añadir verificación y configuración según http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/Prepare_Ubuntu/S05/Ubuntu-14.04
+* Allow Tomcat to listen on ports "80" and "443"
+* Setup Tomcat admin users
+* Java environment settings for Tomcat webapp server
+* Setup Tomcat server permissions
+* Setup user permissions
+* Restart the Tomcat server
+* Post Tomcat installation checks
+
+## 5. Instalación de Postgres
+
+`sudo apt-get --assume-yes install postgresql postgresql-contrib libpg-java`
+
+**TODO: Falta completar según http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/Prepare_Ubuntu/S06/Ubuntu-14.04
+
+## 6. Instalación de servidor Postfix
+
+**TODO: Falta completar según http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/Prepare_Ubuntu/S07
+
+## 7. Configuración de variables de entorno
+
+**TODO: Falta completar según http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/Prepare_Ubuntu/S08
+
+## 8. Verificación de la instalación
+
+**TODO: Falta completar según http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/Prepare_Ubuntu/S09
+
+
 ***
 
 Documentación basada en:
