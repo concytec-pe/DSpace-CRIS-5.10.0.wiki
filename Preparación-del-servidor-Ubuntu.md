@@ -1,5 +1,3 @@
-# Preparación del servidor Ubuntu
-
 ## 1. Actualización de Ubuntu
 
 ```
