@@ -15,6 +15,6 @@ Antes de restaurar los archivos, se debe verificar que se haya añadido los meta
 * degree.discipline 
 * degree.program 
 
-Luego se debe copiar la carpeta `/home/dspace/backup_rep_concytec_5.2/AIP/` al servidor de destino y se realiza la restauración con el comando:
+Luego se debe copiar la carpeta `/home/dspace/backup_rep_concytec_5.2/AIP/` al servidor de destino y se realiza la restauración con el siguiente comando:
 
 `/dspace/bin/dspace packager -r -a -f -t AIP -e arivero@concytec.gob.pe -i CONCYTEC/0 -o skipIfParentMissing=true /home/dspace/backup_rep_concytec_5.2/AIP/repo-concytec-aip.zip`
