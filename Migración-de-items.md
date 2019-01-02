@@ -19,6 +19,6 @@ mets.dspaceAIP.ingest.crosswalk.DSPACE-ROLES = NIL
 
 Luego se debe copiar la carpeta `/home/dspace/backup_rep_concytec_5.2/AIP/` al servidor de destino y se realiza la restauración con el comando:
 
-``
+`/dspace/bin/dspace packager -r -a -t AIP -e arivero@concytec.gob.pe -p CONCYTEC/0 /home/dspace/backup_rep_concytec_5.2/AIP/repo-concytec-aip.zip`
 
 Una vez terminado, quitar los cambios temporales que se añadió arriba en el archivo `$DSPACE/config/dspace.cfg`.
