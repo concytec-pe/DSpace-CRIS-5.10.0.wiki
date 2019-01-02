@@ -8,6 +8,14 @@ La exportación se puede realizar, en el servidor de origen, con el comando:
 
 ## Restauración
 
+Antes de restaurar los archivos, se debe verificar que se haya añadido los metadatos adicionales configurados en el servidor de origen. En nuestro caso, hizo falta añadir el esquema `thesis` con los siguientes metadatos: (ver instrucciones en el punto 2.4. del [Manual de Instalación](https://sites.google.com/a/concytec.gob.pe/alicia/implementacion-de-repositorios/instalacion-y-configuracion-de-repositorios/dspace))
+* degree.name 
+* degree.grantor 
+* degree.level
+* degree.discipline 
+* degree.program 
+
+
 Para evitar el bug [DS-1105](https://jira.duraspace.org/browse/DS-1105), añadir temporalmente los siguientes cambios en el archivo `$DSPACE/config/dspace.cfg`:
 
 ```
