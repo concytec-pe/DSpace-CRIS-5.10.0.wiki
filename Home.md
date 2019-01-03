@@ -7,4 +7,3 @@
 3. [Migración de items](Migración-de-items)
 
 
-4. [Añadir entidad Events](Añadir entidad Events)
