@@ -1,32 +1,32 @@
-Gestionar lengüetas (tab)
-Crear nuevo tab:
+##Gestionar lengüetas (tab)
+#Crear nuevo tab:
 1.- Ingresar a la entidad 
 2.- Ingresar a la configuración de diseño (vista de edición)
 3.- Crear nuevo tab “Create new Tab”
 4.- Ingrese el nombre corto, titulo, prioridad, visibilidad e icono  
 
-Modificar tab:
+#Modificar tab:
 1.- Ingresar a la entidad 
 2.- Ingresar a la vista pública “Layout configuration (Public view)”
 3.- Ingresar al tab que desea editar 
 4.- Puede modificar: el nombre corto, titulo, prioridad, visibilidad e icono
 
-Gestionar cajas (boxes)
-Crear nueva caja:
+##Gestionar cajas (boxes)
+#Crear nueva caja:
 1.- Ingresar a la entidad 
 2.- Ingresar a la vista pública “Layout configuration (Public view)”
 3.- Ingresar al tab
 4.- Seleccione “crear nueva caja (box)”
 5.- Ingresar el nombre corto, titulo, orden de prioridad, mostrar contraído (solo se aplica a la pantalla) mostrar ayuda, visibilidad, ayuda externa 
 
-Modificar la caja:
+#Modificar la caja:
 1.- Ingresar a la entidad 
 2.- Ingresar a la vista pública “Layout configuration (Public view)”
 3.- Ingresar al tab
 4.- Ingresar a la caja 
 5.- Modificar el nombre corto, titulo, orden de prioridad, mostrar contraído (solo se aplica a la pantalla) mostrar ayuda, visibilidad, ayuda externa
 
-Gestionar los campos disponibles: 
+##Gestionar los campos disponibles: 
 1.- Ingresar a la entidad 
 2.- Ingresar a la vista pública “Layout configuration (Public view)”
 2.- Ingresar al tab requerido 
@@ -34,7 +34,7 @@ Gestionar los campos disponibles:
 4.- Seleccionamos “construir nueva definición de campos de propiedad”
 5.- Crear los campos según requerimientos
 
-Tipos de campos: 
+#Tipos de campos: 
 Se puede crear los siguientes campos
 -	Fecha 
 -	Texto
