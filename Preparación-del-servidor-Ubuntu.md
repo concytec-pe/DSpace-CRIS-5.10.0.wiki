@@ -73,4 +73,6 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 Documentación basada en:
 * [SUNScholar DSpace Wiki](http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/Prepare_Ubuntu)
 * [Guia de instalação DSpace-CRIS](https://www.researchgate.net/profile/Milton_Shintaku/publication/311572543_Guia_de_instalacao_DSpace-CRIS/links/584dfca408aecb6bd8c9b9b1/Guia-de-instalacao-DSpace-CRIS.pdf)
+* [DSpace-CRIS Installation (Official)](https://wiki.duraspace.org/display/DSPACECRIS/Installation)
+* [Installing DSpace - DSpace 5.x Documentation](https://wiki.duraspace.org/display/DSDOC5x/Installing+DSpace)
 
