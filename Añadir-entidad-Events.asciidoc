@@ -1,0 +1,26 @@
+Habilitar Entidad Eventos
+
+1.- Ingresar al sistema CRIS
+2.- En la parte superior derecha ingresar a “Administrar”
+3.- En la parte superior izquierda Ingresar a CRIS Módulos 
+4.- Seleccionar Otras entidades CRIS (Manage other CRIS entities)
+5.- Ingresar a la entidad eventos (events)
+6.- Ingresar modo diseño de configuración (vista de edición) (Layout configuration (Edit view)) 
+7.- Editar la opción detalle (Edit Details)
+8.- Habilitar la visibilidad Solo propietario y administrador de RP (Only RP owner and Admin)
+
+Añadir campos: nombre corto y país 
+
+1.- Ingresar a la entidad eventos
+2.- Ingresar al tab detalle
+3.- Ingresar a la caja 
+4.- Ingresar a la configuración de diseño (vista de edición)
+
+3.- Seleccionamos “construir nueva definición de campos de propiedad”
+4.- Crear text field para “nombre corto”
+5.- Ingresamos los campos y guardamos
+
+6.- Seleccionamos “construir nueva definición de campos de propiedad”
+7.- Crear “Check-Radio-Dropdown field”
+8.- Ingresamos los campos y el código en las opciones de “Configuración String” guardamos
+
