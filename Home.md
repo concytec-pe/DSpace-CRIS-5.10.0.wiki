@@ -5,5 +5,6 @@
 1. [Preparación del servidor Ubuntu](Preparación-del-servidor-Ubuntu)
 2. [Instalación de DSpace](Instalación-de-DSpace)
 3. [Migración de items](Migración-de-items)
+4. [Configuración de entidades CRIS](Configuración de entidades CRIS)
 
 
