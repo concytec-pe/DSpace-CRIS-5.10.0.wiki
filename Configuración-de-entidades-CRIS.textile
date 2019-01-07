@@ -53,8 +53,9 @@ Se puede crear los siguientes campos
 -	Nuevo grupo de personas
 -	Nuevo persona
 
-* Publicaciones:
-Para mostrar en el UI principal campos como ID Scopus (dc.identifier.scopus(link)), otros autores ( dc.contributor.authors, dc.contributor.other) se debe añadir el metadato en el despliegue de items
+* Configuración por archivo de configración
+* Publicaciones: 
+Para mostrar en el UI principal campos como ID Scopus (dc.identifier.scopus(link)), otros autores ( dc.contributor.authors, dc.contributor.other) se debe añadir el metadato en el despliegue de items en el archivo dspace.cdg ubicado en /[dspace-base]/config/
 
 <pre><code>webui.itemdisplay.simple = dc.title, dc.title.alternative, dc.contributor.author(itemcrisref), \
                             dc.subject(nobreakline), dc.date.issued(date), dc.publisher, \
