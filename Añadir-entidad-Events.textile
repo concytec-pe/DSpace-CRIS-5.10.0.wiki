@@ -1,4 +1,3 @@
-
 # Habilitar Entidad Eventos:
  Ingresar al sistema CRIS
  En la parte superior derecha ingresar a “Administrar”
@@ -22,10 +21,10 @@
  Ingresamos los campos y el código en las opciones de “Configuración String” guardamos
 
 *  Configuración de opciones en menú superior 
-   En el archivo cris.cfg ubicado en /dspacecris-base/config/modules agregar la entidad eventos
+   En el archivo cris.cfg ubicado en /[dspacecris-base]/config/modules/ agregar la entidad eventos
 <pre><code> navbar.cris-entities=publications,researcherprofiles,orgunits,fundings,events</code></pre>
 
-* En el archivo cris-processor.xml ubicado en /dspacecris-base/config/Spring/cris agregar en nombre del buscador eventsnombrecorto para la entidad events 
+* En el archivo cris-processor.xml ubicado en /[dspacecris-base]/config/Spring/cris/ agregar en nombre del buscador eventsnombrecorto para la entidad events 
 
 <pre><code><entry key="events">
  	<list>
@@ -39,7 +38,7 @@
 
 * Filtros de búsqueda 
 * Navegación completa de un solo nivel
- <pre><code>webui.browse.index.[ítem_correlativo] = nombre_expresado:nombre_de_la_entidad: nombrecortodel_indice</code></pre>
+ <pre><code>webui.browse.index.[ítem_correlativo] = nombre_expresado:nombre_de_la_entidad:nombrecortodel_indice</code></pre>
  Agregar la navegación
 <pre><code>webui.browse.index.11 = eventsnombrecorto:crisevents:eventsnombrecorto</code></pre>
 
