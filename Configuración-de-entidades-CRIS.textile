@@ -52,4 +52,42 @@ Se puede crear los siguientes campos
 -	Nuevo grupo de personas
 -	Nuevo persona
 
+* Publicaciones:
+Para mostrar en el UI principal campos como ID Scopus (dc.identifier.scopus(link)), otros autores ( dc.contributor.authors, dc.contributor.other) se debe añadir el metadato en el despliegue de items
+
+<pre><code>webui.itemdisplay.simple = dc.title, dc.title.alternative, dc.contributor.author(itemcrisref), \
+                            dc.subject(nobreakline), dc.date.issued(date), dc.publisher, \
+                            dc.identifier.citation, dc.relation(itemcrisref), \
+			    dc.relation.publication(itemref), dc.relation.dataset(itemref),\
+                            dc.relation.ispartof(itemcrisref), dc.relation.ispartofseries,\
+                            dc.relation.conference(itemcrisref), dc.description.abstract, dc.description, \
+                            dc.identifier.govdoc, dc.identifier.uri(link), \
+                            dc.identifier.isbn, dc.identifier.issn, \
+                            dc.identifier.ismn, dc.identifier, dc.identifier.doi(doi), dc.rights, dc.identifier.scopus(link), dc.contributor.authors, dc.contributor.other
+                            
+webui.itemdisplay.default = dc.title, dc.title.alternative, dc.contributor.author(itemcrisref), \
+                            dc.subject(nobreakline), dc.date.issued(date), dc.publisher, \
+                            dc.identifier.citation, dc.relation(itemcrisref), \
+							dc.relation.publication(itemref), dc.relation.dataset(itemref),\
+                            dc.relation.ispartof(itemcrisref), dc.relation.ispartofseries,\
+                            dc.relation.conference(itemcrisref), dc.description.abstract, dc.description, \
+                            dc.identifier.govdoc, dc.identifier.uri(link), \
+                            dc.identifier.isbn, dc.identifier.issn, \
+                            dc.identifier.ismn, dc.identifier, dc.identifier.doi(doi), dc.rights, dc.identifier.scopus(link), dc.contributor.authors, dc.contributor.other
+</code></pre>
+
+Para vincular a enlaces como 
+<pre><code>#webui.resolver.1.urn = doi
+#webui.resolver.1.baseurl = http://dx.doi.org/
+#webui.resolver.2.urn = hdl
+#webui.resolver.2.baseurl = http://hdl.handle.net/
+#webui.resolver.3.urn = scopus
+#webui.resolver.3.baseurl = http://
+#webui.resolver.3.urn = scopus
+#webui.resolver.3.baseurl = http://
+</code></pre>
+
+
+
+
 
