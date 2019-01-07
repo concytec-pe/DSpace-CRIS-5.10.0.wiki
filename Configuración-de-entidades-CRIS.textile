@@ -1,3 +1,5 @@
+##Configuración vía UI:   
+
 ##Gestionar lengüetas (tab)
 #Crear nuevo tab:
 1.- Ingresar a la entidad 
@@ -49,3 +51,5 @@ Se puede crear los siguientes campos
 -	Clasificación de árbol
 -	Nuevo grupo de personas
 -	Nuevo persona
+
+
