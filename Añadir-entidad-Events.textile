@@ -50,13 +50,13 @@
 
 * Configuración definida para una entidad específica (crisrp, elemento, etc.) se puede realizar una búsqueda específica utilizando la siguiente configuración
 <pre><code>webui.itemlist.browse.[nombre_expresado].columns = [nombre_de_la_entidad].[campo1],[nombre_de_la_entidad].nombrecortodel_indice (cristitle),[nombre_de_la_entidad].[campo3]</code></pre>
-
+Agregar búsqueda especifica 
 <pre><code>webui.itemlist.browse.eventsnombrecorto.columns = crisevents.eventslocation,crisevents.eventsnombrecorto(cristitle),crisevents.eventsname</code></pre>
 
 * Aplicar filtros a los índices de navegación:
 <pre><code>browse.solr.bi_[entidad].filter = search.resourcetype:[id_tipo_definición]</code></pre>
+Agregar código de la entidad 
 <pre><code>browse.solr.bi_crisevents.filter = search.resourcetype:1002</code></pre>
-
 
 <pre><code>browse.[entidad].sort-options = [ítem_correlativo]</code></pre>
 <pre><code>browse.crisevents.sort-options = 8</code></pre>
