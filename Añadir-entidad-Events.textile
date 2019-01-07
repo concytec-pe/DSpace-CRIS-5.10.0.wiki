@@ -22,7 +22,20 @@
  Ingresamos los campos y el código en las opciones de “Configuración String” guardamos
 
 *  Configuración de opciones en menú superior 
-   En el archivo cris.cfg ubicado en /dspacecris-base/config/modules agregar la entidad events
+   En el archivo cris.cfg ubicado en /dspacecris-base/config/modules agregar la entidad eventos
 <pre><code> navbar.cris-entities=publications,researcherprofiles,orgunits,fundings,events</code></pre>
+
+* En el archivo cris-processor.xml ubicado en /dspacecris-base/config/Spring/cris agregar en nombre del buscador eventsnombrecorto para la entidad events 
+
+<pre><code><entry key="events">
+ 	<list>
+		<bean class="org.dspace.app.webui.cris.components.BrowseProcessor">
+			<property name="browseNames">
+	<list>						        <value>eventsnombrecorto</value>
+</list>  					</property>
+	</bean>
+</list>
+</entry></code></pre>
+
 
 
