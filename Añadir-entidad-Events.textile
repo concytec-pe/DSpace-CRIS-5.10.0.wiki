@@ -1,16 +1,16 @@
 
 # Habilitar Entidad Eve*# ntos:
-1.1.- Ingresar al sistema CRIS
-1.2.- En la parte superior derecha ingresar a “Administrar”
-1.3.- En la parte superior izquierda Ingresar a CRIS Módulos 
-1.4.- Seleccionar Otras entidades CRIS (Manage other CRIS entities)
-1.5.- Ingresar a la entidad eventos (events)
-1.6.- Ingresar modo diseño de configuración (vista de edición) (Layout configuration (Edit view)) 
-1.7.- Editar la opción detalle (Edit Details)
-1.8.- Habilitar la visibilidad Solo propietario y administrador de RP (Only RP owner and Admin)
+* Ingresar al sistema CRIS
+*  En la parte superior derecha ingresar a “Administrar”
+*  En la parte superior izquierda Ingresar a CRIS Módulos 
+*  Seleccionar Otras entidades CRIS (Manage other CRIS entities)
+*  Ingresar a la entidad eventos (events)
+*  Ingresar modo diseño de configuración (vista de edición) (Layout configuration (Edit view)) 
+*  Editar la opción detalle (Edit Details)
+*   Habilitar la visibilidad Solo propietario y administrador de RP (Only RP owner and Admin)
 
  2.-Añadir campos: nombre corto y país 
- # 2.1.- Ingresar a la entidad eventos
+ 2.1.- Ingresar a la entidad eventos
  2.2.- Ingresar al tab detalle
  2.3.- Ingresar a la caja 
  2.4- Ingresar a la configuración de diseño (vista de edición)
