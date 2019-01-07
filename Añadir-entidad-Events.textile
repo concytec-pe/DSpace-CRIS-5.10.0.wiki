@@ -22,5 +22,7 @@
  Ingresamos los campos y el código en las opciones de “Configuración String” guardamos
 
 *  Configuración de opciones en menú superior 
+   En el archivo cris.cfg ubicado en /dspacecris-base/config/modules agregar la entidad events
+<pre><code> navbar.cris-entities=publications,researcherprofiles,orgunits,fundings,events</code></pre>
 
 
