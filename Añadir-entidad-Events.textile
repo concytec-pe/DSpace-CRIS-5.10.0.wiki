@@ -10,7 +10,7 @@
 1.8.- Habilitar la visibilidad Solo propietario y administrador de RP (Only RP owner and Admin)
 
  2.-Añadir campos: nombre corto y país 
- 2.1.- Ingresar a la entidad eventos
+ # 2.1.- Ingresar a la entidad eventos
  2.2.- Ingresar al tab detalle
  2.3.- Ingresar a la caja 
  2.4- Ingresar a la configuración de diseño (vista de edición)
