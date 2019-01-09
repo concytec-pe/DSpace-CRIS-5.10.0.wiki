@@ -1,30 +1,30 @@
 # Habilitar Entidad Eventos:
- Ingresar al sistema CRIS
- En la parte superior derecha ingresar a “Administrar”
- En la parte superior izquierda Ingresar a CRIS Módulos 
- Seleccionar Otras entidades CRIS (Manage other CRIS entities)
- Ingresar a la entidad eventos (events)
- Ingresar modo diseño de configuración (vista de edición) (Layout configuration (Edit view)) 
- Editar la opción detalle (Edit Details)
- Habilitar la visibilidad Solo propietario y administrador de RP (Only RP owner and Admin)
+*  Ingresar al sistema CRIS
+*  En la parte superior derecha ingresar a “Administrar”
+*  En la parte superior izquierda Ingresar a CRIS Módulos 
+*  Seleccionar Otras entidades CRIS (Manage other CRIS entities)
+*  Ingresar a la entidad eventos (events)
+*  Ingresar modo diseño de configuración (vista de edición) (Layout configuration (Edit view)) 
+*  Editar la opción detalle (Edit Details)
+*  Habilitar la visibilidad Solo propietario y administrador de RP (Only RP owner and Admin)
 
- * Añadir campos: nombre corto y país 
- Ingresar a la entidad eventos
- Ingresar al tab detalle
- Ingresar a la caja 
- Ingresar a la configuración de diseño (vista de edición)
- Seleccionamos “construir nueva definición de campos de propiedad”
- Crear text field para “nombre corto”
- Ingresamos los campos y guardamos
- Seleccionamos “construir nueva definición de campos de propiedad”
- Crear “Check-Radio-Dropdown field”
- Ingresamos los campos y el código en las opciones de “Configuración String” guardamos
+## Añadir campos: nombre corto y país 
+*  Ingresar a la entidad eventos
+*  Ingresar al tab detalle
+*  Ingresar a la caja 
+*  Ingresar a la configuración de diseño (vista de edición)
+*  Seleccionamos “construir nueva definición de campos de propiedad”
+*  Crear text field para “nombre corto”
+*  Ingresamos los campos y guardamos
+*  Seleccionamos “construir nueva definición de campos de propiedad”
+*  Crear “Check-Radio-Dropdown field”
+*  Ingresamos los campos y el código en las opciones de “Configuración String” guardamos
 
-*  Configuración de opciones en menú superior 
+## Configuración de opciones en menú superior 
    En el archivo cris.cfg ubicado en /[dspacecris-base]/config/modules/ agregar la entidad eventos
 <pre><code> navbar.cris-entities=publications,researcherprofiles,orgunits,fundings,events</code></pre>
 
-* En el archivo cris-processor.xml ubicado en /[dspacecris-base]/config/Spring/cris/ agregar en nombre del buscador eventsnombrecorto para la entidad events 
+En el archivo cris-processor.xml ubicado en /[dspacecris-base]/config/Spring/cris/ agregar en nombre del buscador eventsnombrecorto para la entidad events 
 
 <pre><code><entry key="events">
  	<list>
@@ -36,23 +36,24 @@
 </list>
 </entry></code></pre>
 
-* Filtros de búsqueda 
-* Navegación completa de un solo nivel
+## Filtros de búsqueda 
+## Navegación completa de un solo nivel
  <pre><code>webui.browse.index.[ítem_correlativo] = nombre_expresado:nombre_de_la_entidad:nombrecortodel_indice</code></pre>
- Agregar la navegación
+Agregar la navegación
 <pre><code>webui.browse.index.11 = eventsnombrecorto:crisevents:eventsnombrecorto</code></pre>
 
-* Orden descendente sea el predeterminado para esa búsqueda
+## Orden descendente sea el predeterminado para esa búsqueda
 <pre><code>webui.itemlist.sort-option.[ítem_correlativo] = nombre_expresado:nombre_de_la_entidad.nombrecortodel_indice:title</code></pre>
  Agregar la búsqueda descendente 
 <pre><code>webui.itemlist.sort-option.8 = eventsnombrecorto:crisevents.eventsnombrecorto:title</code></pre>
 
-* Configuración definida para una entidad específica (crisrp, elemento, etc.) se puede realizar una búsqueda específica utilizando la siguiente configuración
+## Configuración definida para una entidad específica (crisrp, elemento, etc.) 
+Se puede realizar una búsqueda específica utilizando la siguiente configuración
 <pre><code>webui.itemlist.browse.[nombre_expresado].columns = [nombre_de_la_entidad].[campo1],[nombre_de_la_entidad].nombrecortodel_indice (cristitle),[nombre_de_la_entidad].[campo3]</code></pre>
 Agregar búsqueda especifica 
 <pre><code>webui.itemlist.browse.eventsnombrecorto.columns = crisevents.eventslocation,crisevents.eventsnombrecorto(cristitle),crisevents.eventsname</code></pre>
 
-* Aplicar filtros a los índices de navegación:
+## Aplicar filtros a los índices de navegación:
 <pre><code>browse.solr.bi_[entidad].filter = search.resourcetype:[id_tipo_definición]</code></pre>
 Agregar código de la entidad 
 <pre><code>browse.solr.bi_crisevents.filter = search.resourcetype:1002</code></pre>
