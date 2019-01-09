@@ -1,4 +1,4 @@
-# Generalidades al configuración vía UI:   
+## Generalidades al configuración vía UI:   
 ## Entidades 
 
 ### Gestionar lengüetas (tab)
