@@ -1,5 +1,5 @@
-## Generalidades al configuración vía UI:   
-### Gestionar lengüetas (tab)
+# Generalidades al configuración vía UI:   
+## Gestionar lengüetas (tab)
 ### Crear nuevo tab
 1. Ingresar a la entidad 
 1. Ingresar a la configuración de diseño (vista de edición)
