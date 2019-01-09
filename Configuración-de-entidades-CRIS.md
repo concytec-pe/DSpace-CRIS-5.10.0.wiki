@@ -16,18 +16,18 @@
 
 ## Gestionar cajas (boxes)
 ### Crear nueva caja:
-Ingresar a la entidad 
-Ingresar a la vista pública “Layout configuration (Public view)”
-Ingresar al tab
-Seleccione “crear nueva caja (box)”
-Ingresar el nombre corto, titulo, orden de prioridad, mostrar contraído (solo se aplica a la pantalla) mostrar ayuda, visibilidad, ayuda externa 
+1. Ingresar a la entidad 
+1. Ingresar a la vista pública “Layout configuration (Public view)”
+1. Ingresar al tab
+1. Seleccione “crear nueva caja (box)”
+1. Ingresar el nombre corto, titulo, orden de prioridad, mostrar contraído (solo se aplica a la pantalla) mostrar ayuda, visibilidad, ayuda externa 
 
 ### Modificar la caja:
-Ingresar a la entidad 
-Ingresar a la vista pública “Layout configuration (Public view)”
-Ingresar al tab
-Ingresar a la caja 
-Modificar el nombre corto, titulo, orden de prioridad, mostrar contraído (solo se aplica a la pantalla) mostrar ayuda, visibilidad, ayuda externa
+1. Ingresar a la entidad 
+1. Ingresar a la vista pública “Layout configuration (Public view)”
+1. Ingresar al tab
+1. Ingresar a la caja 
+1. Modificar el nombre corto, titulo, orden de prioridad, mostrar contraído (solo se aplica a la pantalla) mostrar ayuda, visibilidad, ayuda externa
 
 ## Gestionar los campos disponibles: 
 1.- Ingresar a la entidad 
