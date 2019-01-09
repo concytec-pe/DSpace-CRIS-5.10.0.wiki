@@ -1,6 +1,4 @@
 ## Generalidades al configuración vía UI:   
-## Entidades 
-
 ### Gestionar lengüetas (tab)
 ### Crear nuevo tab
 1. Ingresar a la entidad 
