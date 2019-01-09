@@ -64,9 +64,8 @@ Metadatos para el campo de referencia del perfil del investigador: valor para mo
 1. Registrar el nombre corto y de etiqueta
 
 ## Exportar archivo de configuración(xls)
-cd /[dspacecris-base]/bin
-./dspace export-cris-configuration -f ~/[dspace-backup/configuration_${today}].xls
-
+`cd /[dspacecris-base]/bin
+./dspace export-cris-configuration -f ~/[dspace-backup/configuration_${today}].xls`
 
 # Configuración por archivo 
 ## Publicaciones: 
