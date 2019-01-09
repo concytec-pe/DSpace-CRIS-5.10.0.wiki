@@ -1,4 +1,4 @@
-# Habilitar Entidad Eventos:
+## Habilitar Entidad Eventos:
 *  Ingresar al sistema CRIS
 *  En la parte superior derecha ingresar a “Administrar”
 *  En la parte superior izquierda Ingresar a CRIS Módulos 
