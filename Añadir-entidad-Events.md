@@ -25,8 +25,8 @@
 <pre><code> navbar.cris-entities=publications,researcherprofiles,orgunits,fundings,events</code></pre>
 
 En el archivo cris-processor.xml ubicado en /[dspacecris-base]/config/Spring/cris/ agregar en nombre del buscador eventsnombrecorto para la entidad events 
-
-<pre><code><entry key="events">
+`
+<entry key="events">
  	<list>
 		<bean class="org.dspace.app.webui.cris.components.BrowseProcessor">
 			<property name="browseNames">
@@ -34,7 +34,8 @@ En el archivo cris-processor.xml ubicado en /[dspacecris-base]/config/Spring/cri
 </list>  					</property>
 	</bean>
 </list>
-</entry></code></pre>
+</entry>
+`
 
 ## Filtros de búsqueda 
 ### Navegación completa de un solo nivel
