@@ -47,7 +47,7 @@ Campos estándares:
 -	Booleano: marcar el valor como predeterminado y ocultar este campo cuando se establece en falso
 -	Check / radio / lista desplegable: establezca este campo en 1 para mostrar como una lista de cheque / radio, registrar la cadena desplegable y habilitar si es desplegable.
 -	Clasificación de árbol: tipo de objeto (entidades), relación de entidades padres a hijos y el valor expresado.
--	Nuevo grupo de personas
+-	Nuevo grupo de personas:
 -	Nuevo persona
 
 Campos de referencia (Campo de puntero) 
