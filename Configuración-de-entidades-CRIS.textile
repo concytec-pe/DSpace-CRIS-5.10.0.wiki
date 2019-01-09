@@ -53,6 +53,13 @@ Se puede crear los siguientes campos
 -	Nuevo grupo de personas
 -	Nuevo persona
 
+#Gestionar Entidades:
+#Crear entidad
+1.- Ingresar a otras entidad 
+2.- Seleccionar agregar entidad
+3.- Registrar el nombre corto y de etiqueta
+
+
 * Configuración por archivo de configración
 * Publicaciones: 
 Para mostrar en el UI principal campos como ID Scopus (dc.identifier.scopus(link)), otros autores ( dc.contributor.authors, dc.contributor.other) se debe añadir el metadato en el despliegue de items en el archivo dspace.cdg ubicado en /[dspace-base]/config/
