@@ -38,20 +38,24 @@
 5.- Crear los campos según requerimientos
 
 #Tipos de campos: 
-Se puede crear los siguientes campos
--	Fecha 
--	Texto
--	Link
--	Archivo
--	Campo de referencia de perfil de investigador
--	Campo de referencia de perfil de proyecto
--	Campo de referencia de perfil de unidad organizacional
--	Campo de referencia genérico de investigación de entidades
--	Booleano
--	Check / radio / lista desplegable
--	Clasificación de árbol
+En todos los tipos de campos registrar el nombre corto, etiqueta de campo, el tipo de acceso, seleccionar si es mandatorio, repetible, la prioridad, si empieza en nueva linea, mínimo de tamaña de la etiqueta, tamaño mínimo del campo (columna), tamaño mínimo de campo (fila)
+Campos estándares: 
+-	Fecha: año mínimo y máximo 
+-	Texto: establecer tamaño del cuadrado de texto, validación de la expresión regular y habilitar el texto para mostrar con una representación personalizada.
+-	Link: etiqueta para la cabecera, etiqueta URL 
+-	Archivo: descripción del archivo, etiqueta de hipertexto y seleccionar para realizar seguimiento de las descargas en el índice de estadísticas.
+-	Booleano: marcar el valor como predeterminado y ocultar este campo cuando se establece en falso
+-	Check / radio / lista desplegable: establezca este campo en 1 para mostrar como una lista de cheque / radio, registrar la cadena desplegable y habilitar si es desplegable.
+-	Clasificación de árbol: tipo de objeto (entidades), relación de entidades padres a hijos y el valor expresado.
 -	Nuevo grupo de personas
 -	Nuevo persona
+
+Campos de referencia (Campo de puntero) 
+Metadatos para el campo de referencia del perfil del investigador: valor para mostrar, consulta de filtro, nombre de indice y ruta de URL para el recurso. Aplica para las siguientes entidades
+-       Campo de referencia de perfil de investigador:     
+-	Campo de referencia de perfil de proyecto
+-	Campo de referencia de perfil de unidad organizacional
+-	Campo de referencia genérico de investigación de entidades: añade el objeto (entidad) 
 
 #Gestionar Entidades:
 #Crear entidad
