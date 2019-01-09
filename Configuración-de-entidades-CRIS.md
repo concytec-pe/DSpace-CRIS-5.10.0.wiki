@@ -30,12 +30,12 @@
 1. Modificar el nombre corto, titulo, orden de prioridad, mostrar contraído (solo se aplica a la pantalla) mostrar ayuda, visibilidad, ayuda externa
 
 ## Gestionar los campos disponibles: 
-1.- Ingresar a la entidad 
-2.- Ingresar a la vista pública “Layout configuration (Public view)”
-2.- Ingresar al tab requerido 
-3.- Ingresar a la caja 
-4.- Seleccionamos “construir nueva definición de campos de propiedad”
-5.- Crear los campos según requerimientos
+1. Ingresar a la entidad 
+1. Ingresar a la vista pública “Layout configuration (Public view)”
+1. Ingresar al tab requerido 
+1. Ingresar a la caja 
+1. Seleccionamos “construir nueva definición de campos de propiedad”
+1. Crear los campos según requerimientos
 
 ### Tipos de campos: 
 En todos los tipos de campos registrar el nombre corto, etiqueta de campo, el tipo de acceso, seleccionar si es mandatorio, repetible, la prioridad, si empieza en nueva linea, mínimo de tamaña de la etiqueta, tamaño mínimo del campo (columna), tamaño mínimo de campo (fila)
