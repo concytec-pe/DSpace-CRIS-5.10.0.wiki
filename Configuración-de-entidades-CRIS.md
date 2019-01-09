@@ -2,7 +2,7 @@
 ## Entidades 
 
 ### Gestionar lengüetas (tab)
-**Crear nuevo tab:**
+### Crear nuevo tab
 1. Ingresar a la entidad 
 1. Ingresar a la configuración de diseño (vista de edición)
 1. Crear nuevo tab “Create new Tab”
