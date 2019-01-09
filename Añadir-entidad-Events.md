@@ -1,24 +1,24 @@
 ## Habilitar Entidad Eventos:
-*  Ingresar al sistema CRIS
-*  En la parte superior derecha ingresar a “Administrar”
-*  En la parte superior izquierda Ingresar a CRIS Módulos 
-*  Seleccionar Otras entidades CRIS (Manage other CRIS entities)
-*  Ingresar a la entidad eventos (events)
-*  Ingresar modo diseño de configuración (vista de edición) (Layout configuration (Edit view)) 
-*  Editar la opción detalle (Edit Details)
-*  Habilitar la visibilidad Solo propietario y administrador de RP (Only RP owner and Admin)
+Ingresar al sistema CRIS
+1. En la parte superior derecha ingresar a “Administrar”
+1. En la parte superior izquierda Ingresar a CRIS Módulos 
+1. Seleccionar Otras entidades CRIS (Manage other CRIS entities)
+1. Ingresar a la entidad eventos (events)
+1. Ingresar modo diseño de configuración (vista de edición) (Layout configuration (Edit view)) 
+1. Editar la opción detalle (Edit Details)
+1. Habilitar la visibilidad Solo propietario y administrador de RP (Only RP owner and Admin)
 
 ## Añadir campos: nombre corto y país 
-*  Ingresar a la entidad eventos
-*  Ingresar al tab detalle
-*  Ingresar a la caja 
-*  Ingresar a la configuración de diseño (vista de edición)
-*  Seleccionamos “construir nueva definición de campos de propiedad”
-*  Crear text field para “nombre corto”
-*  Ingresamos los campos y guardamos
-*  Seleccionamos “construir nueva definición de campos de propiedad”
-*  Crear “Check-Radio-Dropdown field”
-*  Ingresamos los campos y el código en las opciones de “Configuración String” guardamos
+1. Ingresar a la entidad eventos
+1. Ingresar al tab detalle
+1. Ingresar a la caja 
+1. Ingresar a la configuración de diseño (vista de edición)
+1. Seleccionamos “construir nueva definición de campos de propiedad”
+1. Crear text field para “nombre corto”
+1. Ingresamos los campos y guardamos
+1. Seleccionamos “construir nueva definición de campos de propiedad”
+1. Crear “Check-Radio-Dropdown field”
+1. Ingresamos los campos y el código en las opciones de “Configuración String” guardamos
 
 ## Configuración de opciones en menú superior 
    En el archivo cris.cfg ubicado en /[dspacecris-base]/config/modules/ agregar la entidad eventos
