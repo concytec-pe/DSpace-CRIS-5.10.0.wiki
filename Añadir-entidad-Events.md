@@ -22,7 +22,7 @@
 
 ## Configuración de opciones en menú superior 
    En el archivo cris.cfg ubicado en /[dspacecris-base]/config/modules/ agregar la entidad eventos
-<pre><code> navbar.cris-entities=publications,researcherprofiles,orgunits,fundings,events</code></pre>
+<pre><code>navbar.cris-entities=publications,researcherprofiles,orgunits,fundings,events</code></pre>
 
 En el archivo cris-processor.xml ubicado en /[dspacecris-base]/config/Spring/cris/ agregar en nombre del buscador eventsnombrecorto para la entidad events:
  
