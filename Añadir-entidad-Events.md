@@ -59,7 +59,7 @@ Agregar búsqueda especifica
 <pre><code>browse.solr.bi_[entidad].filter = search.resourcetype:[id_tipo_definición]</code></pre>
 Agregar código de la entidad 
 <pre><code>browse.solr.bi_crisevents.filter = search.resourcetype:1002</code></pre>
-
+### Correlativo opción:
 <pre><code>browse.[entidad].sort-options = [ítem_correlativo]</code></pre>
 Agregar el correlativo
 <pre><code>browse.crisevents.sort-options = 8</code></pre>
