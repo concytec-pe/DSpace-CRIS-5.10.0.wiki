@@ -63,6 +63,11 @@ Metadatos para el campo de referencia del perfil del investigador: valor para mo
 1. Seleccionar agregar entidad
 1. Registrar el nombre corto y de etiqueta
 
+## Exportar archivo de configuración(xls)
+cd /[dspacecris-base]/bin
+./dspace export-cris-configuration -f ~/[dspace-backup/configuration_${today}].xls
+
+
 # Configuración por archivo 
 ## Publicaciones: 
 Para mostrar en el UI principal campos como ID Scopus (dc.identifier.scopus(link)), otros autores ( dc.contributor.authors, dc.contributor.other) se debe añadir el metadato en el despliegue de items en el archivo dspace.cdg ubicado en /[dspace-base]/config/
@@ -98,6 +103,8 @@ Para vincular a enlaces ID de Scopus:
 #webui.resolver.3.urn = scopus
 #webui.resolver.3.baseurl = http://
 </code></pre>
+
+
 
 
 
