@@ -37,23 +37,23 @@ En el archivo cris-processor.xml ubicado en /[dspacecris-base]/config/Spring/cri
 </entry></code></pre>
 
 ## Filtros de búsqueda 
-## Navegación completa de un solo nivel
+### Navegación completa de un solo nivel
  <pre><code>webui.browse.index.[ítem_correlativo] = nombre_expresado:nombre_de_la_entidad:nombrecortodel_indice</code></pre>
 Agregar la navegación
 <pre><code>webui.browse.index.11 = eventsnombrecorto:crisevents:eventsnombrecorto</code></pre>
 
-## Orden descendente sea el predeterminado para esa búsqueda
+### Orden descendente sea el predeterminado para esa búsqueda
 <pre><code>webui.itemlist.sort-option.[ítem_correlativo] = nombre_expresado:nombre_de_la_entidad.nombrecortodel_indice:title</code></pre>
  Agregar la búsqueda descendente 
 <pre><code>webui.itemlist.sort-option.8 = eventsnombrecorto:crisevents.eventsnombrecorto:title</code></pre>
 
-## Configuración definida para una entidad específica (crisrp, elemento, etc.) 
+### Configuración definida para una entidad específica (crisrp, elemento, etc.) 
 Se puede realizar una búsqueda específica utilizando la siguiente configuración
 <pre><code>webui.itemlist.browse.[nombre_expresado].columns = [nombre_de_la_entidad].[campo1],[nombre_de_la_entidad].nombrecortodel_indice (cristitle),[nombre_de_la_entidad].[campo3]</code></pre>
 Agregar búsqueda especifica 
 <pre><code>webui.itemlist.browse.eventsnombrecorto.columns = crisevents.eventslocation,crisevents.eventsnombrecorto(cristitle),crisevents.eventsname</code></pre>
 
-## Aplicar filtros a los índices de navegación:
+### Aplicar filtros a los índices de navegación:
 <pre><code>browse.solr.bi_[entidad].filter = search.resourcetype:[id_tipo_definición]</code></pre>
 Agregar código de la entidad 
 <pre><code>browse.solr.bi_crisevents.filter = search.resourcetype:1002</code></pre>
