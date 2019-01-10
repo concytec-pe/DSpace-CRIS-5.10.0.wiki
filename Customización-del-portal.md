@@ -3,9 +3,9 @@
 
 Dentro de la carpeta /[dspace_base]/config/webapps/jspui/ mostramos las carpetas basicas que se modificaran 
 
-image
-images
-layaout (diseño)
+* imagen
+* images
+* layaout (diseño)
 
 ## Modificar logos
 En la carpeta image ubicada en /[dspace_base]/config/jspui/imagen/ cambiar los logos: principal y del menú. Los archivos que deben modificarse respectivamente son: dspace-logo-only.png y logo.gif
