@@ -37,7 +37,7 @@
 
 ### Tipos de campos: 
 En todos los tipos de campos registrar el nombre corto, etiqueta de campo, el tipo de acceso, seleccionar si es mandatorio, repetible, la prioridad, si empieza en nueva linea, mínimo de tamaña de la etiqueta, tamaño mínimo del campo (columna), tamaño mínimo de campo (fila)
-### Campos estándares:
+#### Campos estándares:
 * Fecha: año mínimo y máximo 
 * Texto: establecer tamaño del cuadrado de texto, validación de la expresión regular y habilitar el texto para mostrar con una representación personalizada.
 * Link: etiqueta para la cabecera, etiqueta URL 
@@ -48,7 +48,7 @@ En todos los tipos de campos registrar el nombre corto, etiqueta de campo, el ti
 * Nuevo grupo de personas:
 * Nuevo persona
 
-### Campos de referencia (Campo de puntero) 
+#### Campos de referencia (Campo de puntero) 
 Metadatos para el campo de referencia del perfil del investigador: valor para mostrar, consulta de filtro, nombre de indice y ruta de URL para el recurso. Aplica para las siguientes entidades
 * Campo de referencia de perfil de investigador    
 * Campo de referencia de perfil de proyecto
