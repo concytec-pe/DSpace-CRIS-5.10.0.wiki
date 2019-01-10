@@ -160,3 +160,129 @@
        <stored-value>Doctorado</stored-value>
      </pair>
    </value-pairs>
+
+## Modificar vocabulario
+### Tipo de documento
+
+  <value-pairs value-pairs-name="common_types" dc-term="type">
+     <pair>
+       <displayed-value>Articulo</displayed-value>
+       <stored-value>info:eu-repo/semantics/article</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Tesis de pregrado</displayed-value>
+       <stored-value>info:eu-repo/semantics/bachelorThesis</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Tesis de maestria</displayed-value>
+       <stored-value>info:eu-repo/semantics/masterThesis</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Tesis de doctorado</displayed-value>
+       <stored-value>info:eu-repo/semantics/doctoralThesis</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Monografia</displayed-value>
+       <stored-value>info:eu-repo/semantics/monograph</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Reporte</displayed-value>
+       <stored-value>info:eu-repo/semantics/report</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Libro</displayed-value>
+       <stored-value>info:eu-repo/semantics/book</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Parte de un libro</displayed-value>
+       <stored-value>info:eu-repo/semantics/bookPart</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Revision</displayed-value>
+       <stored-value>info:eu-repo/semantics/review</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Conferencia</displayed-value>
+       <stored-value>info:eu-repo/semantics/conferenceObject</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Presentacion</displayed-value>
+       <stored-value>info:eu-repo/semantics/lecture</stored-value>
+     </pair>
+       <pair>
+       <displayed-value>Articulo preliminar</displayed-value>
+       <stored-value>info:eu-repo/semantics/workingPaper</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Articulo antes de ser publicado</displayed-value>
+       <stored-value>info:eu-repo/semantics/preprint</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Articulo de prensa</displayed-value>
+       <stored-value>info:eu-repo/semantics/contributionToPeriodical</stored-value>
+     </pair>
+     <pair>
+           <displayed-value>Documentos internos</displayed-value>
+   	   <stored-value>Documentos internos</stored-value>
+     </pair>
+     <pair>
+          <displayed-value>Proyectos Escolares</displayed-value>
+          <stored-value>Proyectos Escolares</stored-value> 
+     </pair>
+     <pair>
+          <displayed-value>Imagen</displayed-value>
+          <stored-value>info:eu-repo/semantics/image</stored-value>
+     </pair>
+     <pair>
+          <displayed-value>Documentos Técnicos</displayed-value>
+          <stored-value>info:eu-repo/semantics/technicalDocumentation</stored-value>
+     </pair>
+   </value-pairs>
+
+### Idioma
+  <value-pairs value-pairs-name="common_iso_languages" dc-term="language_iso">
+     <pair>
+       <displayed-value>N/A</displayed-value>
+       <stored-value></stored-value>
+     </pair>
+     <pair>
+       <displayed-value>English (United States)</displayed-value>
+       <stored-value>en_US</stored-value>
+      </pair>
+     <pair>
+       <displayed-value>Ingles</displayed-value>
+       <stored-value>eng</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Español</displayed-value>
+       <stored-value>spa</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Aleman</displayed-value>
+       <stored-value>de</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Frances</displayed-value>
+       <stored-value>fr</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Italiano</displayed-value>
+       <stored-value>it</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Japanes</displayed-value>
+       <stored-value>ja</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Chino</displayed-value>
+       <stored-value>zh</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Turkish</displayed-value>
+       <stored-value>tr</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>(Other)</displayed-value>
+       <stored-value>other</stored-value>
+     </pair>
+   </value-pairs>
