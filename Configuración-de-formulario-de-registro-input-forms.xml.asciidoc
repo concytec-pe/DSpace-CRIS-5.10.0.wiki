@@ -1,0 +1,162 @@
+## Metadatos que cuenta el formulario DSPACE CRIS
+
+* Autor: dc.contributor.author
+* Título: dc.title
+* Título alternativo: dc.title.alternative
+* Fecha: dc.date.issued
+* Editorial: dc.publisher
+* Citación: dc.identifier.citación
+* dc.relation.ispartofseries
+* DOI: dc.identifier.doi
+* ARXIV: dc.identifier.arxiv
+* ARK: dc.identifier.ark
+* PMID: dc.identifier.pmid
+* Gov doc: dc.identifier.govdoc
+* Enlace: dc.identifier.uri
+* Tipo: dc.type
+* Lenguage: dc.language.iso
+* Formato: dc.format
+* Palabras claves: dc.subject
+* Descripción: dc.description.abstract
+* Espónsor: dc.description.sponsorship (relación con entidad Unidad organizacional)
+* Nombre del proyecto: dc.relation (relación con entidad proyecto)
+* Nombre de la revista: dc.relation.ispartof (relación con entidad revistas)
+* Nombre del evento: dc.relation.conference (relación con entidad evento)
+* Descripción o comentario: dc.description
+
+## Metadatos por agregar
+
+* Asesor: dc.contributor.advisor
+* Tipo de obra: dc.description.uri
+* Nivel de Educación: thesis.degree.level
+* Nombre de la institución y facultad: thesis.degree.grantor
+* Denominación del estudiante: thesis.degree.name
+* Disciplina del campo de conocimiento: thesis.degree.discipline
+* Programa y modalidad de estudio: thesis.degree.program
+* Derecho de publicación: dc.rights
+* Tipo de Licencia: dc.rights.uri
+* Formato: dc.format
+* Palabras claves de OCDE: dc.subject.ocde
+
+## El formulario en su primera versión debería quedar: 
+* Autor: dc.contributor.author
+* Título: dc.title
+* Título alternativo: dc.title.alternative
+* Fecha: dc.date.issued
+* Editorial: dc.publisher
+* Citación: dc.identifier.citación
+* dc.relation.ispartofseries
+* DOI: dc.identifier.doi
+* ARXIV: dc.identifier.arxiv
+* ARK: dc.identifier.ark
+* PMID: dc.identifier.pmid
+* Gov doc: dc.identifier.govdoc
+* Enlace: dc.identifier.uri
+* Tipo: dc.type
+* Lenguage: dc.language.iso
+* Formato: dc.format
+* Palabras claves: dc.subject
+* Descripción: dc.description.abstract
+* Espónsor: dc.description.sponsorship (relación con entidad Unidad organizacional)
+* Nombre del proyecto: dc.relation (relación con entidad proyecto)
+* Nombre de la revista: dc.relation.ispartof (relación con entidad revistas)
+* Nombre del evento: dc.relation.conference (relación con entidad evento)
+* Descripción o comentario: dc.description
+* Asesor: dc.contributor.advisor
+* Tipo de obra: dc.description.uri
+* Nivel de Educación: thesis.degree.level
+* Nombre de la institución y facultad: thesis.degree.grantor
+* Denominación del estudiante: thesis.degree.name
+* Disciplina del campo de conocimiento: thesis.degree.discipline
+* Programa y modalidad de estudio: thesis.degree.program
+* Derecho de publicación: dc.rights
+* Tipo de Licencia: dc.rights.uri
+* Formato: dc.format
+* Palabras claves de OCDE: dc.subject.ocde
+
+## Agregar vocabulario controlado:
+### Formato
+
+  <value-pairs value-pairs-name="common_format" dc-term="format">
+     <pair>
+       <displayed-value>PDF</displayed-value>
+       <stored-value>application/pdf</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>WORD</displayed-value>
+       <stored-value>application/msword</stored-value>
+      </pair>
+     <pair>
+       <displayed-value>HTML</displayed-value>
+       <stored-value>application/html</stored-value>
+     </pair>
+  </value-pairs>
+
+### Derecho de la publicación
+
+ <value-pairs value-pairs-name="common_rights" dc-term="rights">
+     <pair>
+       <displayed-value>info:eu-repo/semantics/openAccess</displayed-value>
+       <stored-value>info:eu-repo/semantics/openAccess</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>info:eu-repo/semantics/restrictedAccess</displayed-value>
+       <stored-value>info:eu-repo/semantics/restrictedAccess</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>info:eu-repo/semantics/embargoedAccess</displayed-value>
+       <stored-value>info:eu-repo/semantics/embargoedAccess</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>info:eu-repo/semantics/closedAccess</displayed-value>
+       <stored-value>info:eu-repo/semantics/closedAccess</stored-value>
+     </pair>
+ </value-pairs>  
+
+### Tipo de obra
+   <value-pairs value-pairs-name="common_description" dc-term="description">  
+     <pair>
+       <displayed-value>Tesis</displayed-value>
+       <stored-value>Tesis</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Tesis de segunda especialidad</displayed-value>
+       <stored-value>Tesis de segunda especialidad</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Trabajo de investigación</displayed-value>
+       <stored-value>Trabajo de investigación</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Trabajo de suficiencia profesional</displayed-value>
+       <stored-value>Trabajo de suficiencia profesional</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Trabajo académico</displayed-value>
+       <stored-value>Trabajo académico</stored-value>
+     </pair>
+   </value-pairs>
+
+### Nivel de educación
+  <value-pairs value-pairs-name="common_degree" dc-term="degree">  
+     <pair>
+       <displayed-value>Bachiller</displayed-value>
+       <stored-value>Bachiller</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Título Profesional</displayed-value>
+       <stored-value>Título Profesional</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Título de Segunda Especialidad</displayed-value>
+       <stored-value>Título de Segunda Especialidad</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Maestría</displayed-value>
+       <stored-value>Maestría</stored-value>
+     </pair>
+     <pair>
+       <displayed-value>Doctorado</displayed-value>
+       <stored-value>Doctorado</stored-value>
+     </pair>
+   </value-pairs>
