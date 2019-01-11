@@ -92,6 +92,16 @@ webui.itemdisplay.default = dc.title, dc.title.alternative, dc.contributor.autho
 </code></pre>
 
 Para vincular a enlaces ID de Scopus: 
+
+<pre><code>#webui.itemdisplay.default = dc.title, dc.title.alternative, dc.contributor.*, \
+#                            dc.subject(nobreakline), dc.date.issued(date), dc.publisher, \
+#                            dc.identifier.citation, dc.relation.ispartofseries, \
+#                            dc.description.abstract, dc.description, \
+#                            dc.identifier.govdoc, dc.identifier.uri(link), \
+#                            dc.identifier.isbn, dc.identifier.issn, \
+#                            dc.identifier.ismn, dc.identifier, dc.identifier.scopus(link)</code></pre>
+
+
 <pre><code>#webui.resolver.1.urn = doi
 #webui.resolver.1.baseurl = http://dx.doi.org/
 #webui.resolver.2.urn = hdl
