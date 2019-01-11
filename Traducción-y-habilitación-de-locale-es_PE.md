@@ -6,8 +6,10 @@
 
 `[DSpace-src-5_x_x-cris]/dspace-parents/dspace/config/dspace.cfg`
 
-Modificar variable default.locale = es_PE
-Para visualizar la opcion de cambio de idioma, agregar la variable: webui.supported.locales = en, es_PE
+Modificar variable 
+`default.locale = es_PE`
+Para visualizar la opcion de cambio de idioma, agregar la variable: 
+`webui.supported.locales = en, es_PE`
 
 ## Habilitación
 
@@ -20,6 +22,7 @@ Exportar (Disseminate) por medio de AIP packager
 `mvn package -Dhttps.protocols=TLSv1.2`
 
 ### Apagar el tomcat8
+
 
 ### Construir
 `cd dspace/target/dspace-installation`
