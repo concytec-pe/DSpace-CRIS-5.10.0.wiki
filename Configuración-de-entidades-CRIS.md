@@ -115,7 +115,7 @@ Para vincular a enlaces ID de Scopus:
 
 ### traducir el metadato 
 #### Caso identificador SCOPUS
-Añadir la siguiente linea    
+Añadir la siguiente linea en el archivo messages_es_PE.properties   
 <pre><code>
 metadata.dc.identifier.scopus						= SCOPUS</code></pre>
 
