@@ -68,6 +68,7 @@ Metadatos para el campo de referencia del perfil del investigador: valor para mo
 
 # Configuración por archivo 
 ## Publicaciones: 
+#### Añadir metadatos en la vista previa del ítem: 
 Para mostrar en el UI principal campos como ID Scopus (dc.identifier.scopus(link)), otros autores ( dc.contributor.authors, dc.contributor.other) se debe añadir el metadato en el despliegue de items en el archivo dspace.cdg ubicado en /[dspace-base]/config/
 
 <pre><code>webui.itemdisplay.simple = dc.title, dc.title.alternative, dc.contributor.author(itemcrisref), \
@@ -112,7 +113,11 @@ Para vincular a enlaces ID de Scopus:
 #webui.resolver.3.baseurl = http://
 </code></pre>
 
-
+### traducir el metadato 
+#### Caso identificador SCOPUS
+Añadir la siguiente linea    
+<pre><code>
+metadata.dc.identifier.scopus						= SCOPUS</code></pre>
 
 
 
