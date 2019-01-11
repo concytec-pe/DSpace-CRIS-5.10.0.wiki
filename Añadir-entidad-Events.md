@@ -63,3 +63,5 @@ Agregar código de la entidad
 <pre><code>browse.[entidad].sort-options = [ítem_correlativo]</code></pre>
 Agregar el correlativo
 <pre><code>browse.crisevents.sort-options = 8</code></pre>
+
+## 
