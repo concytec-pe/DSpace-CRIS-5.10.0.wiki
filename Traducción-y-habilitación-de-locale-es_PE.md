@@ -2,15 +2,26 @@
 
 # Procedimiento para habilitar
 ### Añadir archivo idioma en español y configuración
-/source/dspace/api/languahe/
+[DSpace-src-5_x_x-cris]/dspace-api/src/main/resources/Messages_es_PE.properties
+[DSpace-src-5_x_x-cris]/dspace/conf/dspace.cfg
+
+Modificar variable default.locale = es_PE
+
+Para visualizar la opcion de cambio de idioma, agregar la variable: webui.supported.locales = en, es_PE
+default.locale
 ### Archivo español (es)
 
 ### Habilitación
 
 ### Realizar copia de la base de datos
+Exportar (Disseminate) por medio de AIP packager
 
 ### Recompilar 
+cd /dspace_src/
+mvn package -Dhttps.protocols=TLSv1.2
 
-
+### Construir
+cd dspace/target/dspace-installation
+ant fresh_install
 
 
