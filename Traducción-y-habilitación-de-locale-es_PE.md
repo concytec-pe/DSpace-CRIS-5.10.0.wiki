@@ -57,4 +57,19 @@ reiniciar tomcat
 
 `sudo service tomcat8 restart && tail -f /var/log/tomcat8/catalina.out`
 
+Debajo de la Barra de Navegación del DSPACE se verá la opción: ???jsp.layout.navbar-default.language.es_PE???
+
+Dar click en "???jsp.layout.navbar-default.language.es_PE???" para ves los cambios
+
+### Asignar nombre a la opción español 
+
+Modificar el archivo `Messages_es_PE.properties`
+
+Añadir el siguiente código 
+jsp.layout.navbar-default.language.es_PE  = Castellano
+
+Aplicar Maven y ant cada vez que realice un cambio, reiniciar el Tomcat8 y ver en el navegador
+
+
+
 
