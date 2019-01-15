@@ -42,7 +42,7 @@ Aplicar maven
 
 ### Apagar el tomcat8
 
-`sudo service tomcat8 restart`
+`sudo service tomcat8 stop`
 
 ### Construir
 `cd [dspace-src]/dspace/target/dspace-installer`
@@ -68,7 +68,7 @@ Modificar el archivo `Messages_es_PE.properties`
 Añadir el siguiente código 
 jsp.layout.navbar-default.language.es_PE  = Castellano
 
-Aplicar Maven y ant cada vez que realice un cambio, reiniciar el Tomcat8 y ver en el navegador
+Aplicar Maven y ant cada vez que realice un cambio, reiniciar el Tomcat8 y ver en el navegador. Al Aplicar ant pdate se restablece la base de datos como en una nueva instalación, por lo que se recomienda hacer un Back Up por medio de AIP.
 
 
 
