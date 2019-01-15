@@ -173,7 +173,7 @@ Deberá visualizar de la siguiente manera:
 ### Modificar el archivo mets.xml
 Leer el archivo `"mets.xml"` y buscar la etiqueta con los atributos `LABEL="Parent of this DSpace Object" y TYPE="AIP Parent Link"`
 
-Nota: Dentro de la etiqueta `<mptr>` se encuentra un atributo llamado `xlink:href="CONCYTEC/63"`, este atributo indica que el paquete de la colección, en donde el archivo ITEM@CONCYTEC-469.zip se encuentra registrado, se llama COLLECTION@CONCYTEC-63.zip.
+Dentro de la etiqueta `<mptr>` se encuentra un atributo llamado `xlink:href="CONCYTEC/63"`, este atributo indica que el paquete de la colección, en donde el archivo ITEM@CONCYTEC-469.zip se encuentra registrado, se llama COLLECTION@CONCYTEC-63.zip.
 
 <structMap ID="struct_13" LABEL="Parent" TYPE="LOGICAL">
 <div ID="div_14" LABEL="Parent of this DSpace Object" TYPE="AIP Parent Link">
