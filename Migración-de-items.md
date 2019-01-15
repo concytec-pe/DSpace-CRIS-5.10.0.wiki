@@ -47,17 +47,7 @@ Would you like to continue? [y/n]:
 * Nota: presionar 'y' y dar entre para continuar
 * ver el archivo `/dspace/log/dspace.log_[fecha_de_actual]` los logs del DSpace para estar al tanto del estado de la importación
 
-
-## Casos de errro al ejecutar la importación
-### Error en registros vacíos (metadatos) en un ítem 
-
-* Error: 
-`org.dspace.content.packager.PackageValidationException: Item cannot be created without the required "title" DC metadata`
-
-- Descripción: El error informa que uno de los 'ITEMS' ingestados (importados) no posee un título, que el título esta en blanco o algún incoveniente con la ausencia de título.
-
-
-#### Ejemplo de visualización en el archivo "dspace.log":
+### Ejemplo de visualización en el archivo importado correctamente desde el archivo "dspace.log"
 
 * 2019-01-14 09:43:44,646 INFO  org.dspace.content.packager.AbstractMETSIngester @ admin::package_parse:Parsing package for replace, file=ITEM@CONCYTEC-539.zip
 * 2019-01-14 09:43:44,654 INFO  org.dspace.content.Item @ admin::update_item:item_id=190
@@ -89,6 +79,27 @@ Would you like to continue? [y/n]:
 * 2019-01-14 09:43:44,959 INFO  org.dspace.content.WorkspaceItem @ admin::delete_workspace_item:workspace_item_id=188item_id=190collection_id=2
 * 2019-01-14 09:43:44,962 INFO  org.dspace.content.Item @ admin::update_item:item_id=190
 * 2019-01-14 09:43:44,962 INFO  org.dspace.content.packager.AbstractMETSIngester @ admin::package_replace:Created new Object, type=ITEM, handle=CONCYTEC/539, dbID=190
+
+#### Lee el archivo ITEM@CONCYTEC-539.zip
+
+`2019-01-14 09:43:44,962 INFO  org.dspace.content.packager.AbstractMETSIngester @ admin::package_parse:Parsing package for replace, file=ITEM@CONCYTEC-539.zip`
+
+#### Procedimiento para crear el ITEM@CONCYTEC-539.zip
+`......
+......`
+
+#### El archivo ITEM@CONCYTEC-539.zip fue agregado exitosamente
+
+`2019-01-14 09:43:44,962 INFO  org.dspace.content.packager.AbstractMETSIngester @ admin::package_replace:Created new Object, type=ITEM, handle=CONCYTEC/539, dbID=190`
+
+
+# Casos de error al ejecutar la importación
+## Error en registros vacíos (metadatos) en un ítem 
+
+* Error: 
+`org.dspace.content.packager.PackageValidationException: Item cannot be created without the required "title" DC metadata`
+
+- Descripción: El error informa que uno de los 'ITEMS' ingestados (importados) no posee un título, que el título esta en blanco o algún inconveniente con la ausencia de título.
 
 ### Ej. de importación de un ítem no creado 
 
@@ -125,25 +136,11 @@ Por lo tanto en caso de que se lea el ITEM y en el `"dspace.log"` no se muestre 
 
 3.- El proceso de exportación por AIP consta, primero, en parsear el ITEM y luego crearlo. Una vez creado procede a pasar al siguiente ITEM.
 
-### Ej. de importación de un ítem con éxito 
-#### Lee el archivo ITEM@CONCYTEC-539.zip
-
-`2019-01-14 09:43:44,962 INFO  org.dspace.content.packager.AbstractMETSIngester @ admin::package_parse:Parsing package for replace, file=ITEM@CONCYTEC-539.zip`
-
-
-#### Procedimiento para crear el ITEM@CONCYTEC-539.zip
-`......
-......`
-
-#### El archivo ITEM@CONCYTEC-539.zip fue agregado exitosamente
-
-`2019-01-14 09:43:44,962 INFO  org.dspace.content.packager.AbstractMETSIngester @ admin::package_replace:Created new Object, type=ITEM, handle=CONCYTEC/539, dbID=190`
-
 ## Solución 2: eliminación por archivos 
 
 Como las lineas del Ej. de importación de un ítem no creado indican que el ITEM 469 (ITEM@CONCYTEC-469.zip) se ha leído, sin embargo no se ha creado, debido a que no muestra la línea "2019-01-14 09:43:44,962 INFO  org.dspace.content.packager.AbstractMETSIngester @ admin::package_replace:Created new Object, type=ITEM, handle=CONCYTEC/469, dbID=190" por lo tanto ese es el que debe ser eliminado.
 
-Para poder eliminar el ITEM-469 completamente:
+### Para poder eliminar el ITEM-469 completamente:
 
 * Primero,  en el archivo "mets.xml" encontrar la colección donde hereda, se deberá eliminar la etiqueta que menciona  
 * Segundo, eliminar el paquete que representa al ITEM-469, osea "ITEM@CONCYTEC-469.zip"
