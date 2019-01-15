@@ -116,6 +116,7 @@ Por lo tanto en caso de que se lea el ITEM y en el `"dspace.log"` no se muestre 
 ## Solución 1:
 
 1.- Identificar el ítem: existen dos maneras 
+
 1.1- Por la interfaz gráfica (UI): búsqueda general para visualizar todos los objetos de las colecciones que no poseen título. Al encontrar el ITEM sin título, se deberá eliminarlo u agregarle uno depende de la necesidad de cada uno.
 
 1.2.- Para identificar el ID del ITEM que causa problemas se deberá ver el archivo `/dspace/log/dspace.log_[fecha_de_actual]` y buscar el ID.
@@ -138,7 +139,7 @@ Por lo tanto en caso de que se lea el ITEM y en el `"dspace.log"` no se muestre 
 
 `2019-01-14 09:43:44,962 INFO  org.dspace.content.packager.AbstractMETSIngester @ admin::package_replace:Created new Object, type=ITEM, handle=CONCYTEC/539, dbID=190`
 
-### Solución 2: eliminación por archivos 
+## Solución 2: eliminación por archivos 
 
 Como las lineas del Ej. de importación de un ítem no creado indican que el ITEM 469 (ITEM@CONCYTEC-469.zip) se ha leído, sin embargo no se ha creado, debido a que no muestra la línea "2019-01-14 09:43:44,962 INFO  org.dspace.content.packager.AbstractMETSIngester @ admin::package_replace:Created new Object, type=ITEM, handle=CONCYTEC/469, dbID=190" por lo tanto ese es el que debe ser eliminado.
 
@@ -147,7 +148,7 @@ Para poder eliminar el ITEM-469 completamente:
 * Primero,  en el archivo "mets.xml" encontrar la colección donde hereda, se deberá eliminar la etiqueta que menciona  
 * Segundo, eliminar el paquete que representa al ITEM-469, osea "ITEM@CONCYTEC-469.zip"
 
-#### Eliminación del ITEM 469
+### Eliminación del ITEM 469
 Ubicar el paquete archivo "ITEM@CONCYTEC-469.zip" en el directorio donde realizó el backup mediante AIP: para poder ubicar el identificador de la colección que lo tiene registrado.
 
 `cd /home/dspace/[backup-dspace.dir]`
@@ -160,34 +161,35 @@ Deberá visualizar de la siguiente manera:
 
 `-rw-rw-r-- 1 dspace dspace 1,2K Sak  31 17:03 ITEM@CONCYTEC-469.zip`
 
-#### Descomprimir el archivo "ITEM@CONCYTEC-469.zip".
+### Descomprimir el archivo "ITEM@CONCYTEC-469.zip".
 
 `unzip ITEM@CONCYTEC-469.zip`
 
 Deberá visualizar de la siguiente manera:
+
 `Archive:  ITEM@CONCYTEC-469.zip
  METS archive created by DSpace 5.2
    inflating: mets.xml`
 
 * Nota: Podrán extraerse más archivos, pero todos los registros están en el archivo "mets.xml"
 
-#### Modificar el archivo mets.xml
+### Modificar el archivo mets.xml
 Leer el archivo `"mets.xml"` y buscar la etiqueta con los atributos `LABEL="Parent of this DSpace Object" y TYPE="AIP Parent Link"`
 
 * Nota: Dentro de la etiqueta `<mptr>` se encuentra un atributo llamado `xlink:href="CONCYTEC/63"`, este atributo indica que el paquete de la colección, en donde el archivo ITEM@CONCYTEC-469.zip se encuentra registrado, se llama COLLECTION@CONCYTEC-63.zip.
 
-`<structMap ID="struct_13" LABEL="Parent" TYPE="LOGICAL">
-  <div ID="div_14" LABEL="Parent of this DSpace Object" TYPE="AIP Parent Link">
-   <mptr ID="mptr_15" LOCTYPE="HANDLE" xlink:type="simple" xlink:href="CONCYTEC/63"/>
-  </div>
- </structMap>`
+* <structMap ID="struct_13" LABEL="Parent" TYPE="LOGICAL">
+*   <div ID="div_14" LABEL="Parent of this DSpace Object" TYPE="AIP Parent Link">
+*    <mptr ID="mptr_15" LOCTYPE="HANDLE" xlink:type="simple" xlink:href="CONCYTEC/63"/>
+*   </div>
+*  </structMap>
 
 * Nota: Apunta en un papel el identificador el identificador 'CONCYTEC/63' y elimina el archivo mets.xml extraido del ITEM@CONCYTEC-469.zip
 Eliminar el archivo 
 
 `rm mets.xml`
 
-#### Ubicar el archivo identificado 
+### Ubicar el archivo identificado 
 
 `COLLECTION@CONCYTEC-63.zip`
 
@@ -199,38 +201,40 @@ Deberá visualizar de la siguiente manera:
 
 `-rw-rw-r-- 1 dspace dspace 6,1K Sak  31 17:02 COLLECTION@CONCYTEC-63.zip`
 
-#### Desempaquetar el archivo COLLECTION@CONCYTEC-63.zip:
+### Desempaquetar el archivo COLLECTION@CONCYTEC-63.zip:
 
 `unzip COLLECTION@CONCYTEC-63.zip`
 
-`Archive:  COLLECTION@CONCYTEC-63.zip
-METS archive created by DSpace 5.2
-  inflating: mets.xml`
+Al ejecutar muestra el siguiente resultado 
+
+* Archive:  COLLECTION@CONCYTEC-63.zip
+* METS archive created by DSpace 5.2
+*   inflating: mets.xml
 
 * Nota: El archivo que se editará se llama mets.xml
 
-#### Leer el archivo `"mets.xml"` extraído de `COLLECTION@CONCYTEC-63.zip` y buscar la etiqueta que identifica al paquet ITEM@CONCYTEC-469.zip
+### Leer el archivo `"mets.xml"` extraído de `COLLECTION@CONCYTEC-63.zip` y buscar la etiqueta que identifica al paquet ITEM@CONCYTEC-469.zip
 
 Modificar 
 `nano mets.xml`
 
 * Nota: Una vez encontradas las linea siguiente línea se procederá a borrarla
 
-`<div ID="div_574" TYPE="DSpace ITEM">
+<div ID="div_574" TYPE="DSpace ITEM">
     <mptr ID="mptr_575" LOCTYPE="HANDLE" xlink:type="simple" xlink:href="CONCYTEC/469"/>
     <mptr ID="mptr_576" LOCTYPE="URL" xlink:type="simple" xlink:href="ITEM@CONCYTEC-469.zip"/>
- </div>`
+ </div>
 
 * Nota:	Se puede ver que en las etiquetas `<mptr>` el atributo `xlink:href` hace referencia al `ITEM@CONCYTEC-469.zip`
 
-#### Actualizar el contenido del paquete COLLECTION@CONCYTEC-63.zip
+### Actualizar el contenido del paquete COLLECTION@CONCYTEC-63.zip
 Agregando y reemplazando el archivo `"mets.xml"` por el que se desempaquetó y editar
 
 `zip -u COLLECTION@CONCYTEC-63.zip mets.xml`
 
-`updating: mets.xml
+updating: mets.xml
     zip warning: Local Entry CRC does not match CD: mets.xml
- (deflated 91%)`
+ (deflated 91%)
 
 * Nota: Una vez actualizado el contenido del paquete `COLLECTION@CONCYTEC-63.zip` se procederá a eliminar el archivo ` mets.xml ` que se desempaquetó y se modifico para que no queden residuos.
 
@@ -238,13 +242,13 @@ Eliminar el archivo mets:
 
 `rm mets.xml`
 
-#### Eliminar el paquete `'ITEN@CONCYTEC-469.zip'`
+### Eliminar el paquete `'ITEN@CONCYTEC-469.zip'`
 
 `cd /home/dspace/[backup-dspace.dir]`
 
 Eliminar el paquete del ítem 
 `rm ITEN@CONCYTEC-469.zip`
 
-#### Ejecutar el la importación AIP:
+### Ejecutar el la importación AIP:
 
 * Nota: En caso que se salga el mismo error significa que hay más ITEM's con el mismo problema y solo se deberá hacer el mismo procedimiento anterior mencionado.
