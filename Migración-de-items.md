@@ -173,15 +173,16 @@ Deberá visualizar de la siguiente manera:
 ### Modificar el archivo mets.xml
 Leer el archivo `"mets.xml"` y buscar la etiqueta con los atributos `LABEL="Parent of this DSpace Object" y TYPE="AIP Parent Link"`
 
-* Nota: Dentro de la etiqueta `<mptr>` se encuentra un atributo llamado `xlink:href="CONCYTEC/63"`, este atributo indica que el paquete de la colección, en donde el archivo ITEM@CONCYTEC-469.zip se encuentra registrado, se llama COLLECTION@CONCYTEC-63.zip.
+Nota: Dentro de la etiqueta `<mptr>` se encuentra un atributo llamado `xlink:href="CONCYTEC/63"`, este atributo indica que el paquete de la colección, en donde el archivo ITEM@CONCYTEC-469.zip se encuentra registrado, se llama COLLECTION@CONCYTEC-63.zip.
 
-* <structMap ID="struct_13" LABEL="Parent" TYPE="LOGICAL">
-*   <div ID="div_14" LABEL="Parent of this DSpace Object" TYPE="AIP Parent Link">
-*    <mptr ID="mptr_15" LOCTYPE="HANDLE" xlink:type="simple" xlink:href="CONCYTEC/63"/>
-*   </div>
-*  </structMap>
+<structMap ID="struct_13" LABEL="Parent" TYPE="LOGICAL">
+<div ID="div_14" LABEL="Parent of this DSpace Object" TYPE="AIP Parent Link">
+<mptr ID="mptr_15" LOCTYPE="HANDLE" xlink:type="simple" xlink:href="CONCYTEC/63"/>
+</div>
+</structMap>
 
-* Nota: Apunta en un papel el identificador el identificador 'CONCYTEC/63' y elimina el archivo mets.xml extraido del ITEM@CONCYTEC-469.zip
+Nota: Apunta en un papel el identificador el identificador 'CONCYTEC/63' y elimina el archivo mets.xml extraido del ITEM@CONCYTEC-469.zip
+
 Eliminar el archivo 
 
 `rm mets.xml`
@@ -206,7 +207,7 @@ Al ejecutar muestra el siguiente resultado
 
 * Archive:  COLLECTION@CONCYTEC-63.zip
 * METS archive created by DSpace 5.2
-*   inflating: mets.xml
+* inflating: mets.xml
 
 * Nota: El archivo que se editará se llama mets.xml
 
@@ -215,14 +216,14 @@ Al ejecutar muestra el siguiente resultado
 Modificar 
 `nano mets.xml`
 
-* Nota: Una vez encontradas las linea siguiente línea se procederá a borrarla
+Nota: Una vez encontradas las linea siguiente línea se procederá a borrarla
 
 <div ID="div_574" TYPE="DSpace ITEM">
     <mptr ID="mptr_575" LOCTYPE="HANDLE" xlink:type="simple" xlink:href="CONCYTEC/469"/>
     <mptr ID="mptr_576" LOCTYPE="URL" xlink:type="simple" xlink:href="ITEM@CONCYTEC-469.zip"/>
  </div>
 
-* Nota:	Se puede ver que en las etiquetas `<mptr>` el atributo `xlink:href` hace referencia al `ITEM@CONCYTEC-469.zip`
+Nota:	Se puede ver que en las etiquetas `<mptr>` el atributo `xlink:href` hace referencia al `ITEM@CONCYTEC-469.zip`
 
 ### Actualizar el contenido del paquete COLLECTION@CONCYTEC-63.zip
 Agregando y reemplazando el archivo `"mets.xml"` por el que se desempaquetó y editar
@@ -230,8 +231,8 @@ Agregando y reemplazando el archivo `"mets.xml"` por el que se desempaquetó y e
 `zip -u COLLECTION@CONCYTEC-63.zip mets.xml`
 
 updating: mets.xml
-    zip warning: Local Entry CRC does not match CD: mets.xml
- (deflated 91%)
+zip warning: Local Entry CRC does not match CD: mets.xml
+(deflated 91%)
 
 * Nota: Una vez actualizado el contenido del paquete `COLLECTION@CONCYTEC-63.zip` se procederá a eliminar el archivo ` mets.xml ` que se desempaquetó y se modifico para que no queden residuos.
 
