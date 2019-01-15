@@ -163,10 +163,11 @@ Deberá visualizar de la siguiente manera:
 `unzip ITEM@CONCYTEC-469.zip`
 
 Deberá visualizar de la siguiente manera:
-
-`Archive:  ITEM@CONCYTEC-469.zip
+<code><pre>
+Archive:  ITEM@CONCYTEC-469.zip
  METS archive created by DSpace 5.2
-   inflating: mets.xml`
+   inflating: mets.xml
+</code></pre>
 
 * Nota: Podrán extraerse más archivos, pero todos los registros están en el archivo "mets.xml"
 
@@ -180,7 +181,7 @@ Dentro de la etiqueta `<mptr>` se encuentra un atributo llamado `xlink:href="CON
 </div>
 </structMap></code></pre>
 
-Nota: Apunta en un papel el identificador el identificador 'CONCYTEC/63' y elimina el archivo mets.xml extraido del ITEM@CONCYTEC-469.zip
+* Nota: el identificador 'CONCYTEC/63' se deberá buscar y elimina el archivo mets.xml extraído del ITEM@CONCYTEC-469.zip
 
 Eliminar el archivo 
 
@@ -215,14 +216,15 @@ Modificar
 `nano mets.xml`
 
 Nota: Una vez encontradas las linea siguiente línea se procederá a borrarla
+
 <code><pre>
 <div ID="div_574" TYPE="DSpace ITEM">
- <mptr ID="mptr_575" LOCTYPE="HANDLE" xlink:type="simple" xlink:href="CONCYTEC/469"/>
- <mptr ID="mptr_576" LOCTYPE="URL" xlink:type="simple" xlink:href="ITEM@CONCYTEC-469.zip"/>
+  <mptr ID="mptr_575" LOCTYPE="HANDLE" xlink:type="simple" xlink:href="CONCYTEC/469"/>
+  <mptr ID="mptr_576" LOCTYPE="URL" xlink:type="simple" xlink:href="ITEM@CONCYTEC-469.zip"/>
 </div>
 </code></pre>
 
-Nota:	Se puede ver que en las etiquetas `<mptr>` el atributo `xlink:href` hace referencia al `ITEM@CONCYTEC-469.zip`
+* Nota:	Se puede ver que en las etiquetas `<mptr>` el atributo `xlink:href` hace referencia al `ITEM@CONCYTEC-469.zip`
 
 ### Actualizar el contenido del paquete COLLECTION@CONCYTEC-63.zip
 Agregando y reemplazando el archivo `"mets.xml"` por el que se desempaquetó y editar
@@ -233,7 +235,7 @@ updating: mets.xml
 zip warning: Local Entry CRC does not match CD: mets.xml
 (deflated 91%)</code></pre>
 
-* Nota: Una vez actualizado el contenido del paquete `COLLECTION@CONCYTEC-63.zip` se procederá a eliminar el archivo ` mets.xml ` que se desempaquetó y se modifico para que no queden residuos.
+* Nota: Una vez actualizado el contenido del paquete `COLLECTION@CONCYTEC-63.zip` se procederá a eliminar el archivo `mets.xml` que se desempaquetó y se modifico para que no queden residuos.
 
 Eliminar el archivo mets:
 
