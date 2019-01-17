@@ -64,7 +64,7 @@ Metadatos para el campo de referencia del perfil del investigador: valor para mo
 ## Exportar archivo de configuración(xls)
 `cd /[dspacecris-base]/bin`
 
-`./dspace export-cris-configuration -f ~/[dspace-backup/configuration_${today}].xls`
+`sh dspace export-cris-configuration -f ~/[dspace-backup/configuration_1].xls`
 
 # Configuración por archivo 
 ## Publicaciones: 
