@@ -72,7 +72,7 @@ Administrator account created
 
 ### Cargar modulos CRIS
 
-´sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-demo.xls´
+`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-demo.xls`
 
 ```
 Warning:  Usage of a local non-builtin name
@@ -83,7 +83,7 @@ Please relaunch the script... founded a transaction commit operation to save Res
 
 Nota: Ejecutar por segunda vez
 
-´sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-demo.xls´
+`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-demo.xls`
 
 ```
 Warning:  Usage of a local non-builtin name
@@ -91,7 +91,7 @@ Research object already founded- skip journals
 Research object already founded- skip events
 ```
 
-´exit´
+`exit`
 
 ### Crear enlaces simbólicos en la carpeta webapps del tomcat8
 Nota: Se debe haber iniciado con algún usuario sudo
@@ -114,12 +114,12 @@ sudo ln -s /dspace/webapps/solr /var/lib/tomcat8/webapps/solr
 
 ### Iniciar tomcat8 y abrir navegador: iniciar Tomcat8 y ver Logs:
 
-´sudo service tomcat8 restart && tail -f /var/log/tomcat8/catalina.out´
+`sudo service tomcat8 restart && tail -f /var/log/tomcat8/catalina.out`
 
 #### Ver Logs del Dspace:
 
 Nota: El procedimiento demora cierto tiempo, cuando la ultima linea sea similar a la de abajo entonces habrá iniciado el tomcat8
 
-´05-Jan-2019 23:00:52.147 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in 101275 ms´
+`05-Jan-2019 23:00:52.147 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in 101275 ms`
 
 
