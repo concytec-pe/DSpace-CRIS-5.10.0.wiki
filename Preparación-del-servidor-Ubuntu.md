@@ -6,10 +6,10 @@ sudo apt-get --assume-yes upgrade
 ```
 
 ## Crear cuenta Unix dspace:
-
+```
 sudo useradd -m dspace
 sudo passwd dspace #dspace
-
+```
 
 ## 2. Instalación de Java
 
