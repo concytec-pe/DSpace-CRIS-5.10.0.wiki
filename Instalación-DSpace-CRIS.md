@@ -72,7 +72,7 @@ Administrator account created
 
 ### Cargar modulos CRIS
 
-`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-demo.xls`
+`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
 
 ```
 Warning:  Usage of a local non-builtin name
