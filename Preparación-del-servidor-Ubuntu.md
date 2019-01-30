@@ -13,7 +13,7 @@ sudo passwd dspace #dspace
 
 ## 2. Instalación de Java
 
-`sudo apt-get install default-jdk default-jre`
+`sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-jdk`
 
 Verificación:
 
@@ -307,7 +307,7 @@ sudo service postgresql restart
 
 #### Agregar usuario de base de datos "dspace":
 ```
-su postgres
+sudo su postgres
 createuser --username=postgres --no-superuser --pwprompt dspace
 ```
 
@@ -327,8 +327,6 @@ exit
 ```
 
 ## 6. Instalación de servidor Postfix
-
-**TODO: Falta completar según http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/Prepare_Ubuntu/S07
 
 `sudo apt-get --assume-yes install postfix`
 
