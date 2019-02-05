@@ -12,7 +12,7 @@ cd ~/cris_installation
 
 ```
 git clone https://github.com/concytec-pe/DSpace.git
-mv Dspace/ dspace-parent
+mv DSpace/ dspace-parent
 ```
 
 ### Configurar archivo build.properties 
