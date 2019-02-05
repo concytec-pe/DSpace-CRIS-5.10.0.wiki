@@ -1,5 +1,6 @@
 # Estructura de paginas
 
+Toda configuración visual que se desee efectuar en DSpace CRIS debe darle dentro del directorio **_dspace-jspui_**
 
 Dentro de la carpeta /[dspace_base]/config/webapps/jspui/ mostramos las carpetas basicas que se modificaran 
 
