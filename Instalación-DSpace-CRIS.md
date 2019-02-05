@@ -83,7 +83,7 @@ Please relaunch the script... founded a transaction commit operation to save Res
 
 Nota: Ejecutar por segunda vez
 
-`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-demo.xls`
+`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
 
 ```
 Warning:  Usage of a local non-builtin name
