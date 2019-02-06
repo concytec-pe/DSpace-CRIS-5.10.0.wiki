@@ -46,15 +46,6 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 
 `sudo apt-get --assume-yes install tomcat8`
 
-**TODO: Falta añadir verificación y configuración según http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/Prepare_Ubuntu/S05/Ubuntu-14.04
-* Allow Tomcat to listen on ports "80" and "443"
-* Setup Tomcat admin users
-* Java environment settings for Tomcat webapp server
-* Setup Tomcat server permissions
-* Setup user permissions
-* Restart the Tomcat server
-* Post Tomcat installation checks
-
 ### Configuración del Tomcat8 para que funcione en puerto 80 y 443
 
 #### Editar el archivo '/etc/default/tomcat8' cambiando el parametro AUTHBIND:
@@ -190,7 +181,10 @@ Nota: La dirección que se menciona en "file:/dspace" hace referencia a la ubica
 
 #### Cambiar usuario y grupo de asignación de la política:
 
-`sudo chown root:tomcat8 /etc/tomcat8/policy.d/05dspace.policy`
+```
+sudo chown root:tomcat8 /etc/tomcat8/policy.d/05dspace.policy
+sudo chmod 640 /etc/tomcat8/policy.d/05dspace.policy
+```
 
 #### Agregar usurio dspace y tomcat8 a grupos tomcat8 y dspace respectivamente:
 ```
@@ -207,6 +201,8 @@ dspace : dspace tomcat8
 ```
 
 #### Iniciar o Reiniciar el Tomcat8 (en caso de que lo haya dejado prendido):
+
+`sudo service tomcat8 restart`
 
 Nota: Validar Resultados
 ```
