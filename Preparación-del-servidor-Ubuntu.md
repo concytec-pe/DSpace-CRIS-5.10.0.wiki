@@ -46,6 +46,10 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 
 `sudo apt-get --assume-yes install tomcat8`
 
+Reiniciar Servidor:
+
+`sudo reboot`
+
 ### Configuración del Tomcat8 para que funcione en puerto 80 y 443
 
 #### Editar el archivo '/etc/default/tomcat8' cambiando el parametro AUTHBIND:
