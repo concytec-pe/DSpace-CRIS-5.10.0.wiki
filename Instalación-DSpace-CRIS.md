@@ -20,7 +20,12 @@ mv DSpace/ dspace-parent
 ```
 cd dspace-parent/
 nano build.properties
+
 ```
+Editar las variables _**dspace.baseUrl**_ y _**solr.server**_ a 
+`dspace.baseUrl = http://localhost`
+`solr.server=http://localhost/solr`
+
 
 ### Compilar Dspace con Maven
 
