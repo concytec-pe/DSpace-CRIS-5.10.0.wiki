@@ -47,7 +47,7 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 
 `sudo apt-get --assume-yes install tomcat8`
 
-### Probar el Tomcat8 en el Navegdor
+### Probar el Tomcat8 en el Navegador
 `127.0.0.1:8080`
 
 ### Configuración del Tomcat8 para que funcione en puerto 80 y 443
@@ -155,8 +155,15 @@ Nota: en el atributo "password" de la etiqueta <user> debajo de <role>  se agreg
 Nota: Aumentar la cantidad asignada al Tomcat, puede variar en función a las necesidades del Repositorio, pero por defecto esta vendría a ser la cantidad.
 
 ```
-JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF-8 -Xmx2048m -Xms1024m -XX:MaxPermSize=1024m -Djava.awt.headless=true -XX:+UseConcMarkSweepGC"
+JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF-8 -Xmx2048m -Xms1024m -Djava.awt.headless=true -XX:+UseConcMarkSweepGC"
 ```
+**Importante:** 
+Los argumentos `-Xmx0000m -Xms0000m` indican cual es la cantidad de memoria RAM que se asignará a JAVA para ejecutar las aplicaciones, donde:
+*  `-Xmx0000m` 
+Indica la mayor cantidad de RAM ha usar. 
+* `-Xms0000m` indica la mínima cantidad ha usar 
+
+En aquella oportunidad optamos por emplear un servidor con 4G de RAM, indicandole a JAVA que la cantidad máxima ha usar será de 2Gb y la cantidad mínima será de 1G (`-Xmx2048m -Xms1024m`). Se recomienda que la cantidad de RAM ha asignar a JAVA debe ser la mitad del total.
 
 Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8, esto permite que tanto el usuario tomcat8 como el usuario dspace puedan escribir en los logs del `/dspace/logs UMASK=0007`
 
