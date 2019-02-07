@@ -1,10 +1,11 @@
+### Una véz instalado el Ubuntu 16.04, procederá a reiniciar.
+
 ## 1. Actualización de Ubuntu
 
 ```
 sudo apt-get update
 sudo apt-get --assume-yes upgrade
 ```
-
 ## Crear cuenta Unix dspace:
 ```
 sudo useradd -m dspace
@@ -46,9 +47,8 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 
 `sudo apt-get --assume-yes install tomcat8`
 
-Reiniciar Servidor:
-
-`sudo reboot`
+### Probar el Tomcat8 en el Navegdor
+`127.0.0.1:8080`
 
 ### Configuración del Tomcat8 para que funcione en puerto 80 y 443
 
@@ -163,6 +163,15 @@ Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8,
 #### Habilita el gestor de seguridad de Java.
 
 `TOMCAT8_SECURITY=yes`
+
+### Reiniciar el Tomcat8
+
+`sudo service tomcat8 restart`
+
+**Opcional:**
+Para iniciar o reiniciar el tomcat8 y ver los logs:
+
+`sudo service tomcat8 restart && sudo tail -f /var/log/tomcat8/catalina.out`
 
 #### Política de Seguridad
 
