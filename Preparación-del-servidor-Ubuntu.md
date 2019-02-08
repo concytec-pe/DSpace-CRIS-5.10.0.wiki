@@ -95,7 +95,9 @@ sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
 -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:32 80
 ```
 
-#### Editar el archivo 'server.xml' y ubicar el conector para el puerto 8080 para cambiarlo a puerto 80 debe quedar como el siguiente codigo:
+Editar el archivo 'server.xml' y ubicar el conector para el puerto 8080 para cambiarlo a puerto 80 debe quedar como el siguiente codigo:
+
+`sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default`
 
 `sudo nano /var/lib/tomcat8/conf/server.xml`
 
