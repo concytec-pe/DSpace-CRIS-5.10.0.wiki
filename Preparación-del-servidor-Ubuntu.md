@@ -354,11 +354,7 @@ exit
 
 `sudo nano /etc/mailname`
 
-## 7. Configuración de variables de entorno
-
-**TODO: Falta completar según http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/Prepare_Ubuntu/S08
-
-## 8. Instalar git
+## 7. Instalar git
 
 `sudo apt-get --assume-yes install git`
 
@@ -367,10 +363,6 @@ Verificación de Resultados
 `git --version`
 
 `git version 2.17.1`
-
-## 9. Verificación de la instalación
-
-**TODO: Falta completar según http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/Prepare_Ubuntu/S09
 
 
 
