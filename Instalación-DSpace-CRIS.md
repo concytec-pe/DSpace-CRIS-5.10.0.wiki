@@ -14,19 +14,6 @@ cd ~/cris_installation
 git clone https://github.com/concytec-pe/DSpace.git
 mv DSpace/ dspace-parent
 ```
-
-### Configurar archivo build.properties 
-
-```
-cd dspace-parent/
-nano build.properties
-
-```
-Editar las variables _**dspace.baseUrl**_ y _**solr.server**_ a 
-`dspace.baseUrl = http://localhost`
-`solr.server=http://localhost/solr`
-
-
 ### Compilar Dspace con Maven
 
 ```
@@ -35,7 +22,7 @@ mvn package -Dhttps.protocols=TLSv1.2
 exit
 ```
  
-### Construir Dspace'
+### Construir Dspace
 
 Crear carpeta 'dspace' en la raíz y cambiar permisos, de manera recursiva, hacia el usuario y grupo dspace 
 Nota Entrar con algún usuario con permisos de administrador
