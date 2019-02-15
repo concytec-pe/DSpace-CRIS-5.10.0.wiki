@@ -64,7 +64,8 @@ Administrator account created
 
 ### Cargar modulos CRIS
 
-`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
+`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec_es_PE.xls
+`
 
 ```
 Warning:  Usage of a local non-builtin name
@@ -75,7 +76,8 @@ Please relaunch the script... founded a transaction commit operation to save Res
 
 Nota: Ejecutar por segunda vez
 
-`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
+`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec_es_PE.xls
+`
 
 ```
 Warning:  Usage of a local non-builtin name
@@ -84,6 +86,11 @@ Research object already founded- skip events
 ```
 
 `exit`
+
+### Agregar Esquema Thesis
+
+`sh dspace registry-loader -metadata /dspace/config/registries/thesis-types.xml`
+
 
 ### Crear enlaces simbólicos en la carpeta webapps del tomcat8
 Nota: Se debe haber iniciado con algún usuario sudo
