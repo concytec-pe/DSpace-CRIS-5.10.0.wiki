@@ -42,6 +42,10 @@ ant fresh_install
 
 Nota: Después de que se muestre el mensaje BUILD SUCCESS se creará una carpeta 'dspace' por defecto en la raíz
 
+### Apagar el servidor Web Tomcat8
+
+`sudo service tomcat8 stop`
+
 ### Crear usuario administrador
 ```
 su dspace
@@ -113,7 +117,7 @@ sudo ln -s /dspace/webapps/solr /var/lib/tomcat8/webapps/solr
 
 ### Iniciar tomcat8 y abrir navegador: iniciar Tomcat8 y ver Logs:
 
-`sudo service tomcat8 restart && tail -f /var/log/tomcat8/catalina.out`
+`sudo service tomcat8 start && tail -f /var/log/tomcat8/catalina.out`
 
 #### Ver Logs del Dspace:
 
