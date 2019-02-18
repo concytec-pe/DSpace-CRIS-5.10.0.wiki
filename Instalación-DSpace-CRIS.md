@@ -71,13 +71,6 @@ Administrator account created
 `sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec_es_PE.xls
 `
 
-```
-Warning:  Usage of a local non-builtin name
-Build research object - journals
-Build research object - events
-Please relaunch the script... founded a transaction commit operation to save Research Object type... now you can continue
-```
-
 Nota: Ejecutar por segunda vez
 
 `sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec_es_PE.xls
