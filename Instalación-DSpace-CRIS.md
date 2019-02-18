@@ -82,9 +82,6 @@ Nota: Ejecutar por segunda vez
 `sh dspace registry-loader -metadata /dspace/config/registries/thesis-types.xml`
 
 
-### Crear enlaces simbólicos en la carpeta webapps del tomcat8
-Nota: Se debe haber iniciado con algún usuario sudo
-
 ### Renombrar la carpeta ROOT alojada en webapps o borrarla:
 
 ```
@@ -92,7 +89,6 @@ sudo service tomcat8 stop
 cd /var/lib/tomcat8/webapps/
 sudo rm -dfrv ROOT/
 ```
-
 ### Alojar enlaces simbólicos en la carpeta webapps:
 
 ```
