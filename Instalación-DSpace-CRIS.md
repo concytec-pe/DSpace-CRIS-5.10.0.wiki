@@ -82,13 +82,6 @@ Nota: Ejecutar por segunda vez
 
 `sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec_es_PE.xls
 `
-
-```
-Warning:  Usage of a local non-builtin name
-Research object already founded- skip journals
-Research object already founded- skip events
-```
-
 `exit`
 
 ### Agregar Esquema Thesis
