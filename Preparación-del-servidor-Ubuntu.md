@@ -122,34 +122,6 @@ Editar el archivo 'server.xml' y ubicar el conector para el puerto 8080 para cam
 ```
 Nota: Guardar una vez editado
 
-#### Editar `/etc/tomcat8/tomcat-users.xml` el archivo Configurar usuario administrador para Tomcat8:
-
-`sudo nano /etc/tomcat8/tomcat-users.xml`
-
-Nota: Agregar dentro de la etiqueta '<tomcat-users>` las siguientes lineas:
-
-##### Antes:
-```
-<tomcat-users xmlns="http://tomcat.apache.org/xml"
-              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-              xsi:schemaLocation="http://tomcat.apache.org/xml tomcat-users.xs$
-              version="1.0">
-</tomcat-users>
-```
-##### Como debe quedar:
-```
-<tomcat-users xmlns="http://tomcat.apache.org/xml"
-              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-              xsi:schemaLocation="http://tomcat.apache.org/xml tomcat-users.xs$
-              version="1.0">
-  <role rolename="manager-gui"/>
-  <role rolename="manager-jmx"/>
-  <user username="dspace" password="dspace" roles="manager-gui,manager-jmx"/>
-</tomcat-users>
-```
-
-Nota: en el atributo "password" de la etiqueta <user> debajo de <role>  se agregará la contraseña que se le asignará.
-
 #### Configurar variables de entornos para el servidor de aplicación Tomcat:
 
 `sudo nano /etc/default/tomcat8`
