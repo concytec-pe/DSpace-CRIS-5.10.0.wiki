@@ -1,4 +1,3 @@
-### Una véz instalado el Ubuntu 16.04, procederá a reiniciar.
 
 ## 1. Actualización de Ubuntu
 
