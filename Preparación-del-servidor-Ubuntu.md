@@ -5,7 +5,7 @@
 sudo apt-get update
 sudo apt-get --assume-yes upgrade
 ```
-## Crear cuenta Unix dspace:
+### Crear cuenta Unix dspace:
 ```
 sudo useradd -m dspace
 sudo passwd dspace #dspace
@@ -41,8 +41,15 @@ Java home: /usr/lib/jvm/java-8-openjdk-amd64/jre
 Default locale: es_PE, platform encoding: UTF-8
 OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 ```
+## 4. Instalación de Apache Ant
 
-## 4. Instalación y configuración de Tomcat
+`sudo apt-get --assume-yes install ant`
+
+Validar la instalación de Ant
+
+ant -version
+
+## 5. Instalación y configuración de Tomcat
 
 `sudo apt-get --assume-yes install tomcat8`
 
@@ -204,7 +211,7 @@ Nota: Validar Resultados
 20-Jan-2019 13:16:10.619 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in 2037 ms
 ```
 
-#### 5. Instalación de Postgres
+## 6. Instalación de Postgres
 
 `sudo apt-get --assume-yes install postgresql postgresql-contrib`
 ***sudo apt-get --assume-yes install postgresql postgresql-contrib libpg-java**
@@ -221,12 +228,10 @@ psql -V
 
 #### Cambiar permisos de usuarios de base de datos a solo "trust":
 
-`sudo su`
-
 ```
-sed -i 's/ident/trust/' /etc/postgresql/10/main/pg_hba.conf
-sed -i 's/md5/trust/' /etc/postgresql/10/main/pg_hba.conf
-sed -i 's/peer/trust/' /etc/postgresql/10/main/pg_hba.conf
+sudo sed -i 's/ident/trust/' /etc/postgresql/10/main/pg_hba.conf
+sudo sed -i 's/md5/trust/' /etc/postgresql/10/main/pg_hba.conf
+sudo sed -i 's/peer/trust/' /etc/postgresql/10/main/pg_hba.conf
 ```
 
 `nano  /etc/postgresql/10/main/pg_hba.conf`
@@ -259,6 +264,7 @@ host    all             all             ::1/128                 trust
 
 
 ##### Agregar al final del archivo "pg_hba.conf":
+`sudo su`
 
 `echo "local dspace dspace md5" >> /etc/postgresql/10/main/pg_hba.conf`
 
@@ -315,7 +321,7 @@ psql -U postgres dspace -c "CREATE EXTENSION pgcrypto;"
 exit
 ```
 
-## 6. Instalación de servidor Postfix
+## 7. Instalación de servidor Postfix
 
 `sudo apt-get --assume-yes install postfix`
 
@@ -325,7 +331,7 @@ exit
 
 `sudo nano /etc/mailname`
 
-## 7. Instalar git
+## 8. Instalar git
 
 `sudo apt-get --assume-yes install git`
 
