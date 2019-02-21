@@ -62,13 +62,12 @@ Administrator account created
 
 #### Cargar modulos CRIS
 
-`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec_es_PE.xls
-`
+`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec_es_PE.xls`
 
 Nota: Ejecutar por segunda vez
 
-`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec_es_PE.xls
-`
+`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec_es_PE.xls`
+
 `exit`
 
 #### Agregar Esquema Thesis
