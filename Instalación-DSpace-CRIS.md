@@ -51,7 +51,7 @@ Se mostrará la siguiente salida y se deberá ingresar los datos correspondiente
 E-mail address: dspace
 First name: dspace
 Last name: dspace
-Select one of the following languages: es_PE,en,pt_BR
+Select one of the following languages: es,en
 Language: es_PE
 Password will not display on screen.
 Password: #dspace
