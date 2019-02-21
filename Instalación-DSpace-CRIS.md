@@ -1,13 +1,13 @@
 ## Instalación del DSpace CRIS 5.10
 
-### Descargar Dspace CRIS 5.10 
+#### Descargar Dspace CRIS 5.10 
 
 ```
 sudo su dspace 
 cd ~
 git clone https://github.com/concytec-pe/DSpace.git dspace-src
 ```
-### Compilar Dspace con Maven
+#### Compilar Dspace con Maven
 
 ```
 cd dspace-src
@@ -15,7 +15,7 @@ mvn package -Dhttps.protocols=TLSv1.2
 exit
 ```
  
-### Construir Dspace
+#### Construir Dspace
 
 Crear carpeta 'dspace' en la raíz y cambiar permisos, de manera recursiva, hacia el usuario y grupo dspace 
 Nota Entrar con algún usuario con permisos de administrador
@@ -25,7 +25,7 @@ sudo mkdir /dspace
 sudo chown -R dspace:dspace /dspace
 ```
 
-### Generar el dspace
+#### Generar el dspace
 
 ```
 su dspace
@@ -35,17 +35,17 @@ ant fresh_install
 
 Nota: Después de que se muestre el mensaje BUILD SUCCESS se creará una carpeta 'dspace' por defecto en la raíz
 
-### Apagar el servidor Web Tomcat8
+#### Apagar el servidor Web Tomcat8
 
 `sudo service tomcat8 stop`
 
-### Crear usuario administrador
+#### Crear usuario administrador
 ```
 su dspace
 cd /dspace/bin/
 sh dspace create-administrator
 ```
-
+Se mostrará la siguiente salida y se deberá ingresar los datos correspondientes:
 ```
 E-mail address: dspace
 First name: dspace
@@ -59,7 +59,7 @@ Is the above data correct? (y or n): y
 Administrator account created
 ```
 
-### Cargar modulos CRIS
+#### Cargar modulos CRIS
 
 `sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec_es_PE.xls
 `
@@ -70,19 +70,19 @@ Nota: Ejecutar por segunda vez
 `
 `exit`
 
-### Agregar Esquema Thesis
+#### Agregar Esquema Thesis
 
 `sh dspace registry-loader -metadata /dspace/config/registries/thesis-types.xml`
 
 
-### Renombrar la carpeta ROOT alojada en webapps o borrarla:
+#### Renombrar la carpeta ROOT alojada en webapps o borrarla:
 
 ```
 sudo service tomcat8 stop
 cd /var/lib/tomcat8/webapps/
 sudo rm -dfrv ROOT/
 ```
-### Alojar enlaces simbólicos en la carpeta webapps:
+#### Alojar enlaces simbólicos en la carpeta webapps:
 
 ```
 sudo ln -s /dspace/webapps/jspui /var/lib/tomcat8/webapps/ROOT
@@ -90,7 +90,7 @@ sudo ln -s /dspace/webapps/oai /var/lib/tomcat8/webapps/oai
 sudo ln -s /dspace/webapps/solr /var/lib/tomcat8/webapps/solr
 ```
 
-### Iniciar tomcat8 y abrir navegador: iniciar Tomcat8 y ver Logs:
+#### Iniciar tomcat8 y abrir navegador: iniciar Tomcat8 y ver Logs:
 
 `sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out`
 
