@@ -1,23 +1,16 @@
 ## Instalación del DSpace CRIS 5.10
 
-### Crear carpeta build el directorio personal del usuario dspace
-
-```
-su dspace 
-mkdir ~/cris_installation
-cd ~/cris_installation
-```
-
 ### Descargar Dspace CRIS 5.10 
 
 ```
-git clone https://github.com/concytec-pe/DSpace.git
-mv DSpace/ dspace-parent
+sudo su dspace 
+cd ~
+git clone https://github.com/concytec-pe/DSpace.git dspace-src
 ```
 ### Compilar Dspace con Maven
 
 ```
-cd dspace-parent/
+cd dspace-src
 mvn package -Dhttps.protocols=TLSv1.2
 exit
 ```
@@ -36,7 +29,7 @@ sudo chown -R dspace:dspace /dspace
 
 ```
 su dspace
-cd ~/cris_installation/dspace-parent/dspace/target/dspace-installer/
+cd ~/dspace-src/dspace/target/dspace-installer/
 ant fresh_install
 ```
 
