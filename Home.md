@@ -1,4 +1,4 @@
-# Wiki del DSpace-CRIS 5.10 del CONCYTEC
+# Wiki de la Versión de DSpace-CRIS 5.10 del CONCYTEC
 
 ## Manual de instalación
 
