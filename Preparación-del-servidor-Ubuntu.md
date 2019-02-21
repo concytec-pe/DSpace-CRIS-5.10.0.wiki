@@ -11,47 +11,59 @@ sudo useradd -m dspace
 sudo passwd dspace #dspace
 ```
 
+***
+
 ## 2. Instalación de Java
 
 `sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-jdk`
 
-Verificación:
+**Verificación:**
 
 `sudo update-java-alternatives -l`
 
-En Ubuntu 18.04 se debería visualizar lo siguiente:
+**Se muestra como salida:**
 
 `java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64`
+
+***
+
 
 ## 3. Instalación de Maven
 
 `sudo apt-get --assume-yes install maven`
 
-Verificación:
+**Verificación:**
 
 `mvn -version`
 
-En Ubuntu 18.04 se debería visualizar lo siguiente:
+**Se muestra como salida:**
 
-```
-Apache Maven 3.5.2
-Maven home: /usr/share/maven
-Java version: 1.8.0_191, vendor: Oracle Corporation
-Java home: /usr/lib/jvm/java-8-openjdk-amd64/jre
-Default locale: es_PE, platform encoding: UTF-8
-OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
-```
+`Apache Maven 3.5.2`
+`Maven home: /usr/share/maven`
+`Java version: 1.8.0_191, vendor: Oracle Corporation`
+`Java home: /usr/lib/jvm/java-8-openjdk-amd64/jre`
+`Default locale: es_PE, platform encoding: UTF-8`
+`OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"`
+
 ## 4. Instalación de Apache Ant
 
 `sudo apt-get --assume-yes install ant`
 
-Validar la instalación de Ant
+**Verificación:**
 
-ant -version
+`ant -version`
+
+**Se muestra como salida:**
+
+`Apache Ant(TM) version 1.10.3 compiled on July 19 2018`
+
+***
 
 ## 5. Instalación y configuración de Tomcat
 
 `sudo apt-get --assume-yes install tomcat8`
+
+**Verificación**
 
 ### Probar el Tomcat8 en el Navegador
 `127.0.0.1:8080`
@@ -62,12 +74,7 @@ ant -version
 
 `sudo nano /etc/default/tomcat8`
 
-```
-If you run Tomcat on port numbers that are all higher than 1023, then you
-do not need authbind.  It is used for binding Tomcat to lower port numbers.
-NOTE: authbind works only with IPv4.  Do not enable it when using IPv6.
-(yes/no, default: no)
-```
+**Agregar el siguiente valor:**
 
 `AUTHBIND=yes`
 
