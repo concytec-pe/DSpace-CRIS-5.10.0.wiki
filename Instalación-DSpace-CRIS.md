@@ -37,6 +37,7 @@ Nota: Después de que se muestre el mensaje BUILD SUCCESS se creará una carpeta
 
 #### Apagar el servidor Web Tomcat8
 
+En caso el tomcat8 este ejecutandose 
 `sudo service tomcat8 stop`
 
 #### Crear usuario administrador
