@@ -38,12 +38,16 @@ sudo passwd dspace #dspace
 
 **Se muestra como salida:**
 
-`Apache Maven 3.5.2`
-`Maven home: /usr/share/maven`
-`Java version: 1.8.0_191, vendor: Oracle Corporation`
-`Java home: /usr/lib/jvm/java-8-openjdk-amd64/jre`
-`Default locale: es_PE, platform encoding: UTF-8`
-`OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"`
+```
+Apache Maven 3.5.2
+Maven home: /usr/share/maven
+Java version: 1.8.0_191, vendor: Oracle Corporation
+Java home: /usr/lib/jvm/java-8-openjdk-amd64/jre
+Default locale: es_PE, platform encoding: UTF-8
+OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
+```
+
+***
 
 ## 4. Instalación de Apache Ant
 
@@ -68,7 +72,7 @@ sudo passwd dspace #dspace
 ### Probar el Tomcat8 en el Navegador
 `127.0.0.1:8080`
 
-### Configuración del Tomcat8 para que funcione en puerto 80 y 443
+#### Configuración del Tomcat8 para que funcione en puerto 80 y 443
 
 #### Editar el archivo '/etc/default/tomcat8' cambiando el parametro AUTHBIND:
 
@@ -91,12 +95,15 @@ Nota: Guardar y salir.
 ```
 sudo chmod 0755 /etc/authbind/byport/80
 sudo chmod 0755 /etc/authbind/byport/443
+
 ```
 
 #### Cambiar usuario y grupo de asignación:
+
 ```
 sudo chown tomcat8:tomcat8 /etc/authbind/byport/80
 sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
+
 ```
 
 #### Validar resultados:
@@ -158,7 +165,7 @@ Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8,
 
 `TOMCAT8_SECURITY=yes`
 
-### Reiniciar el Tomcat8
+#### Reiniciar el Tomcat8
 
 `sudo service tomcat8 restart`
 
@@ -217,6 +224,8 @@ Nota: Validar Resultados
 20-Jan-2019 13:16:10.604 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-80"]
 20-Jan-2019 13:16:10.619 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in 2037 ms
 ```
+
+***
 
 ## 6. Instalación de Postgres
 
@@ -327,6 +336,8 @@ Enter it again: dspace
 psql -U postgres dspace -c "CREATE EXTENSION pgcrypto;"
 exit
 ```
+
+***
 
 ## 7. Instalación de servidor Postfix
 
