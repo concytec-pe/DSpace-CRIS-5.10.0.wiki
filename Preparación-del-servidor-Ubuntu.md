@@ -8,8 +8,9 @@ sudo apt-get --assume-yes upgrade
 #### Crear cuenta Unix dspace:
 ```
 sudo useradd -m dspace
-sudo passwd dspace #dspace
+sudo passwd dspace 
 ```
+_Contraseña: dspace_
 
 ***
 
@@ -72,9 +73,9 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 ### Probar el Tomcat8 en el Navegador
 `127.0.0.1:8080`
 
-#### Configuración del Tomcat8 para que funcione en puerto 80 y 443
+### Configuración del Tomcat8 para que funcione en puerto 80 y 443
 
-#### Editar el archivo '/etc/default/tomcat8' cambiando el parametro AUTHBIND:
+Editar el archivo '/etc/default/tomcat8' cambiando el parametro AUTHBIND:
 
 `sudo nano /etc/default/tomcat8`
 
@@ -159,7 +160,9 @@ Indica la mayor cantidad de RAM ha usar.
 
 En aquella oportunidad optamos por emplear un servidor con 4G de RAM, indicandole a JAVA que la cantidad máxima ha usar será de 2Gb y la cantidad mínima será de 1G (`-Xmx2048m -Xms1024m`). Se recomienda que la cantidad de RAM ha asignar a JAVA debe ser la mitad del total.
 
-Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8, esto permite que tanto el usuario tomcat8 como el usuario dspace puedan escribir en los logs del `/dspace/logs UMASK=0007`
+Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8, esto permite que tanto el usuario tomcat8 como el usuario dspace puedan escribir en los logs del `[dspace-base]/logs `
+
+`UMASK = 0007`
 
 #### Habilita el gestor de seguridad de Java.
 
