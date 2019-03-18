@@ -1,4 +1,4 @@
-# Wiki de la Versión de DSpace-CRIS 5.10 del CONCYTEC
+# Wiki DSpace-CRIS 5.x - Personalización para Perú
 
 ## Manual de instalación
 
