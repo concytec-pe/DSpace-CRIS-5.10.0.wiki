@@ -1,11 +1,12 @@
 # Wiki DSpace-CRIS 5.x - Personalización para Perú
 
 ## Comunicación
-Wiki: https://github.com/concytec-pe/DSpace/wiki
-Código: https://github.com/concytec-pe/DSpace - Branch dspace-5_x_x-cris-peru
-Mailing list: dspace-cris-peru@groups.google.com
-Canal Slack - técnico: #dspace-cris https://dspace-org.slack.com/messages/CBTMASJP3/details/
-Carpeta Google Drive - https://drive.google.com/drive/u/2/folders/1TQlt2ufjiqCVtra19-U095MiTFHwtUqB
+
+* Wiki: https://github.com/concytec-pe/DSpace/wiki
+* Código: https://github.com/concytec-pe/DSpace - Branch dspace-5_x_x-cris-peru
+* Mailing list: dspace-cris-peru@groups.google.com
+* Canal Slack - técnico: #dspace-cris https://dspace-org.slack.com/messages/CBTMASJP3/details/
+* Carpeta Google Drive - https://drive.google.com/drive/u/2/folders/1TQlt2ufjiqCVtra19-U095MiTFHwtUqB
 
 ## Instalación
 
