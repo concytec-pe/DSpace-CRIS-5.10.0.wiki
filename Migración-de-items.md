@@ -175,6 +175,7 @@ Archive:  ITEM@CONCYTEC-469.zip
 Leer el archivo `"mets.xml"` y buscar la etiqueta con los atributos `LABEL="Parent of this DSpace Object" y TYPE="AIP Parent Link"`
 
 Dentro de la etiqueta `<mptr>` se encuentra un atributo llamado `xlink:href="CONCYTEC/63"`, este atributo indica que el paquete de la colección, en donde el archivo ITEM@CONCYTEC-469.zip se encuentra registrado, se llama COLLECTION@CONCYTEC-63.zip.
+
 <code><pre><structMap ID="struct_13" LABEL="Parent" TYPE="LOGICAL">
 <div ID="div_14" LABEL="Parent of this DSpace Object" TYPE="AIP Parent Link">
 <mptr ID="mptr_15" LOCTYPE="HANDLE" xlink:type="simple" xlink:href="CONCYTEC/63"/>
@@ -217,12 +218,11 @@ Modificar
 
 Nota: Una vez encontradas las linea siguiente línea se procederá a borrarla
 
-`
 <div ID="div_574" TYPE="DSpace ITEM">
   <mptr ID="mptr_575" LOCTYPE="HANDLE" xlink:type="simple" xlink:href="CONCYTEC/469"/>
   <mptr ID="mptr_576" LOCTYPE="URL" xlink:type="simple" xlink:href="ITEM@CONCYTEC-469.zip"/>
 </div>
-`
+
 
 * Nota:	Se puede ver que en las etiquetas `<mptr>` el atributo `xlink:href` hace referencia al `ITEM@CONCYTEC-469.zip`
 
