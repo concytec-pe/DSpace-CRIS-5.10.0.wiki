@@ -81,14 +81,14 @@ Añadir la siguiente linea en el archivo messages_es_PE.properties
 En el archivo cris-relationpreference.xml  ubicado en `[dspace-5_x_x-cris]/dspace/config/spring/cris/`
 debe añadir el siguiente código 
 
-   <pre><bean id="relationEVENTVSItemConfiguration" 
+   <pre><code><bean id="relationEVENTVSItemConfiguration" 
             class="org.dspace.app.cris.configuration.RelationConfiguration">                 
                 <property name="relationName" value="crisevents.publications" />
                 <property name="relationClass" value="org.dspace.content.Item" />
                 <property name="query">
                         <value>dc.relation.conference_authority:{0}</value>
                 </property>
-        </bean></pre>
+        </bean></code></pre>
 
 
 
