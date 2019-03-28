@@ -26,17 +26,17 @@ Ingresar al sistema CRIS
 
 En el archivo cris-processor.xml ubicado en /[dspacecris-base]/config/spring/cris/ agregar en nombre del buscador eventsnombrecorto para la entidad events:
  
-`
+```
 <entry key="events">
  	<list>
 		<bean class="org.dspace.app.webui.cris.components.BrowseProcessor">
 			<property name="browseNames">
-	<list>						        <value>eventsnombrecorto</value>
-</list>  					</property>
-	</bean>
-</list>
+	     <list>						        <value>eventsnombrecorto</value>
+             </list>  					</property>
+	        </bean>
+        </list>
 </entry>
-`
+```
 
 ## Filtros de búsqueda 
 ### Navegación completa de un solo nivel
@@ -78,10 +78,10 @@ Añadir la siguiente linea en el archivo messages_es_PE.properties
 
 ## Configuración para relacionar entidades 
 ### Archivo de preferencia de relaciones
-En el archivo cris-relationpreference.xml  ubicado en `[dspace-5_x_x-cris]/dspace/config/spring/cris/`
-debe añadir el siguiente código 
-
-  <pre><code>
+En el archivo cris-relationpreference.xml  ubicado en `[dspace-src]/dspace/config/spring/cris/`
+debe añadir una nueva relación mediante el siguiente código 
+Referencia: https://github.com/4Science/DSpace/blob/dspace-5_x_x-cris/dspace/config/spring/cris/cris-relationpreference.xml
+```
 <bean id="relationEVENTVSItemConfiguration" 
             class="org.dspace.app.cris.configuration.RelationConfiguration">                 
                 <property name="relationName" value="crisevents.publications" />
@@ -90,9 +90,74 @@ debe añadir el siguiente código
                         <value>dc.relation.conference_authority:{0}</value>
                 </property>
         </bean>
-</code></pre>
+```
+
+En el archivo cris-components.xml ubicado en `[dspace-src]/dspace/config/spring/cris/` debe agregar un componente para visualizarlo 
+Referencia: https://github.com/4Science/DSpace/blob/dspace-5_x_x-cris/dspace/config/spring/cris/cris-components.xml#L39
+
+```
+<!-- Publication list for Event dynamic entity -->
+	<bean id="publicationlistforevents"
+		class="org.dspace.app.webui.cris.components.ItemsConfigurerComponent">
+		<property name="relationConfiguration" ref="relationEVENTVSItemConfiguration" />
+		<property name="commonFilter"><util:constant static- field="org.dspace.app.webui.cris.util.RelationPreferenceUtil.HIDDEN_FILTER" /></property>		
+		<property name="target" value="org.dspace.app.cris.model.ResearchObject" />
+		<property name="facets" ref="facetsItemConfiguration"/>		
+		<property name="types">
+			<map>
+				<entry key="selected" value-ref="selectedPublicationForEventComponent" />				
+				<entry key="all" value-ref="allPublicationForEventComponent" />
+			</map>
+		</property>
 
 
+        </bean>
+	
+	<bean id="selectedPublicationForEventComponent" class="org.dspace.app.webui.cris.components.BeanFacetComponent">
+		<property name="componentIdentifier" value="selected" />
+		<property name="facetQuery">
+			<value>relationpreferences.crisevents.publications.selected:{1}
+			</value>
+		</property>
+		<property name="order">
+			<value>asc</value>
+		</property>
+		<property name="rpp">
+			<value>20</value>
+		</property>
+		<property name="sortby">
+			<value>1</value>
+		</property>
+	</bean>
 
+	<bean id="allPublicationForEventComponent" class="org.dspace.app.webui.cris.components.BeanFacetComponent">
+		<property name="componentIdentifier" value="all" />
+		<property name="facetQuery">
+			<value>*:*</value>
+		</property>
+		<property name="order">
+			<value>asc</value>
+		</property>
+		<property name="rpp">
+			<value>20</value>
+		</property>
+		<property name="sortby">
+			<value>1</value>
+		</property>
+	</bean>
+```
+Una vez que haya hecho eso, puede crear un cuadro en la configuración de la página del investigador para mostrar dicha relación inversa. El nombre corto de la caja debe coincidir con la clave utilizada en el archivo spring del componente para registrar el componente con el servicio rp, 
 
+Añadir, en la sección doComponentsService -> propery -> map:
+
+```
+                        <map>
+                                <entry key="journalspublications" value-ref="publicationlistforjournals" />
+                                <entry key="eventspublications" value-ref="publicationlistforevents" />
+                        </map>
+
+```
+Crear en la configuración de vista de Events, una caja con el nombre eventspublications, y un custom jsp: dspaceitems
+
+Como jsp personalizado, puede utilizar el que se proporciona aquí fuera de la caja. https://github.com/4Science/DSpace/blob/dspace-5_x_x-cris/dspace-cris/jspui-webapp/src/main/webapp/dspace-cris/jdyna/custom/researchobjects.jsp para que ingreses a researchobjects como valor customjsp en la configuración de la caja
 
