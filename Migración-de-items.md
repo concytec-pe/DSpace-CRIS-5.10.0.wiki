@@ -217,12 +217,12 @@ Modificar
 
 Nota: Una vez encontradas las linea siguiente línea se procederá a borrarla
 
-<code><pre>
+`
 <div ID="div_574" TYPE="DSpace ITEM">
   <mptr ID="mptr_575" LOCTYPE="HANDLE" xlink:type="simple" xlink:href="CONCYTEC/469"/>
   <mptr ID="mptr_576" LOCTYPE="URL" xlink:type="simple" xlink:href="ITEM@CONCYTEC-469.zip"/>
 </div>
-</code></pre>
+`
 
 * Nota:	Se puede ver que en las etiquetas `<mptr>` el atributo `xlink:href` hace referencia al `ITEM@CONCYTEC-469.zip`
 
