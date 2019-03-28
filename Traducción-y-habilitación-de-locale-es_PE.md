@@ -1,8 +1,7 @@
 ## Configuración de archivo idioma 
 
 `su [usuario_dspace]`
-
-`[DSpace-src-5_x_x-cris]/dspace-api/src/main/resources/`
+`DSpace-src/dspace-api/src/main/resources/`
 
 Modificar el archivo idioma
 
