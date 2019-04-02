@@ -5,7 +5,7 @@
 
 Modificar el archivo idioma
 
-`nano Messages_es_PE.properties`
+`nano Messages_es.properties`
 
 Guardar el archivo y agregando al nombre de este la cadena "_XX_XX" haciendo referencia al idioma 
 en la ubicación. Ejemplo: Messages_es_PE.properties
@@ -60,7 +60,7 @@ Dar click en "???jsp.layout.navbar-default.language.es_PE???" para ves los cambi
 
 ### Asignar nombre a la opción español 
 
-Modificar el archivo `Messages_es_PE.properties`
+Modificar el archivo `Messages_es.properties`
 
 Añadir el siguiente código 
 jsp.layout.navbar-default.language.es_PE  = Castellano
