@@ -162,7 +162,7 @@ En aquella oportunidad optamos por emplear un servidor con 4G de RAM, indicandol
 
 Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8, esto permite que tanto el usuario tomcat8 como el usuario dspace puedan escribir en los logs del `[dspace-base]/logs `
 
-`UMASK = 0007`
+`UMASK=0007`
 
 #### Habilita el gestor de seguridad de Java.
 
@@ -233,8 +233,6 @@ Nota: Validar Resultados
 ## 6. Instalación de Postgres
 
 `sudo apt-get --assume-yes install postgresql postgresql-contrib`
-***sudo apt-get --assume-yes install postgresql postgresql-contrib libpg-java**
-**TODO: Falta completar según http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/Prepare_Ubuntu/S06/Ubuntu-14.04
 
 ```
 sudo su postgres
@@ -253,7 +251,7 @@ sudo sed -i 's/md5/trust/' /etc/postgresql/10/main/pg_hba.conf
 sudo sed -i 's/peer/trust/' /etc/postgresql/10/main/pg_hba.conf
 ```
 
-`nano  /etc/postgresql/10/main/pg_hba.conf`
+`sudo nano  /etc/postgresql/10/main/pg_hba.conf`
 
 ##### Como debe quedar:
 ```
