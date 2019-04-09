@@ -75,6 +75,10 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 
 ### Configuración del Tomcat8 para que funcione en puerto 80 y 443
 
+Apagar el tomcat 
+
+`sudo service tomcat8 stop`
+
 Editar el archivo '/etc/default/tomcat8' cambiando el parametro AUTHBIND:
 
 `sudo nano /etc/default/tomcat8`
