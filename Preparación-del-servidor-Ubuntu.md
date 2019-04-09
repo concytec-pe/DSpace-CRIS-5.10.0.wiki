@@ -226,7 +226,7 @@ dspace : dspace tomcat8
 
 #### Iniciar o Reiniciar el Tomcat8 (en caso de que lo haya dejado prendido):
 
-`sudo service tomcat8 restart`
+`sudo service tomcat8 start`
 
 Nota: Validar Resultados
 ```
