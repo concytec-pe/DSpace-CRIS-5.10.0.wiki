@@ -179,9 +179,12 @@ Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8,
 **Opcional:**
 Para iniciar o reiniciar el tomcat8 y ver los logs:
 
-`sudo service tomcat8 restart && sudo tail -f /var/log/tomcat8/catalina.out`
+`sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out`
 
 #### Política de Seguridad
+
+`sudo service tomcat8 stop`
+
 
 #### Crear política de seguridad para DSpace:
 
