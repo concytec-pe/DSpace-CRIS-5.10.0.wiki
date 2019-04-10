@@ -78,7 +78,6 @@ Nota: Ejecutar por segunda vez
 #### Renombrar la carpeta ROOT alojada en webapps o borrarla:
 
 ```
-sudo service tomcat8 stop
 cd /var/lib/tomcat8/webapps/
 sudo rm -dfrv ROOT/
 ```
