@@ -28,7 +28,7 @@ sudo chown -R dspace:dspace /dspace
 #### Generar el dspace
 
 ```
-su dspace
+sudo su dspace
 cd ~/dspace-src/dspace/target/dspace-installer/
 ant fresh_install
 ```
@@ -42,7 +42,7 @@ En caso el tomcat8 este ejecutandose
 
 #### Crear usuario administrador
 ```
-su dspace
+sudo su dspace
 cd /dspace/bin/
 sh dspace create-administrator
 ```
@@ -62,11 +62,11 @@ Administrator account created
 
 #### Cargar modulos CRIS
 
-`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec_es_PE.xls`
+`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
 
 Nota: Ejecutar por segunda vez
 
-`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec_es_PE.xls`
+`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
 
 `exit`
 
