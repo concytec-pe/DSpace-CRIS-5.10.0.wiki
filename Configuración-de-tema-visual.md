@@ -26,18 +26,31 @@ En la carpeta /[dspace_base]/config/jspui/layaout modificar el código de la sig
 
 
 ### Habilitación de Most-Downloaded, Most-Views y RedLab
-####
+#### Manualmente (Most Downloaded and Most Views)
 Ingresar con el usuario dspace
-
+```
 su dspace
-
+```
 Ubicarse en dspace-base (/dspace/bin)
-
+```
 cd dspace/bin/
-
+```
 Ejecutar la siguiente línea
-
+```
 sh view-and-download-retrieve
-
-
+```
+#### Manualmente (RedLab)
+Ingresar con el usuario dspace
+```
+su dspace
+```
+Ubicarse en dspace-base (/dspace/bin)
+```
+cd dspace/bin/
+```
+Ejecutar la siguiente línea
+```
+sh network-builder
+```
+#### Por medio de Crontab
 
