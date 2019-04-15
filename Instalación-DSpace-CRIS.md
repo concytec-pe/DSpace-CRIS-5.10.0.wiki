@@ -2,7 +2,7 @@
 
 #### Descargar Dspace CRIS 5.10 
 
-Ingresar con el usuario dspace
+Ingresar con el usuario dspace<br/>
 `sudo su dspace`<br/>
 Ubicarse en el directorio personal del usuario **dspace**
 <br/>`cd ~`
