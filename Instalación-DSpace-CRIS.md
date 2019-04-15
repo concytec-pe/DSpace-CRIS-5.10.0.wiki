@@ -6,16 +6,19 @@ Ingresar con el usuario dspace<br/>
 `sudo su dspace`<br/><br/>
 Ubicarse en el directorio personal del usuario **dspace**<br/>
 `cd ~`<br/><br/>
-Clonar el repositorio y renombrando el directorio contenedor con el nombre _dspace-src_<br/>
+Clonar el repositorio y renombrar el directorio contenedor con el nombre _dspace-src_<br/>
 `git clone https://github.com/concytec-pe/DSpace.git dspace-src`<br/><br/>
 
 #### Compilar Dspace con Maven
 
-```
-cd dspace-src
-mvn package -Dhttps.protocols=TLSv1.2
-exit
-```
+Ubicarse dentro del directorio _dspace-src_<br/>
+`cd dspace-src`<br/><br/>
+<br/>
+Compilar
+`mvn package -Dhttps.protocols=TLSv1.2`<br/><br/>
+<br/>
+Salir del usuario _dspace_
+`exit`<br/><br/>
  
 #### Construir Dspace
 
