@@ -2,7 +2,7 @@
 
 #### Descargar Dspace CRIS 5.10 
 Ingresar con el usuario dspace<br/>
-`sudo su dspace `<br/><br/><p style="color:red">Rino<p/>
+`sudo su dspace `<br/>*2
 Ubicarse en el directorio personal del usuario **dspace**<br/>
 `cd ~`<br/>
 Clonar el repositorio y renombrando el directorio contenedor con el nombre _dspace-src_ <br/>
