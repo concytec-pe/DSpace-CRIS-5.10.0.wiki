@@ -1,10 +1,10 @@
 ## Instalación del DSpace CRIS 5.10
 
 #### Descargar Dspace CRIS 5.10 
-Ingresar con el usuario dspace</br>
+Ingresar con el usuario dspace<br/>
 `sudo su dspace `</br>
-Ubicarse en el directorio personal del usuario **dspace**</br>
-`cd ~`</br>
+Ubicarse en el directorio personal del usuario **dspace**<br/>
+`cd ~`<br/>
 Clonar el repositorio y renombrando el directorio contenedor con el nombre _dspace-src_
 `git clone https://github.com/concytec-pe/DSpace.git dspace-src`
 
