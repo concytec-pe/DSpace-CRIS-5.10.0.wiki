@@ -14,10 +14,10 @@ Clonar el repositorio y renombrar el directorio contenedor con el nombre _dspace
 Ubicarse dentro del directorio _dspace-src_<br/>
 `cd dspace-src`<br/><br/>
 <br/>
-Compilar
+Compilar<br/>
 `mvn package -Dhttps.protocols=TLSv1.2`<br/><br/>
 <br/>
-Salir del usuario _dspace_
+Salir del usuario _dspace_<br/>
 `exit`<br/><br/>
  
 #### Construir Dspace
