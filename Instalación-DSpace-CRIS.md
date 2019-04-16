@@ -91,8 +91,8 @@ ant fresh_install
 Una vez terminada la construcción se mostrará lo siguiente:
 
 ```
-    [untar] Expanding: /dspace-pgc/config/GeoLite2-City.tar.gz into /dspace-pgc/config
-   [delete] Deleting: /dspace-pgc/config/GeoLite2-City.tar.gz
+    [untar] Expanding: /dspace/config/GeoLite2-City.tar.gz into /dspace/config
+   [delete] Deleting: /dspace/config/GeoLite2-City.tar.gz
      [echo] 
      [echo] ====================================================================
      [echo]  The DSpace code has been installed.
@@ -100,7 +100,7 @@ Una vez terminada la construcción se mostrará lo siguiente:
      [echo]  To complete installation, you should do the following:
      [echo] 
      [echo]  * Setup your Web servlet container (e.g. Tomcat) to look for your
-     [echo]    DSpace web applications in: /dspace-pgc/webapps/
+     [echo]    DSpace web applications in: /dspace/webapps/
      [echo] 
      [echo]    OR, copy any web applications from /dspace-pgc/webapps/ to
      [echo]    the appropriate place for your servlet container.
@@ -111,11 +111,11 @@ Una vez terminada la construcción se mostrará lo siguiente:
      [echo] 
      [echo]  * Make an initial administrator account (an e-person) in DSpace:
      [echo] 
-     [echo]    /dspace-pgc/bin/dspace create-administrator
+     [echo]    /dspace/bin/dspace create-administrator
      [echo] 
      [echo]  You should then be able to access your DSpace's 'home page':
      [echo] 
-     [echo]    http://localhost:10080/jspui
+     [echo]    http://localhost/jspui
      [echo] 
      [echo] ====================================================================
      [echo]         
