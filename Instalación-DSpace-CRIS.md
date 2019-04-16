@@ -19,54 +19,54 @@ Compilar<br/>
 <br/>
 #### Una vez terminada la compilación se mostrará lo siguiente:
 
-``
-[INFO] Reactor Summary:<br/>
-[INFO] <br/>
-[INFO] DSpace Parent Project .............................. SUCCESS [  1.602 s]<br/>
-[INFO] DSpace Services Framework :: API and Implementation  SUCCESS [  5.365 s]<br/>
-[INFO] DSpace Kernel :: API and Implementation ............ SUCCESS [ 17.728 s]<br/>
-[INFO] Article Metrics :: Modules ......................... SUCCESS [  0.126 s]<br/>
-[INFO] Article Metrics :: All ............................. SUCCESS [  0.091 s]<br/>
-[INFO] Article Metrics :: All :: Retrieve API ............. SUCCESS [  0.481 s]<br/>
-[INFO] DSpace JSP-UI ...................................... SUCCESS [ 15.057 s]<br/>
-[INFO] DSpace CRIS ........................................ SUCCESS [  0.057 s]<br/>
-[INFO] DSpace CRIS :: API ................................. SUCCESS [  0.947 s]<br/>
-[INFO] Article Metrics :: All :: Lookup API ............... SUCCESS [  0.168 s]<br/>
-[INFO] Article Metrics :: PubMed :: Lookup JSP Web ........ SUCCESS [  0.094 s]<br/>
-[INFO] DSpace Addon Modules ............................... SUCCESS [  0.043 s]<br/>
-[INFO] DSpace Kernel :: Additions and Local Customizations  SUCCESS [  8.423 s]<br/>
-[INFO] DSpace XML-UI (Manakin) ............................ SUCCESS [  5.548 s]<br/>
-[INFO] DSpace CRIS :: Web Application Resources ........... SUCCESS [  0.993 s]<br/>
-[INFO] DSpace CRIS :: JSPUI API ........................... SUCCESS [  1.856 s]<br/>
-[INFO] DSpace CRIS :: API ................................. SUCCESS [  0.032 s]<br/>
-[INFO] CRIS :: WS API ..................................... SUCCESS [  0.298 s]<br/>
-[INFO] CRIS Webservices Webapp ............................ SUCCESS [  2.811 s]<br/>
-[INFO] DSpace XML-UI (Manakin) :: Local Customizations .... SUCCESS [ 17.185 s]<br/>
-[INFO] DSpace ResourceSync ................................ SUCCESS [  2.707 s]<br/>
-[INFO] DSpace JSP-UI :: Local Customizations .............. SUCCESS [ 13.926 s]<br/>
-[INFO] DSpace RDF ......................................... SUCCESS [  9.063 s]<br/>
-[INFO] DSpace RDF :: Local Customizations ................. SUCCESS [ 16.685 s]<br/>
-[INFO] DSpace REST :: API and Implementation .............. SUCCESS [ 15.065 s]<br/>
-[INFO] DSpace REST :: Local Customizations ................ SUCCESS [ 20.555 s]<br/>
-[INFO] DSpace SWORD ....................................... SUCCESS [  2.921 s]<br/>
-[INFO] DSpace SWORD :: Local Customizations ............... SUCCESS [ 13.342 s]<br/>
-[INFO] DSpace SWORD v2 .................................... SUCCESS [  5.276 s]<br/>
-[INFO] DSpace SWORD v2 :: Local Customizations ............ SUCCESS [ 15.574 s]<br/>
-[INFO] Apache Solr Webapp ................................. SUCCESS [ 16.400 s]<br/>
-[INFO] DSpace SOLR :: Local Customizations ................ SUCCESS [ 12.129 s]<br/>
-[INFO] DSpace OAI-PMH ..................................... SUCCESS [  4.356 s]<br/>
-[INFO] DSpace OAI-PMH :: Local Customizations ............. SUCCESS [ 14.660 s]<br/>
-[INFO] DSpace ResourceSync :: Local Customizations ........ SUCCESS [ 17.874 s]<br/>
-[INFO] DSpace Assembly and Configuration .................. SUCCESS [01:03 min]<br/>
-[INFO] DSpace XML-UI Mirage2 Theme ........................ SUCCESS [  1.135 s]<br/>
-[INFO] ------------------------------------------------------------------------<br/>
-[INFO] BUILD SUCCESS<br/>
-[INFO] ------------------------------------------------------------------------<br/>
-[INFO] Total time: 05:25 min<br/>
-[INFO] Finished at: 2019-04-16T13:17:33-05:00<br/>
-[INFO] Final Memory: 87M/926M<br/>
-[INFO] ------------------------------------------------------------------------<br/>
-``
+```
+[INFO] Reactor Summary:
+[INFO] 
+[INFO] DSpace Parent Project .............................. SUCCESS [  1.602 s]
+[INFO] DSpace Services Framework :: API and Implementation  SUCCESS [  5.365 s]
+[INFO] DSpace Kernel :: API and Implementation ............ SUCCESS [ 17.728 s]
+[INFO] Article Metrics :: Modules ......................... SUCCESS [  0.126 s]
+[INFO] Article Metrics :: All ............................. SUCCESS [  0.091 s]
+[INFO] Article Metrics :: All :: Retrieve API ............. SUCCESS [  0.481 s]
+[INFO] DSpace JSP-UI ...................................... SUCCESS [ 15.057 s]
+[INFO] DSpace CRIS ........................................ SUCCESS [  0.057 s]
+[INFO] DSpace CRIS :: API ................................. SUCCESS [  0.947 s]
+[INFO] Article Metrics :: All :: Lookup API ............... SUCCESS [  0.168 s]
+[INFO] Article Metrics :: PubMed :: Lookup JSP Web ........ SUCCESS [  0.094 s]
+[INFO] DSpace Addon Modules ............................... SUCCESS [  0.043 s]
+[INFO] DSpace Kernel :: Additions and Local Customizations  SUCCESS [  8.423 s]
+[INFO] DSpace XML-UI (Manakin) ............................ SUCCESS [  5.548 s]
+[INFO] DSpace CRIS :: Web Application Resources ........... SUCCESS [  0.993 s]
+[INFO] DSpace CRIS :: JSPUI API ........................... SUCCESS [  1.856 s]
+[INFO] DSpace CRIS :: API ................................. SUCCESS [  0.032 s]
+[INFO] CRIS :: WS API ..................................... SUCCESS [  0.298 s]
+[INFO] CRIS Webservices Webapp ............................ SUCCESS [  2.811 s]
+[INFO] DSpace XML-UI (Manakin) :: Local Customizations .... SUCCESS [ 17.185 s]
+[INFO] DSpace ResourceSync ................................ SUCCESS [  2.707 s]
+[INFO] DSpace JSP-UI :: Local Customizations .............. SUCCESS [ 13.926 s]
+[INFO] DSpace RDF ......................................... SUCCESS [  9.063 s]
+[INFO] DSpace RDF :: Local Customizations ................. SUCCESS [ 16.685 s]
+[INFO] DSpace REST :: API and Implementation .............. SUCCESS [ 15.065 s]
+[INFO] DSpace REST :: Local Customizations ................ SUCCESS [ 20.555 s]
+[INFO] DSpace SWORD ....................................... SUCCESS [  2.921 s]
+[INFO] DSpace SWORD :: Local Customizations ............... SUCCESS [ 13.342 s]
+[INFO] DSpace SWORD v2 .................................... SUCCESS [  5.276 s]
+[INFO] DSpace SWORD v2 :: Local Customizations ............ SUCCESS [ 15.574 s]
+[INFO] Apache Solr Webapp ................................. SUCCESS [ 16.400 s]
+[INFO] DSpace SOLR :: Local Customizations ................ SUCCESS [ 12.129 s]
+[INFO] DSpace OAI-PMH ..................................... SUCCESS [  4.356 s]
+[INFO] DSpace OAI-PMH :: Local Customizations ............. SUCCESS [ 14.660 s]
+[INFO] DSpace ResourceSync :: Local Customizations ........ SUCCESS [ 17.874 s]
+[INFO] DSpace Assembly and Configuration .................. SUCCESS [01:03 min]
+[INFO] DSpace XML-UI Mirage2 Theme ........................ SUCCESS [  1.135 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 05:25 min
+[INFO] Finished at: 2019-04-16T13:17:33-05:00
+[INFO] Final Memory: 87M/926M
+[INFO] ------------------------------------------------------------------------
+````
 <br/>
 Salir del usuario _dspace_<br/>
 `exit`<br/><br/>
