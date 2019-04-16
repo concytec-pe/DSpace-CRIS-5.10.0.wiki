@@ -18,6 +18,8 @@ Compilar<br/>
 `mvn package -Dhttps.protocols=TLSv1.2`<br/><br/>
 <br/>
 #### Una vez terminada la compilación se mostrará lo siguiente:
+
+´´´
 [INFO] Reactor Summary:
 [INFO] 
 [INFO] DSpace Parent Project .............................. SUCCESS [  1.602 s]
@@ -64,7 +66,7 @@ Compilar<br/>
 [INFO] Finished at: 2019-04-16T13:17:33-05:00
 [INFO] Final Memory: 87M/926M
 [INFO] ------------------------------------------------------------------------
-
+´´´
 <br/>
 Salir del usuario _dspace_<br/>
 `exit`<br/><br/>
