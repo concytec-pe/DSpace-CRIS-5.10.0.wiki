@@ -164,9 +164,9 @@ Indica la mayor cantidad de RAM ha usar.
 
 En aquella oportunidad optamos por emplear un servidor con 4G de RAM, indicandole a JAVA que la cantidad máxima ha usar será de 2Gb y la cantidad mínima será de 1G (`-Xmx2048m -Xms1024m`). Se recomienda que la cantidad de RAM ha asignar a JAVA debe ser la mitad del total.
 
-Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8, esto permite que tanto el usuario tomcat8 como el usuario dspace puedan escribir en los logs del `[dspace-base]/logs `
+Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8, esto permite que tanto el usuario tomcat8 como el usuario dspace puedan escribir en los logs del `[dspace-base]/logs `<br/>
 
-`UMASK=0007`
+`umask 0002`
 
 #### Habilita el gestor de seguridad de Java.
 
