@@ -192,29 +192,29 @@ umask 0006
 * Crear archivos **80** y **443**
 
 ```console
-ubuntu_user@ubuntu:~$: sudo touch /etc/authbind/byport/80
-ubuntu_user@ubuntu:~$: sudo touch /etc/authbind/byport/443
+ubuntu_user@ubuntu:~$ sudo touch /etc/authbind/byport/80
+ubuntu_user@ubuntu:~$ sudo touch /etc/authbind/byport/443
 ```
 
 * Cambiar permisos: 
 
 ```console
-  $ sudo chmod 0755 /etc/authbind/byport/80
-  $ sudo chmod 0755 /etc/authbind/byport/443
+ubuntu_user@ubuntu:~$ sudo chmod 0755 /etc/authbind/byport/80
+ubuntu_user@ubuntu:~$ sudo chmod 0755 /etc/authbind/byport/443
 
 ```
 * Cambiar usuario y grupo de asignación:
 
 ```
-ubuntu_user@ubuntu:~$: sudo chown tomcat8:tomcat8 /etc/authbind/byport/80
-ubuntu_user@ubuntu:~$: sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
+ubuntu_user@ubuntu:~$ sudo chown tomcat8:tomcat8 /etc/authbind/byport/80
+ubuntu_user@ubuntu:~$ sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
 
 ```
 
 * Validar resultados:
 
 ```console
-ubuntu_user@ubuntu:~$: ls -lah /etc/authbind/byport/
+ubuntu_user@ubuntu:~$ ls -lah /etc/authbind/byport/
 ```
 
 * Se muestra como salida:
@@ -229,8 +229,8 @@ ubuntu_user@ubuntu:~$: ls -lah /etc/authbind/byport/
 * Hacer copia de respaldo del archivo **server.xml** con nombre **server.xml.default**
 
 ```console 
-ubuntu_user@ubuntu:~$: sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default`
-ubuntu_user@ubuntu:~$: sudo nano /var/lib/tomcat8/conf/server.xml
+ubuntu_user@ubuntu:~$ sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default`
+ubuntu_user@ubuntu:~$ sudo nano /var/lib/tomcat8/conf/server.xml
 ```
 
 * Ubicar el siguiente conector:
@@ -260,7 +260,7 @@ ubuntu_user@ubuntu:~$: sudo nano /var/lib/tomcat8/conf/server.xml
 #### Configurar variables de entornos para el servidor de aplicación Tomcat:
 
 ```console
-ubuntu_user@ubuntu:~$: sudo nano /etc/default/tomcat8
+ubuntu_user@ubuntu:~$ sudo nano /etc/default/tomcat8
 ```
 
 Aumentar la cantidad asignada al Tomcat, puede variar en función a las necesidades del Repositorio, pero por defecto esta vendría a ser la cantidad.
@@ -287,25 +287,33 @@ Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8,
 
 #### Reiniciar el Tomcat8
 
-`  $ sudo service tomcat8 restart`
+```console
+ubuntu_user@ubuntu:~$ sudo service tomcat8 restart
+```
 
 **Opcional:**
 Para iniciar o reiniciar el tomcat8 y ver los logs:
 
-`  $ sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out`
+```console
+ubuntu_user@ubuntu:~$ sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out
+```
 
 #### Política de Seguridad
 
-`$ sudo service tomcat8 stop`
+```console
+ubuntu_user@ubuntu:~$ sudo service tomcat8 stop
+```
 
 
 #### Crear política de seguridad para DSpace:
 
-`$ sudo nano /etc/tomcat8/policy.d/05dspace.policy`
+```console
+ubuntu_user@ubuntu:~$ sudo nano /etc/tomcat8/policy.d/05dspace.policy
+```
 
 Nota: Copiar y pegar lo siguiente:
 
-```
+```sh
 grant codeBase "file:/dspace/-" {
   permission java.security.AllPermission;
 };
@@ -318,38 +326,48 @@ Nota: La dirección que se menciona en "file:/dspace" hace referencia a la ubica
 
 #### Cambiar usuario y grupo de asignación de la política:
 
-```
-$ sudo chown root:tomcat8 /etc/tomcat8/policy.d/05dspace.policy
-$ sudo chmod 640 /etc/tomcat8/policy.d/05dspace.policy
+```console
+ubuntu_user@ubuntu:~$ sudo chown root:tomcat8 /etc/tomcat8/policy.d/05dspace.policy
+ubuntu_user@ubuntu:~$ sudo chmod 640 /etc/tomcat8/policy.d/05dspace.policy
 ```
 
 #### Agregar usurio dspace y tomcat8 a grupos tomcat8 y dspace respectivamente:
-```
-$ sudo usermod -G tomcat8 dspace
-$ sudo usermod -G dspace tomcat8
+
+```console
+ubuntu_user@ubuntu:~$ sudo usermod -G tomcat8 dspace
+ubuntu_user@ubuntu:~$ sudo usermod -G dspace tomcat8
 ```
 ### Validar Resultados:
 
+```console
+ubuntu_user@ubuntu:~$ groups tomcat8
 ```
-$ groups tomcat8
+* Salida en consola:
+
+```console
+tomcat8 : tomcat8 dspace
 ```
-**Salida en consola: **
 
-`tomcat8 : tomcat8 dspace`
+```console
+$ groups dspace
+```
 
-`$ groups dspace`
+* Salida en consola:
 
-**Salida en consola: **
-
-`dspace : dspace tomcat8`
+```console
+dspace : dspace tomcat8
+```
 
 
 #### Iniciar o Reiniciar el Tomcat8 (en caso de que lo haya dejado prendido):
 
-`$ sudo service tomcat8 start`
-
-Nota: Validar Resultados
+```console
+sudo service tomcat8 start
 ```
+
+* Validar Resultados:
+
+```console
 20-Jan-2019 13:16:10.593 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/var/lib/tomcat8/webapps/ROOT] has finished in [1,905] ms
 20-Jan-2019 13:16:10.604 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-80"]
 20-Jan-2019 13:16:10.619 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in 2037 ms
@@ -361,15 +379,21 @@ Nota: Validar Resultados
 
 * Descargar e Instalar PostgreSQL
 
-`$ sudo apt-get --assume-yes install postgresql postgresql-contrib`
+```console
+ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install postgresql postgresql-contrib
+```
 
 * Ingresar al usuario Posgres
 
-`$ sudo su postgres`
+```console
+sudo su postgres
+```
 
 * Verificar Instalación
 
-`$ psql -V`
+```console
+$ psql -V
+```
 
 **Salida en consola: **
 
