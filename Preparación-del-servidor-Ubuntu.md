@@ -1,11 +1,13 @@
 
-## 1. Actualización de Ubuntu
+## 1. Configuraciones en el Ubuntu
+
+* Actualización de Ubuntu
 
 ```
 $ sudo apt-get update
 $ sudo apt-get --assume-yes upgrade
 ```
-#### Crear cuenta Unix dspace:
+* Crear cuenta Unix dspace:
 ```
 $ sudo useradd -m dspace
 $ sudo passwd dspace 
