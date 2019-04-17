@@ -107,22 +107,22 @@ _Contraseña: dspace_
 
 * Crear archivos **80** y **443**
 
-`sudo touch /etc/authbind/byport/80`
+`  $ sudo touch /etc/authbind/byport/80`
 
-`sudo touch /etc/authbind/byport/443`
+`  $ sudo touch /etc/authbind/byport/443`
 
 * Cambiar permisos: 
 
 ```
-sudo chmod 0755 /etc/authbind/byport/80
-sudo chmod 0755 /etc/authbind/byport/443
+  $ sudo chmod 0755 /etc/authbind/byport/80
+  $ sudo chmod 0755 /etc/authbind/byport/443
 
 ```
 * Cambiar usuario y grupo de asignación:
 
 ```
-sudo chown tomcat8:tomcat8 /etc/authbind/byport/80
-sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
+  $ sudo chown tomcat8:tomcat8 /etc/authbind/byport/80
+  $ sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
 
 ```
 
