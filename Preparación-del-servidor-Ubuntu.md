@@ -83,7 +83,7 @@ _Contraseña: dspace_
 
 `  127.0.0.1:8080`
 
-### Configuración del Tomcat8 para que funcione en puerto 80 y 443
+#### Configuración del Tomcat8 para que funcione en puerto 80 y 443
 
 * Apagar el Tomcat:
 
