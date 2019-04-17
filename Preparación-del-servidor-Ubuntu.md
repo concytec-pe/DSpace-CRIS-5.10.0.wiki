@@ -5,8 +5,8 @@
 
 ```console
 
- sudo apt-get update
- sudo apt-get --assume-yes upgrade
+ubuntu_user@ubuntu:~$ sudo apt-get update
+ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes upgrade
 ```
 * Crear cuenta Unix dspace:
 
