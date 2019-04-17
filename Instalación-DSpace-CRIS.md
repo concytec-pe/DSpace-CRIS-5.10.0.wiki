@@ -151,6 +151,14 @@ Administrator account created
 #### Cargar modulos CRIS
 
 `sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
+<br/>
+
+```
+Build research object - journals
+Build research object - events
+Build research object - funding
+Please relaunch the script... founded a transaction commit operation to save Research Object type... now you can continue
+```
 
 Nota: Ejecutar por segunda vez
 
