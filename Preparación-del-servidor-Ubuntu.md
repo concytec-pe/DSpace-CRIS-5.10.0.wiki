@@ -98,7 +98,7 @@ _Contraseña: dspace_
 `  $ sudo nano /etc/default/tomcat8`
 
 * Agregar los siguientes valor:
-```
+```sh
 JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF-8 -Xmx2048m -Xms1024m -Djava.awt.headless=true -XX:+UseConcMarkSweepGC"
 
 AUTHBIND=yes
