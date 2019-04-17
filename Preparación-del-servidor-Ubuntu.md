@@ -133,7 +133,9 @@ sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
 -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:32 80
 ```
 
-* Editar el archivo 'server.xml' y ubicar el conector para el puerto 8080 para cambiarlo a puerto 80 debe quedar como el siguiente codigo:
+#### Editar el archivo **server.xml** y ubicar el conector para el puerto 8080 para cambiarlo a puerto 80 debe quedar como el siguiente codigo:
+
+* Hacer copia de respaldo del archivo **server.xml** con nombre **server.xml.default**
 
 `$ sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default`
 
@@ -170,11 +172,12 @@ Nota: Aumentar la cantidad asignada al Tomcat, puede variar en función a las ne
 JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF-8 -Xmx2048m -Xms1024m -Djava.awt.headless=true -XX:+UseConcMarkSweepGC"
 ```
 **Importante:** 
+
 Los argumentos `-Xmx0000m -Xms0000m` indican cual es la cantidad de memoria RAM que se asignará a JAVA para ejecutar las aplicaciones, donde:
 *  `-Xmx0000m` 
 Indica la mayor cantidad de RAM ha usar. 
 * `-Xms0000m` indica la mínima cantidad ha usar 
-
+<br/>
 En aquella oportunidad optamos por emplear un servidor con 4G de RAM, indicandole a JAVA que la cantidad máxima ha usar será de 2Gb y la cantidad mínima será de 1G (`-Xmx2048m -Xms1024m`). Se recomienda que la cantidad de RAM ha asignar a JAVA debe ser la mitad del total.
 
 Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8, esto permite que tanto el usuario tomcat8 como el usuario dspace puedan escribir en los logs del `[dspace-base]/logs `<br/>
@@ -187,21 +190,21 @@ Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8,
 
 #### Reiniciar el Tomcat8
 
-`sudo service tomcat8 restart`
+`$ sudo service tomcat8 restart`
 
 **Opcional:**
 Para iniciar o reiniciar el tomcat8 y ver los logs:
 
-`sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out`
+`$ sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out`
 
 #### Política de Seguridad
 
-`sudo service tomcat8 stop`
+`$ sudo service tomcat8 stop`
 
 
 #### Crear política de seguridad para DSpace:
 
-`sudo nano /etc/tomcat8/policy.d/05dspace.policy`
+`$ sudo nano /etc/tomcat8/policy.d/05dspace.policy`
 
 Nota: Copiar y pegar lo siguiente:
 
@@ -219,27 +222,34 @@ Nota: La dirección que se menciona en "file:/dspace" hace referencia a la ubica
 #### Cambiar usuario y grupo de asignación de la política:
 
 ```
-sudo chown root:tomcat8 /etc/tomcat8/policy.d/05dspace.policy
-sudo chmod 640 /etc/tomcat8/policy.d/05dspace.policy
+$ sudo chown root:tomcat8 /etc/tomcat8/policy.d/05dspace.policy
+$ sudo chmod 640 /etc/tomcat8/policy.d/05dspace.policy
 ```
 
 #### Agregar usurio dspace y tomcat8 a grupos tomcat8 y dspace respectivamente:
 ```
-sudo usermod -G tomcat8 dspace
-sudo usermod -G dspace tomcat8
+$ sudo usermod -G tomcat8 dspace
+$ sudo usermod -G dspace tomcat8
 ```
 ### Validar Resultados:
 
 ```
-groups tomcat8
-tomcat8 : tomcat8 dspace
-groups dspace
-dspace : dspace tomcat8
+$ groups tomcat8
 ```
+**Salida en consola: **
+
+`tomcat8 : tomcat8 dspace`
+
+`$ groups dspace`
+
+**Salida en consola: **
+
+`dspace : dspace tomcat8`
+
 
 #### Iniciar o Reiniciar el Tomcat8 (en caso de que lo haya dejado prendido):
 
-`sudo service tomcat8 start`
+`$ sudo service tomcat8 start`
 
 Nota: Validar Resultados
 ```
@@ -250,18 +260,27 @@ Nota: Validar Resultados
 
 ***
 
-## 6. Instalación de Postgres
+## 6. PostgreSQL
 
-`sudo apt-get --assume-yes install postgresql postgresql-contrib`
+* Descargar e Instalar PostgreSQL
 
-```
-sudo su postgres
-psql -V
-```
+`$ sudo apt-get --assume-yes install postgresql postgresql-contrib`
+
+* Ingresar al usuario Posgres
+
+`$ sudo su postgres`
+
+* Verificar Instalación
+
+`$ psql -V`
+
+**Salida en consola: **
 
 `psql (PostgreSQL) 10.6 (Ubuntu 10.6-0ubuntu.18.04.1)`
 
-`exit`
+* Salir del usuario PostgreSQL
+
+`$ exit`
 
 #### Cambiar permisos de usuarios de base de datos a solo "trust":
 
