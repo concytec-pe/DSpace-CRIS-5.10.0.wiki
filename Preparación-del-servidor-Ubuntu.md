@@ -16,11 +16,11 @@ _Contraseña: dspace_
 
 ***
 
-## 2. Instalación de Java
-
+## 2. Java 8
+* Descargar e instalar Java 8
 `$ sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-jdk`
 
-**Verificación:**
+* Verificar instalación de Java 8
 
 `$ sudo update-java-alternatives -l`
 
@@ -31,8 +31,9 @@ _Contraseña: dspace_
 ***
 
 
-## 3. Instalación de Maven
+## 3. Apache Maven
 
+* Descargar e Instalar Apache Maven
 `$ sudo apt-get --assume-yes install maven`
 
 **Verificación:**
@@ -52,8 +53,9 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 
 ***
 
-## 4. Instalación de Apache Ant
+## 4. Apache Ant
 
+* Descargar e Instalar Apache Ant
 `$ sudo apt-get --assume-yes install ant`
 
 **Verificación:**
@@ -66,8 +68,9 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 
 ***
 
-## 5. Instalación y configuración de Tomcat
+## 5. Tomcat 8
 
+* Descargar e Instalar Tomcat 8
 `$ sudo apt-get --assume-yes install tomcat8`
 
 **Verificación**
@@ -77,15 +80,14 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 
 ### Configuración del Tomcat8 para que funcione en puerto 80 y 443
 
-#### Apagar el tomcat 
+* Apagar el tomcat 
 
-`$ sudo service tomcat8 stop`
-
-#### Hacer una copia de respaldo al archivo de configuración /etc/default/__tomcat8__
+`$ sudo service tomcat8 stop`<br/>
+* Hacer una copia de respaldo al archivo de configuración /etc/default/__tomcat8__
 
 `$ sudo cp /etc/default/tomcat8 /etc/default/tomcat8.default`
 
-#### Editar el archivo '/etc/default/tomcat8' cambiando el parametro AUTHBIND:
+* Editar el archivo '/etc/default/tomcat8' cambiando el parametro AUTHBIND:
 
 `$ sudo nano /etc/default/tomcat8`
 
