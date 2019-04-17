@@ -10,7 +10,7 @@ ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes upgrade
 ```
 * Crear cuenta Unix dspace:
 
-```sh
+```console
 ubuntu_user@ubuntu:~$ sudo useradd -m dspace
 ubuntu_user@ubuntu:~$ sudo passwd dspace 
 ```
@@ -106,7 +106,9 @@ ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install tomcat8
 
 * Apagar el Tomcat:
 
-`ubuntu_user@ubuntu:~$ sudo service tomcat8 stop`
+```console
+ubuntu_user@ubuntu:~$ sudo service tomcat8 stop
+```
 
 * Hacer una copia de respaldo al archivo de configuración /etc/default/__tomcat8__ :
 
@@ -386,35 +388,44 @@ ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install postgresql postgresql-co
 * Ingresar al usuario Posgres
 
 ```console
-sudo su postgres
+ubuntu_user@ubuntu:~$ sudo su postgres
 ```
 
 * Verificar Instalación
 
 ```console
-$ psql -V
+postgres@ubuntu:~$ psql -V
 ```
 
 **Salida en consola: **
 
-`psql (PostgreSQL) 10.6 (Ubuntu 10.6-0ubuntu.18.04.1)`
+```console
+psql (PostgreSQL) 10.6 (Ubuntu 10.6-0ubuntu.18.04.1)
+```
 
 * Salir del usuario PostgreSQL
 
-`$ exit`
+`postgres@ubuntu:~$ exit`
 
 #### Cambiar permisos de usuarios de base de datos a solo "trust":
 
+```console
+ubuntu_user@ubuntu:~$ sudo sed -i 's/ident/trust/' /etc/postgresql/10/main/pg_hba.conf
+ubuntu_user@ubuntu:~$ sudo sed -i 's/md5/trust/' /etc/postgresql/10/main/pg_hba.conf
+ubuntu_user@ubuntu:~$ sudo sed -i 's/peer/trust/' /etc/postgresql/10/main/pg_hba.conf
 ```
-sudo sed -i 's/ident/trust/' /etc/postgresql/10/main/pg_hba.conf
-sudo sed -i 's/md5/trust/' /etc/postgresql/10/main/pg_hba.conf
-sudo sed -i 's/peer/trust/' /etc/postgresql/10/main/pg_hba.conf
+_Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando_
+_con la versión 10_
+
+* Abrir el editor para validar las modificaciones:
+
+```console
+sudo nano  /etc/postgresql/10/main/pg_hba.conf
 ```
 
-`sudo nano  /etc/postgresql/10/main/pg_hba.conf`
+* El archivo debe tener las siguientes caracteristicas
 
-##### Como debe quedar:
-```
+```sh
 # DO NOT DISABLE!
 # If you change this first entry you will need to make sure that the
 # database superuser can access the database using some other method.
@@ -440,16 +451,33 @@ host    all             all             ::1/128                 trust
 ```
 
 
-##### Agregar al final del archivo "pg_hba.conf":
-`sudo su`
+* Ingresar temporalmente como root.
 
-`echo "local dspace dspace md5" >> /etc/postgresql/10/main/pg_hba.conf`
+```console
+postgres@ubuntu:~$ sudo su
+```
 
-#### Editar el archivo "postgresql.conf", ubicar la variable "max_connections" y cambiar su valor a 300 conexiones:
-
-`nano /etc/postgresql/10/main/postgresql.conf`
+* Agregar al final del archivo **pg_hba.conf**:
 
 ```
+root@ubuntu:~$ echo "local dspace dspace md5" >> /etc/postgresql/10/main/pg_hba.conf
+```
+_Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando_
+_con la versión 10_
+
+
+* Editar el archivo "postgresql.conf", ubicar la variable **max_connections** y cambiar su valor a 300 conexiones:
+
+```console
+postgres@ubuntu:~$ nano /etc/postgresql/10/main/postgresql.conf
+```
+_Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando_
+_con la versión 10_
+
+
+* El archivo debe tener las siguientes caracteristicas:
+
+```sh
 #------------------------------------------------------------------------------
 # CONNECTIONS AND AUTHENTICATION
 #------------------------------------------------------------------------------
