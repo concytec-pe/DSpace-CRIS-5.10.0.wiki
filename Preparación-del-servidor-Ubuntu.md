@@ -11,8 +11,8 @@ ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes upgrade
 * Crear cuenta Unix dspace:
 
 ```sh
-  $ sudo useradd -m dspace
-  $ sudo passwd dspace 
+ubuntu_user@ubuntu:~$ sudo useradd -m dspace
+ubuntu_user@ubuntu:~$ sudo passwd dspace 
 ```
 _Contraseña: dspace_
 
@@ -22,15 +22,21 @@ _Contraseña: dspace_
 
 * Descargar e instalar Java 8:
 
-`  $ sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-jdk`
+```console
+ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-jdk`
+```
 
 * Verificar instalación de Java 8:
 
-`  $ sudo update-java-alternatives -l`
+``` 
+ubuntu_user@ubuntu:~$ sudo update-java-alternatives -l
+```
 
 * Se muestra como salida:
 
-`  java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64`
+```console
+java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64
+```
 
 ***
 
@@ -39,15 +45,19 @@ _Contraseña: dspace_
 
 * Descargar e Instalar Apache Maven:
 
-`  $ sudo apt-get --assume-yes install maven`
+```console
+ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install maven
+```
 
 * Verificar instalación:
 
-`  $ mvn -version`
+```console
+ubuntu_user@ubuntu:~$ mvn -version
+```
 
 * Se muestra como salida:
 
-```
+```console
   Apache Maven 3.5.2
   Maven home: /usr/share/maven
   Java version: 1.8.0_191, vendor: Oracle Corporation
@@ -62,15 +72,19 @@ _Contraseña: dspace_
 
 * Descargar e Instalar Apache Ant:
 
-`  $ sudo apt-get --assume-yes install ant`
+```console
+$ sudo apt-get --assume-yes install ant
+```
 
-* Verificación:**
+* Verificación:
 
-`  $ ant -version`
+`ubuntu_user@ubuntu:~$ ant -version`
 
 * Se muestra como salida:
 
-`  Apache Ant(TM) version 1.10.3 compiled on July 19 2018`
+```
+Apache Ant(TM) version 1.10.3 compiled on July 19 2018
+```
 
 ***
 
@@ -78,7 +92,9 @@ _Contraseña: dspace_
 
 * Descargar e Instalar Tomcat 8
 
-`  $ sudo apt-get --assume-yes install tomcat8`
+```console
+ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install tomcat8
+```
 
 * Probar el Tomcat8 en el Navegador:
 
