@@ -162,7 +162,7 @@ umask 0006
 
 ```
 
-* Guardar y salir.
+* Guardar**(CTRL+O)** y salir del editor**(CTRL+X)**.
 
 #### Crear los archivos '80' y '443' en el directorio /etc/default/byport/
 
@@ -206,13 +206,15 @@ umask 0006
 
 `  $ sudo nano /var/lib/tomcat8/conf/server.xml`
 
-* Antes:
-```
+* Ubicar el siguiente conector:
+
+```xml
 <Connector port="8080" protocol="HTTP/1.1" 
                connectionTimeout="20000" 
                redirectPort="8443">
-```
-* Como debe quedar:
+```xml
+
+* Agregar las siguientes modificaciones:
 ```
 <Connector port="80" protocol="HTTP/1.1" 
 	       minSpareThreads="25"
@@ -225,7 +227,7 @@ umask 0006
                URIEncoding="UTF-8"
                redirectPort="443" />
 ```
-* Guardar **(CTRL+W)** una vez editado y salir del editor **(CTRL+O)**
+* Guardar**(CTRL+O)** y salir del editor**(CTRL+X)**.
 
 #### Configurar variables de entornos para el servidor de aplicación Tomcat:
 
