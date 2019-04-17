@@ -23,12 +23,12 @@ _Contraseña: dspace_
 * Descargar e instalar Java 8:
 
 ```console
-ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-jdk`
+ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-jdk
 ```
 
 * Verificar instalación de Java 8:
 
-``` 
+```console
 ubuntu_user@ubuntu:~$ sudo update-java-alternatives -l
 ```
 
@@ -78,11 +78,13 @@ $ sudo apt-get --assume-yes install ant
 
 * Verificación:
 
-`ubuntu_user@ubuntu:~$ ant -version`
+```console
+ubuntu_user@ubuntu:~$ ant -version`
+```
 
 * Se muestra como salida:
 
-```
+```console
 Apache Ant(TM) version 1.10.3 compiled on July 19 2018
 ```
 
@@ -104,15 +106,19 @@ ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install tomcat8
 
 * Apagar el Tomcat:
 
-`  $ sudo service tomcat8 stop`
+`ubuntu_user@ubuntu:~$ sudo service tomcat8 stop`
 
 * Hacer una copia de respaldo al archivo de configuración /etc/default/__tomcat8__ :
 
-`  $ sudo cp /etc/default/tomcat8 /etc/default/tomcat8.default`
+```console
+ubuntu_user@ubuntu:~$ sudo cp /etc/default/tomcat8 /etc/default/tomcat8.default
+```
 
 * Editar el archivo '/etc/default/tomcat8':
 
-`  $ sudo nano /etc/default/tomcat8`
+```console
+ubuntu_user@ubuntu:~$ sudo nano /etc/default/tomcat8
+```
 
 * Agregar los siguientes valor:
 ```sh
@@ -185,13 +191,14 @@ umask 0006
 
 * Crear archivos **80** y **443**
 
-`  $ sudo touch /etc/authbind/byport/80`
-
-`  $ sudo touch /etc/authbind/byport/443`
+```console
+ubuntu_user@ubuntu:~$: sudo touch /etc/authbind/byport/80
+ubuntu_user@ubuntu:~$: sudo touch /etc/authbind/byport/443
+```
 
 * Cambiar permisos: 
 
-```
+```console
   $ sudo chmod 0755 /etc/authbind/byport/80
   $ sudo chmod 0755 /etc/authbind/byport/443
 
@@ -199,18 +206,20 @@ umask 0006
 * Cambiar usuario y grupo de asignación:
 
 ```
-  $ sudo chown tomcat8:tomcat8 /etc/authbind/byport/80
-  $ sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
+ubuntu_user@ubuntu:~$: sudo chown tomcat8:tomcat8 /etc/authbind/byport/80
+ubuntu_user@ubuntu:~$: sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
 
 ```
 
 * Validar resultados:
 
-`  $ ls -lah /etc/authbind/byport/`
+```console
+ubuntu_user@ubuntu:~$: ls -lah /etc/authbind/byport/
+```
 
 * Se muestra como salida:
 
-```
+```console
   -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:33 443
   -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:32 80
 ```
@@ -219,9 +228,10 @@ umask 0006
 
 * Hacer copia de respaldo del archivo **server.xml** con nombre **server.xml.default**
 
-`  $ sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default`
-
-`  $ sudo nano /var/lib/tomcat8/conf/server.xml`
+```console 
+ubuntu_user@ubuntu:~$: sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default`
+ubuntu_user@ubuntu:~$: sudo nano /var/lib/tomcat8/conf/server.xml
+```
 
 * Ubicar el siguiente conector:
 
@@ -249,7 +259,9 @@ umask 0006
 
 #### Configurar variables de entornos para el servidor de aplicación Tomcat:
 
-`  $ sudo nano /etc/default/tomcat8`
+```console
+ubuntu_user@ubuntu:~$: sudo nano /etc/default/tomcat8
+```
 
 Aumentar la cantidad asignada al Tomcat, puede variar en función a las necesidades del Repositorio, pero por defecto esta vendría a ser la cantidad.
 
