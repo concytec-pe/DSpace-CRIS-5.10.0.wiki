@@ -3,19 +3,19 @@
 #### Descargar Dspace CRIS 5.10 
 
 Ingresar con el usuario dspace<br/>
-`sudo su dspace`<br/><br/>
+`$ sudo su dspace`<br/><br/>
 Ubicarse en el directorio personal del usuario **dspace**<br/>
-`cd ~`<br/><br/>
+`$ cd ~`<br/><br/>
 Clonar el repositorio y renombrar el directorio contenedor con el nombre _dspace-src_<br/>
-`git clone https://github.com/concytec-pe/DSpace.git dspace-src`<br/><br/>
+`$ git clone https://github.com/concytec-pe/DSpace.git dspace-src`<br/><br/>
 
 #### Compilar Dspace con Maven
 
 Ubicarse dentro del directorio _dspace-src_<br/>
-`cd dspace-src`<br/><br/>
+`$ cd dspace-src`<br/><br/>
 <br/>
 Compilar<br/>
-`mvn package -Dhttps.protocols=TLSv1.2`<br/><br/>
+`$ mvn package -Dhttps.protocols=TLSv1.2`<br/><br/>
 <br/>
 #### Una vez terminada la compilación se mostrará lo siguiente:
 
@@ -69,7 +69,7 @@ Compilar<br/>
 ````
 <br/>
 Salir del usuario _dspace_<br/>
-`exit`<br/><br/>
+`$ exit`<br/><br/>
  
 #### Construir Dspace
 
@@ -77,16 +77,16 @@ Crear carpeta 'dspace' en la raíz y cambiar permisos, de manera recursiva, haci
 Nota Entrar con algún usuario con permisos de administrador
 
 ```
-sudo mkdir /dspace
-sudo chown -R dspace:dspace /dspace
+$ sudo mkdir /dspace
+$ sudo chown -R dspace:dspace /dspace
 ```
 
 #### Generar el dspace
 
 ```
-sudo su dspace
-cd ~/dspace-src/dspace/target/dspace-installer/
-ant fresh_install
+$ sudo su dspace
+$ cd ~/dspace-src/dspace/target/dspace-installer/
+$ ant fresh_install
 ```
 Una vez terminada la construcción se mostrará lo siguiente:
 
@@ -130,9 +130,9 @@ Nota: Después de que se muestre el mensaje BUILD SUCCESS se creará una carpeta
 
 #### Crear usuario administrador
 ```
-sudo su dspace
-cd /dspace/bin/
-sh dspace create-administrator
+$ sudo su dspace
+$ cd /dspace/bin/
+$ sh dspace create-administrator
 ```
 Se mostrará la siguiente salida y se deberá ingresar los datos correspondientes:
 ```
