@@ -11,13 +11,13 @@ Clonar el repositorio y renombrar el directorio contenedor con el nombre _dspace
 
 #### Compilar Dspace con Maven
 
-Ubicarse dentro del directorio _dspace-src_<br/>
+* Ubicarse dentro del directorio _dspace-src_<br/>
 `$ cd dspace-src`<br/><br/>
 <br/>
-Compilar<br/>
+* Compilar<br/>
 `$ mvn package -Dhttps.protocols=TLSv1.2`<br/><br/>
 <br/>
-#### Una vez terminada la compilación se mostrará lo siguiente:
+* Una vez terminada la compilación se mostrará lo siguiente:
 
 ```
 [INFO] Reactor Summary:
@@ -150,7 +150,7 @@ Administrator account created
 
 #### Cargar modulos CRIS
 
-`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
+`$ sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
 <br/>
 
 ```
@@ -174,25 +174,27 @@ Nota: Ejecutar por segunda vez
 #### Renombrar la carpeta ROOT alojada en webapps o borrarla:
 
 ```
-cd /var/lib/tomcat8/webapps/
-sudo rm -dfrv ROOT/
+$ cd /var/lib/tomcat8/webapps/
+$ sudo rm -dfrv ROOT/
 ```
 #### Alojar enlaces simbólicos en la carpeta webapps:
 
 ```
-sudo ln -s /dspace/webapps/jspui /var/lib/tomcat8/webapps/ROOT
-sudo ln -s /dspace/webapps/oai /var/lib/tomcat8/webapps/oai
-sudo ln -s /dspace/webapps/solr /var/lib/tomcat8/webapps/solr
+$ sudo ln -s /dspace/webapps/jspui /var/lib/tomcat8/webapps/ROOT
+$ sudo ln -s /dspace/webapps/oai /var/lib/tomcat8/webapps/oai
+$ sudo ln -s /dspace/webapps/solr /var/lib/tomcat8/webapps/solr
 ```
 
 #### Iniciar tomcat8 y abrir navegador: iniciar Tomcat8 y ver Logs:
 
-`sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out`
+`$ sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out`
 
 #### Ver Logs del Dspace:
 
 Nota: El procedimiento demora cierto tiempo, cuando la ultima linea sea similar a la de abajo entonces habrá iniciado el tomcat8
 
-`05-Jan-2019 23:00:52.147 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in 101275 ms`
+```
+05-Jan-2019 23:00:52.147 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in 101275 ms
+```
 
 
