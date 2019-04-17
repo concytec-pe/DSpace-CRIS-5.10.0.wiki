@@ -107,7 +107,7 @@ umask 0007
 ```
 El archivo debe quedar se la siguiente forma:
 
-```
+```python
 # Run Tomcat as this group ID. Not setting this or leaving it blank will use
 # the default of tomcat8.
 TOMCAT8_GROUP=tomcat8
