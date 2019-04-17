@@ -18,6 +18,7 @@ _Contraseña: dspace_
 
 ## 2. Java 8
 * Descargar e instalar Java 8
+
 `$ sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-jdk`
 
 * Verificar instalación de Java 8
