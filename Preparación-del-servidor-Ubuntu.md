@@ -4,8 +4,8 @@
 * Actualización de Ubuntu
 
 ```
-$ sudo apt-get update
-$ sudo apt-get --assume-yes upgrade
+  $ sudo apt-get update
+  $ sudo apt-get --assume-yes upgrade
 ```
 * Crear cuenta Unix dspace:
 ```
