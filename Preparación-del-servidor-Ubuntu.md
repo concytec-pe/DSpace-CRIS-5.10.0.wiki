@@ -1,72 +1,75 @@
 
 ## 1. Configuraciones en el Ubuntu
 
-* Actualización de Ubuntu
+* Actualización de Ubuntu:
 
 ```
   $ sudo apt-get update
   $ sudo apt-get --assume-yes upgrade
 ```
 * Crear cuenta Unix dspace:
+
 ```
-$ sudo useradd -m dspace
-$ sudo passwd dspace 
+  $ sudo useradd -m dspace
+  $ sudo passwd dspace 
 ```
 _Contraseña: dspace_
 
 ***
 
 ## 2. Java 8
-* Descargar e instalar Java 8
 
-`$ sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-jdk`
+* Descargar e instalar Java 8:
 
-* Verificar instalación de Java 8
+`  $ sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-jdk`
 
-`$ sudo update-java-alternatives -l`
+* Verificar instalación de Java 8:
 
-**Se muestra como salida:**
+`  $ sudo update-java-alternatives -l`
 
-`java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64`
+* Se muestra como salida:
+
+`  java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64`
 
 ***
 
 
 ## 3. Apache Maven
 
-* Descargar e Instalar Apache Maven
+* Descargar e Instalar Apache Maven:
 
-`$ sudo apt-get --assume-yes install maven`
+`  $ sudo apt-get --assume-yes install maven`
 
-**Verificación:**
+* Verificar instalación:
 
-`$ mvn -version`
+`  $ mvn -version`
 
-**Se muestra como salida:**
+* Se muestra como salida:
 
 ```
-Apache Maven 3.5.2
-Maven home: /usr/share/maven
-Java version: 1.8.0_191, vendor: Oracle Corporation
-Java home: /usr/lib/jvm/java-8-openjdk-amd64/jre
-Default locale: es_PE, platform encoding: UTF-8
-OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
+  Apache Maven 3.5.2
+  Maven home: /usr/share/maven
+  Java version: 1.8.0_191, vendor: Oracle Corporation
+  Java home: /usr/lib/jvm/java-8-openjdk-amd64/jre
+  Default locale: es_PE, platform encoding: UTF-8
+  OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 ```
 
 ***
 
 ## 4. Apache Ant
 
-* Descargar e Instalar Apache Ant
-`$ sudo apt-get --assume-yes install ant`
+* Descargar e Instalar Apache Ant:
 
-**Verificación:**
+`  $ sudo apt-get --assume-yes install ant`
 
-`$ ant -version`
+* Verificación:**
 
-**Se muestra como salida:**
+`  $ ant -version`
 
-`Apache Ant(TM) version 1.10.3 compiled on July 19 2018`
+* Se muestra como salida:
+
+`  Apache Ant(TM) version 1.10.3 compiled on July 19 2018`
 
 ***
 
@@ -74,32 +77,31 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 
 * Descargar e Instalar Tomcat 8
 
-`$ sudo apt-get --assume-yes install tomcat8`
+`  $ sudo apt-get --assume-yes install tomcat8`
 
-**Verificación**
+* Probar el Tomcat8 en el Navegador:
 
-* Probar el Tomcat8 en el Navegador
-
-`127.0.0.1:8080`
+`  127.0.0.1:8080`
 
 ### Configuración del Tomcat8 para que funcione en puerto 80 y 443
 
-* Apagar el tomcat 
+* Apagar el Tomcat:
 
-`$ sudo service tomcat8 stop`<br/>
-* Hacer una copia de respaldo al archivo de configuración /etc/default/__tomcat8__
+`  $ sudo service tomcat8 stop`
 
-`$ sudo cp /etc/default/tomcat8 /etc/default/tomcat8.default`
+* Hacer una copia de respaldo al archivo de configuración /etc/default/__tomcat8__ :
 
-* Editar el archivo '/etc/default/tomcat8' cambiando el parametro AUTHBIND:
+`  $ sudo cp /etc/default/tomcat8 /etc/default/tomcat8.default`
 
-`$ sudo nano /etc/default/tomcat8`
+* Editar el archivo '/etc/default/tomcat8' cambiando el parametro **AUTHBIND**:
+
+`  $ sudo nano /etc/default/tomcat8`
 
 **Agregar el siguiente valor:**
 
 `AUTHBIND=yes`
 
-Nota: Guardar y salir.
+* Guardar y salir.
 
 #### Crear los archivos '80' y '443' en el directorio /etc/default/byport/
 
@@ -124,30 +126,32 @@ sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
 
 ```
 
-#### Validar resultados:
+* Validar resultados:
 
-`ls -lah /etc/authbind/byport/`
+`  $ ls -lah /etc/authbind/byport/`
+
+* Se muestra como salida:
 
 ```
--rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:33 443
--rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:32 80
+  -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:33 443
+  -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:32 80
 ```
 
 #### Editar el archivo **server.xml** y ubicar el conector para el puerto 8080 para cambiarlo a puerto 80 debe quedar como el siguiente codigo:
 
 * Hacer copia de respaldo del archivo **server.xml** con nombre **server.xml.default**
 
-`$ sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default`
+`  $ sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default`
 
-`$ sudo nano /var/lib/tomcat8/conf/server.xml`
+`  $ sudo nano /var/lib/tomcat8/conf/server.xml`
 
-#### Antes:
+* Antes:
 ```
 <Connector port="8080" protocol="HTTP/1.1" 
                connectionTimeout="20000" 
                redirectPort="8443">
 ```
-#### Como debe quedar:
+* Como debe quedar:
 ```
 <Connector port="80" protocol="HTTP/1.1" 
 	       minSpareThreads="25"
@@ -160,16 +164,16 @@ sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
                URIEncoding="UTF-8"
                redirectPort="443" />
 ```
-Nota: Guardar **(CTRL+W)** una vez editado y salir del editor **(CTRL+O)**
+* Guardar **(CTRL+W)** una vez editado y salir del editor **(CTRL+O)**
 
 #### Configurar variables de entornos para el servidor de aplicación Tomcat:
 
-`$ sudo nano /etc/default/tomcat8`
+`  $ sudo nano /etc/default/tomcat8`
 
-Nota: Aumentar la cantidad asignada al Tomcat, puede variar en función a las necesidades del Repositorio, pero por defecto esta vendría a ser la cantidad.
+Aumentar la cantidad asignada al Tomcat, puede variar en función a las necesidades del Repositorio, pero por defecto esta vendría a ser la cantidad.
 
 ```
-JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF-8 -Xmx2048m -Xms1024m -Djava.awt.headless=true -XX:+UseConcMarkSweepGC"
+  JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF-8 -Xmx2048m -Xms1024m -Djava.awt.headless=true -XX:+UseConcMarkSweepGC"
 ```
 **Importante:** 
 
@@ -190,12 +194,12 @@ Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8,
 
 #### Reiniciar el Tomcat8
 
-`$ sudo service tomcat8 restart`
+`  $ sudo service tomcat8 restart`
 
 **Opcional:**
 Para iniciar o reiniciar el tomcat8 y ver los logs:
 
-`$ sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out`
+`  $ sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out`
 
 #### Política de Seguridad
 
