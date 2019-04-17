@@ -3,13 +3,13 @@
 
 * Actualización de Ubuntu:
 
-```
+```sh
   $ sudo apt-get update
   $ sudo apt-get --assume-yes upgrade
 ```
 * Crear cuenta Unix dspace:
 
-```
+```sh
   $ sudo useradd -m dspace
   $ sudo passwd dspace 
 ```
