@@ -35,6 +35,7 @@ _Contraseña: dspace_
 ## 3. Apache Maven
 
 * Descargar e Instalar Apache Maven
+
 `$ sudo apt-get --assume-yes install maven`
 
 **Verificación:**
@@ -72,11 +73,13 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 ## 5. Tomcat 8
 
 * Descargar e Instalar Tomcat 8
+
 `$ sudo apt-get --assume-yes install tomcat8`
 
 **Verificación**
 
-### Probar el Tomcat8 en el Navegador
+* Probar el Tomcat8 en el Navegador
+
 `127.0.0.1:8080`
 
 ### Configuración del Tomcat8 para que funcione en puerto 80 y 443
@@ -100,19 +103,20 @@ Nota: Guardar y salir.
 
 #### Crear los archivos '80' y '443' en el directorio /etc/default/byport/
 
+* Crear archivos **80** y **443**
+
 `sudo touch /etc/authbind/byport/80`
 
 `sudo touch /etc/authbind/byport/443`
 
-#### Cambiar permisos: 
+* Cambiar permisos: 
 
 ```
 sudo chmod 0755 /etc/authbind/byport/80
 sudo chmod 0755 /etc/authbind/byport/443
 
 ```
-
-#### Cambiar usuario y grupo de asignación:
+* Cambiar usuario y grupo de asignación:
 
 ```
 sudo chown tomcat8:tomcat8 /etc/authbind/byport/80
@@ -129,11 +133,11 @@ sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
 -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:32 80
 ```
 
-Editar el archivo 'server.xml' y ubicar el conector para el puerto 8080 para cambiarlo a puerto 80 debe quedar como el siguiente codigo:
+* Editar el archivo 'server.xml' y ubicar el conector para el puerto 8080 para cambiarlo a puerto 80 debe quedar como el siguiente codigo:
 
-`sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default`
+`$ sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default`
 
-`sudo nano /var/lib/tomcat8/conf/server.xml`
+`$ sudo nano /var/lib/tomcat8/conf/server.xml`
 
 #### Antes:
 ```
@@ -154,11 +158,11 @@ Editar el archivo 'server.xml' y ubicar el conector para el puerto 8080 para cam
                URIEncoding="UTF-8"
                redirectPort="443" />
 ```
-Nota: Guardar una vez editado
+Nota: Guardar **(CTRL+W)** una vez editado y salir del editor **(CTRL+O)**
 
 #### Configurar variables de entornos para el servidor de aplicación Tomcat:
 
-`sudo nano /etc/default/tomcat8`
+`$ sudo nano /etc/default/tomcat8`
 
 Nota: Aumentar la cantidad asignada al Tomcat, puede variar en función a las necesidades del Repositorio, pero por defecto esta vendría a ser la cantidad.
 
