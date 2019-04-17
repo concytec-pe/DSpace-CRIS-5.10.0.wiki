@@ -108,6 +108,10 @@ umask 0007
 El archivo debe quedar se la siguiente forma:
 
 ```sh
+# Run Tomcat as this user ID. Not setting this or leaving it blank will use the
+# default of tomcat8.
+TOMCAT8_USER=tomcat8
+
 # Run Tomcat as this group ID. Not setting this or leaving it blank will use
 # the default of tomcat8.
 TOMCAT8_GROUP=tomcat8
