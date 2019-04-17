@@ -2,13 +2,13 @@
 ## 1. Actualización de Ubuntu
 
 ```
-sudo apt-get update
-sudo apt-get --assume-yes upgrade
+$ sudo apt-get update
+$ sudo apt-get --assume-yes upgrade
 ```
 #### Crear cuenta Unix dspace:
 ```
-sudo useradd -m dspace
-sudo passwd dspace 
+$ sudo useradd -m dspace
+$ sudo passwd dspace 
 ```
 _Contraseña: dspace_
 
@@ -16,11 +16,11 @@ _Contraseña: dspace_
 
 ## 2. Instalación de Java
 
-`sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-jdk`
+`$ sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-jdk`
 
 **Verificación:**
 
-`sudo update-java-alternatives -l`
+`$ sudo update-java-alternatives -l`
 
 **Se muestra como salida:**
 
@@ -31,11 +31,11 @@ _Contraseña: dspace_
 
 ## 3. Instalación de Maven
 
-`sudo apt-get --assume-yes install maven`
+`$ sudo apt-get --assume-yes install maven`
 
 **Verificación:**
 
-`mvn -version`
+`$ mvn -version`
 
 **Se muestra como salida:**
 
@@ -52,11 +52,11 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 
 ## 4. Instalación de Apache Ant
 
-`sudo apt-get --assume-yes install ant`
+`$ sudo apt-get --assume-yes install ant`
 
 **Verificación:**
 
-`ant -version`
+`$ ant -version`
 
 **Se muestra como salida:**
 
@@ -66,7 +66,7 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 
 ## 5. Instalación y configuración de Tomcat
 
-`sudo apt-get --assume-yes install tomcat8`
+`$ sudo apt-get --assume-yes install tomcat8`
 
 **Verificación**
 
@@ -75,13 +75,17 @@ OS name: "linux", version: "4.15.0-43-generic", arch: "amd64", family: "unix"
 
 ### Configuración del Tomcat8 para que funcione en puerto 80 y 443
 
-Apagar el tomcat 
+#### Apagar el tomcat 
 
-`sudo service tomcat8 stop`
+`$ sudo service tomcat8 stop`
 
-Editar el archivo '/etc/default/tomcat8' cambiando el parametro AUTHBIND:
+#### Hacer una copia de respaldo al archivo de configuración /etc/default/__tomcat8__
 
-`sudo nano /etc/default/tomcat8`
+`$ sudo cp /etc/default/tomcat8 /etc/default/tomcat8.default`
+
+#### Editar el archivo '/etc/default/tomcat8' cambiando el parametro AUTHBIND:
+
+`$ sudo nano /etc/default/tomcat8`
 
 **Agregar el siguiente valor:**
 
