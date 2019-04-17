@@ -212,10 +212,11 @@ umask 0006
 <Connector port="8080" protocol="HTTP/1.1" 
                connectionTimeout="20000" 
                redirectPort="8443">
-```xml
+```
 
 * Agregar las siguientes modificaciones:
-```
+
+```xml
 <Connector port="80" protocol="HTTP/1.1" 
 	       minSpareThreads="25"
 	       disableUploadTimeout="true"
