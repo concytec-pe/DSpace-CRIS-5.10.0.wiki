@@ -122,14 +122,39 @@ ubuntu_user@ubuntu:~$ sudo cp /etc/default/tomcat8 /etc/default/tomcat8.default
 ubuntu_user@ubuntu:~$ sudo nano /etc/default/tomcat8
 ```
 
-* Agregar los siguientes valor:
+* Agregar las siguientes variables de entorno:
 ```sh
 JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF-8 -Xmx2048m -Xms1024m -Djava.awt.headless=true -XX:+UseConcMarkSweepGC"
 
 AUTHBIND=yes
 
-umask 0007
+umask 0006
 ```
+* Variable JAVA_OPTS: 
+
+Los argumentos `-Xmx0000m -Xms0000m` indican cual es el rango, de en terminos de cantidad, que se le asignará a JAVA para ejecutar las aplicaciones, donde:
+*  `-Xmx0000m` : Indica el rango mayor de RAM ha usar. 
+* `-Xms0000m` : Indica el rango menor de RAM ha usar 
+<br/>
+Ejemplo: 
+<br/>
+`-Xmx2048m -Xms1024m`
+<br/>
+Indica que se empleará 1Gib como mínimo, hasta un máximo de 2Gib.<br/>
+
+_Nota: La cantidad asignar varía en función a la cantidad de recursos que posee el ordenador_
+<br/>
+
+* AUTHBIND:
+<br/>
+Permite al usuario **tomcat8** utilizar puertos de red que requieran privilegios de administrator (puertos menores a 1024).
+
+* umask 0006:
+<br/>
+Permite cambiar los permisos de creación de archivos del usuario **tomcat8**. Esto permíte que los archivos creados podrán ser leídos y escritos tanto por el usuario **tomcat8**, como por los usuarios que se encuentren dentro del grupo **tomcat8**.
+
+
+
 * El archivo debe quedar se la siguiente forma:
 
 ```sh
@@ -258,29 +283,6 @@ ubuntu_user@ubuntu:~$ sudo nano /var/lib/tomcat8/conf/server.xml
                redirectPort="443" />
 ```
 * Guardar **(CTRL+O)** y salir del editor **(CTRL+X)** .
-
-#### Configurar variables de entornos para el servidor de aplicación Tomcat8:
-
-```console
-ubuntu_user@ubuntu:~$ sudo nano /etc/default/tomcat8
-```
-
-Aumentar la cantidad asignada al Tomcat, puede variar en función a las necesidades del Repositorio, pero por defecto esta vendría a ser la cantidad.
-
-```sh
-  JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF-8 -Xmx2048m -Xms1024m -Djava.awt.headless=true -XX:+UseConcMarkSweepGC"
-```
-**Importante:** 
-
-Los argumentos `-Xmx0000m -Xms0000m` indican cual es la cantidad de memoria RAM que se asignará a JAVA para ejecutar las aplicaciones, donde:
-*  `-Xmx0000m` 
-Indica la mayor cantidad de RAM ha usar. 
-* `-Xms0000m` indica la mínima cantidad ha usar 
-<br/>
-En aquella oportunidad optamos por emplear un servidor con 4G de RAM, indicandole a JAVA que la cantidad máxima ha usar será de 2Gb y la cantidad mínima será de 1G (`-Xmx2048m -Xms1024m`). Se recomienda que la cantidad de RAM ha asignar a JAVA debe ser la mitad del total.
-
-Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8, esto permite que tanto el usuario tomcat8 como el usuario dspace puedan escribir en los logs del `[dspace-base]/logs `<br/>
-
 
 #### Política de Seguridad
 
