@@ -171,69 +171,111 @@ dspace@ubuntu:~$ cd /dspace/bin/
 ```
 dspace@ubuntu:~$ sh dspace create-administrator
 ```
-...Se mostrará la siguiente salida y se deberá ingresar los datos correspondientes:
+Se mostrará la siguiente salida y se deberá ingresar los datos correspondientes:
 
-..* Ingresar el correo del administrador de DSpace:
+* Ingresar el correo del administrador de DSpace:
 ```console
 E-mail address: dspace
 ```
-..* Ingresar el Primer Nombre del Administrador de DSpace
+* Ingresar el Primer Nombre del Administrador de DSpace
 ```console
 First name: dspace
 ```
-..* Ingresar el Segundo Nombre del Administrador de DSpace
+* Ingresar el Segundo Nombre del Administrador de DSpace
 ```console
 Last name: dspace
 ```
+* Ingresar el idioma por defecto del la plataforma de administración de DSpace:
+```
 Select one of the following languages: es,en
 Language: es
+```
+
+* Ingresar la contraseña del administrador de DSpace:
+```console
 Password will not display on screen.
-Password: #dspace
-Again to confirm: #dspace 
+Password: dspace
+```
+
+* Confirmar contraseña:
+```console
+Again to confirm: dspace 
+```
+
+* Confirmar validéz de los datos:
+```console
 Is the above data correct? (y or n): y
+```
+* Se muestra el siguiente mensaje en consola, trás haber registrado correctamente el usuario:
+```console
 Administrator account created
 ```
 
-#### Cargar modulos CRIS
+#### Cargar entidades CRIS:
 
-`$ sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
+* Ejecutar el siguiente comando para cargar el archivo de configuración CRIS:
+```console
+dspace@ubuntu:~$ sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls
+```
 <br/>
 
-```
+...Se mostraá con salida:
+```console
 Build research object - journals
 Build research object - events
 Build research object - funding
 Please relaunch the script... founded a transaction commit operation to save Research Object type... now you can continue
 ```
 
-Nota: Ejecutar por segunda vez
-
-`sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
-
-`exit`
+* Ejecutar el siguiente comando por segunda véz, para registrar las entidades CRIS en el DSpace:
+```console
+dspace@ubuntu:~$ sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
+```
 
 #### Agregar Esquema Thesis
 
-`sh dspace registry-loader -metadata /dspace/config/registries/thesis-types.xml`
-
-
-#### Renombrar la carpeta ROOT alojada en webapps o borrarla:
-
+* Ejecutar el siguiente comando para cargar el esquema Thesis:
+```console
+dspace@ubuntu:~$ sh dspace registry-loader -metadata /dspace/config/registries/thesis-types.xml
 ```
-$ cd /var/lib/tomcat8/webapps/
-$ sudo rm -dfrv ROOT/
-```
-#### Alojar enlaces simbólicos en la carpeta webapps:
 
+
+#### Agregar Vistas al directorio /var/lib/tomcat8/**webapps**:
+
+* Salir del usuario **dspace**:
+```console
+dspace@ubuntu:~$ exit
 ```
-$ sudo ln -s /dspace/webapps/jspui /var/lib/tomcat8/webapps/ROOT
-$ sudo ln -s /dspace/webapps/oai /var/lib/tomcat8/webapps/oai
-$ sudo ln -s /dspace/webapps/solr /var/lib/tomcat8/webapps/solr
+
+* Ubicarse en el directorio /var/lib/tomcat8/**webapps*:
+```console
+ubuntu_user@ubuntu:~$ cd /var/lib/tomcat8/webapps/
+```
+
+* Eliminar el directorio existente **ROOT**
+```console
+ubuntu_user@ubuntu:~$ sudo rm -dfrv ROOT/
+```
+* Crear enlace simbólico para del directorio /dspace/webapps/**jspui** con el nombre de **ROOT**:
+```console
+ubuntu_user@ubuntu:~$ sudo ln -s /dspace/webapps/jspui /var/lib/tomcat8/webapps/ROOT
+```
+
+* Crear enlace simbólico para del directorio /dspace/webapps/**oai** con el nombre de **oai**:
+```console
+ubuntu_user@ubuntu:~$ sudo ln -s /dspace/webapps/oai /var/lib/tomcat8/webapps/oai
+```
+
+* Crear enlace simbólico para del directorio /dspace/webapps/**solr** con el nombre de **solr**:
+```console
+ubuntu_user@ubuntu:~$ sudo ln -s /dspace/webapps/solr /var/lib/tomcat8/webapps/solr
 ```
 
 #### Iniciar tomcat8 y abrir navegador: iniciar Tomcat8 y ver Logs:
 
-`$ sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out`
+```console
+ubuntu_user@ubuntu:~$ sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out
+```
 
 #### Ver Logs del Dspace:
 
