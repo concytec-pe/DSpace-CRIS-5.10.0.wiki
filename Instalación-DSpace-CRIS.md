@@ -12,11 +12,11 @@ Clonar el repositorio y renombrar el directorio contenedor con el nombre _dspace
 #### Compilar Dspace con Maven
 
 * Ubicarse dentro del directorio _dspace-src_<br/>
-`$ cd dspace-src`<br/><br/>
-<br/>
+`$ cd dspace-src`<br/>
+
 * Compilar<br/>
-`$ mvn package -Dhttps.protocols=TLSv1.2`<br/><br/>
-<br/>
+`$ mvn package -Dhttps.protocols=TLSv1.2`<br/>
+
 * Una vez terminada la compilación se mostrará lo siguiente:
 
 ```
