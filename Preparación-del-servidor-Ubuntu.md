@@ -330,7 +330,7 @@ dspace : dspace tomcat8
 ```
 
 * Agregar al usuario **tomcat8** dentro del grupo **dspace**
-```
+```console
 ubuntu_user@ubuntu:~$ sudo usermod -G dspace tomcat8
 ```
 * Validar que el usuario **tomcat8** se encuentre en el grupo **dspace**:
