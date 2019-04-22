@@ -294,7 +294,7 @@ Para iniciar o reiniciar el tomcat8 y ver los logs:
 ubuntu_user@ubuntu:~$ sudo nano /etc/tomcat8/policy.d/05dspace.policy
 ```
 
-Nota: Copiar y pegar lo siguiente:
+* Agregar el siguiente fragmento de código:
 
 ```sh
 grant codeBase "file:/dspace/-" {
@@ -304,43 +304,48 @@ grant codeBase "file:/tmp/-" {
   permission java.security.AllPermission;
 };
 ```
+Nota: La dirección que se menciona en **file:/dspace** hace referencia a la ubicación del directorio dspace base **(/dspace)**, por lo tanto si tu carpeta base se encuentra en otra dirección se deberá cambiar en la política.
 
-Nota: La dirección que se menciona en "file:/dspace" hace referencia a la ubicación del dspace base, por lo tanto si tu carpeta base se encuentra en otra dirección se deberá cambiar en la política.
+* Guardar **(CTRL+O)** y salir del editor Nano **(CTRL+X)**
 
-#### Cambiar usuario y grupo de asignación de la política:
+***
+
+* Cambiar usuario y grupo propietario del archivo **05dspace.policy**:
 
 ```console
 ubuntu_user@ubuntu:~$ sudo chown root:tomcat8 /etc/tomcat8/policy.d/05dspace.policy
 ubuntu_user@ubuntu:~$ sudo chmod 640 /etc/tomcat8/policy.d/05dspace.policy
 ```
 
-#### Agregar usurio dspace y tomcat8 a grupos tomcat8 y dspace respectivamente:
+* Agregar al usuario **dspace** dentro del grupo **tomcat8**:
 
 ```console
 ubuntu_user@ubuntu:~$ sudo usermod -G tomcat8 dspace
-ubuntu_user@ubuntu:~$ sudo usermod -G dspace tomcat8
 ```
-### Validar Resultados:
+* Validar que el usuario **dspace** se encuentre en el grupo **tomcat8**:
 
 ```console
-ubuntu_user@ubuntu:~$ groups tomcat8
+ubuntu_user@ubuntu:~$ groups dspace
 ```
-* Salida en consola:
-
-```console
-tomcat8 : tomcat8 dspace
-```
-
-```console
-$ groups dspace
-```
-
-* Salida en consola:
-
+*Se muestra lo siguiente
 ```console
 dspace : dspace tomcat8
 ```
 
+* Agregar al usuario **tomcat8** dentro del grupo **dspace**
+```
+ubuntu_user@ubuntu:~$ sudo usermod -G dspace tomcat8
+```
+* Validar que el usuario **tomcat8** se encuentre en el grupo **dspace**:
+
+```console
+ubuntu_user@ubuntu:~$ groups tomcat8
+```
+* Se muestra lo siguiente:
+
+```console
+tomcat8 : tomcat8 dspace
+```
 
 #### Iniciar o Reiniciar el Tomcat8 (en caso de que lo haya dejado prendido):
 
