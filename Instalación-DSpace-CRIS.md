@@ -93,7 +93,7 @@ dspace@ubuntu:~$ exit
  
 #### Construir Dspace
 
-* Crear carpeta _dspace_ en la raíz 
+* Crear el directorio base de nombre **dspace** en la raíz :
 ```console
 ubuntu_user@ubuntu:~$ sudo mkdir /dspace
 ```
