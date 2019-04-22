@@ -173,15 +173,15 @@ dspace@ubuntu:~$ sh dspace create-administrator
 ```
 ...Se mostrará la siguiente salida y se deberá ingresar los datos correspondientes:
 
-...* Ingresar el correo del administrador de DSpace:
+..* Ingresar el correo del administrador de DSpace:
 ```console
 E-mail address: dspace
 ```
-...* Ingresar el Primer Nombre del Administrador de DSpace
+..* Ingresar el Primer Nombre del Administrador de DSpace
 ```console
 First name: dspace
 ```
-...* Ingresar el Segundo Nombre del Administrador de DSpace
+..* Ingresar el Segundo Nombre del Administrador de DSpace
 ```console
 Last name: dspace
 ```
