@@ -171,16 +171,22 @@ dspace@ubuntu:~$ cd /dspace/bin/
 ```
 dspace@ubuntu:~$ sh dspace create-administrator
 ```
+...Se mostrará la siguiente salida y se deberá ingresar los datos correspondientes:
 
-<ol> Se mostrará la siguiente salida y se deberá ingresar los datos correspondientes:
-Salida
-<ol/>
-```
+...* Ingresar el correo del administrador de DSpace:
+```console
 E-mail address: dspace
+```
+...* Ingresar el Primer Nombre del Administrador de DSpace
+```console
 First name: dspace
+```
+...* Ingresar el Segundo Nombre del Administrador de DSpace
+```console
 Last name: dspace
+```
 Select one of the following languages: es,en
-Language: es_PE
+Language: es
 Password will not display on screen.
 Password: #dspace
 Again to confirm: #dspace 
