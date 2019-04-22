@@ -495,10 +495,10 @@ postgres@ubuntu:~$ exit
 ubuntu_user@ubuntu:~$ sudo service postgresql restart
 ```
 
-* Iniciar sesión con usuario **postgres**:
-´´´console
+* Iniciar sesión con usuario **postgres** :
+```console
 ubuntu_user@ubuntu:~$ sudo su postgres
-´´´
+```
 
 * Crear un nuevo rol postgreSQL con nombre *dspace*:
 ```console
@@ -532,9 +532,9 @@ CREATE EXTENSION
 
 * Salir del usuario **postgres**:
 
-´´´console
+```console
 postgres@ubuntu:~$ exit
-´´´
+```
 ***
 
 ## 7. Servidor de Correos Postfix
