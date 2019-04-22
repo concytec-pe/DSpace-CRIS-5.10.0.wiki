@@ -133,9 +133,10 @@ umask 0006
 * Variable JAVA_OPTS: 
 
 Los argumentos `-Xmx0000m -Xms0000m` indican cual es el rango, de en terminos de cantidad, que se le asignará a JAVA para ejecutar las aplicaciones, donde:
-*  `-Xmx0000m` : Indica el rango mayor de RAM ha usar. 
-* `-Xms0000m` : Indica el rango menor de RAM ha usar 
+* * `-Xmx0000m` : Indica el rango mayor de RAM ha usar. 
+* * `-Xms0000m` : Indica el rango menor de RAM ha usar.
 <br/>
+
 Ejemplo: 
 <br/>
 `-Xmx2048m -Xms1024m`
