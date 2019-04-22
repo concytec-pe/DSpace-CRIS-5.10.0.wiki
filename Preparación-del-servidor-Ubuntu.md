@@ -187,7 +187,7 @@ umask 0006
 
 ```
 
-* Guardar **(CTRL+O)** y salir del editor **(CTRL+X)**.
+* Guardar **(CTRL+O)** y salir del editor **(CTRL+X)** .
 
 #### Crear los archivos '80' y '443' en el directorio /etc/default/byport/
 
