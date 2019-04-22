@@ -32,7 +32,7 @@ ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-
 ubuntu_user@ubuntu:~$ sudo update-java-alternatives -l
 ```
 
-* Se muestra como salida:
+* Se muestra lo siguiente:
 
 ```console
 java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64
@@ -55,7 +55,7 @@ ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install maven
 ubuntu_user@ubuntu:~$ mvn -version
 ```
 
-* Se muestra como salida:
+* Se muestra lo siguiente:
 
 ```console
   Apache Maven 3.5.2
@@ -130,7 +130,7 @@ AUTHBIND=yes
 
 umask 0007
 ```
-El archivo debe quedar se la siguiente forma:
+* El archivo debe quedar se la siguiente forma:
 
 ```sh
 # Run Tomcat as this user ID. Not setting this or leaving it blank will use the
@@ -219,7 +219,7 @@ ubuntu_user@ubuntu:~$ sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
 ubuntu_user@ubuntu:~$ ls -lah /etc/authbind/byport/
 ```
 
-* Se muestra como salida:
+* Se muestra lo siguiente:
 
 ```console
   -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:33 443
@@ -259,7 +259,7 @@ ubuntu_user@ubuntu:~$ sudo nano /var/lib/tomcat8/conf/server.xml
 ```
 * Guardar **(CTRL+O)** y salir del editor **(CTRL+X)** .
 
-#### Configurar variables de entornos para el servidor de aplicación Tomcat:
+#### Configurar variables de entornos para el servidor de aplicación Tomcat8:
 
 ```console
 ubuntu_user@ubuntu:~$ sudo nano /etc/default/tomcat8
@@ -383,7 +383,7 @@ ubuntu_user@ubuntu:~$ sudo su postgres
 postgres@ubuntu:~$ psql -V
 ```
 
-**Salida en consola: **
+**Se muestra lo siguiente: **
 
 ```console
 psql (PostgreSQL) 10.6 (Ubuntu 10.6-0ubuntu.18.04.1)
@@ -393,15 +393,15 @@ psql (PostgreSQL) 10.6 (Ubuntu 10.6-0ubuntu.18.04.1)
 
 `postgres@ubuntu:~$ exit`
 
-#### Cambiar permisos de usuarios de base de datos a solo "trust":
+#### Cambiar permisos de usuarios de base de datos a solo _trust_:
 
 ```console
-ubuntu_user@ubuntu:~$ sudo sed -i 's/ident/trust/' /etc/postgresql/10/main/pg_hba.conf
-ubuntu_user@ubuntu:~$ sudo sed -i 's/md5/trust/' /etc/postgresql/10/main/pg_hba.conf
-ubuntu_user@ubuntu:~$ sudo sed -i 's/peer/trust/' /etc/postgresql/10/main/pg_hba.conf
+ubuntu_user@ubuntu:~$ sudo sed -i 's/ident/trust/' /etc/postgresql/**10**/main/pg_hba.conf
+ubuntu_user@ubuntu:~$ sudo sed -i 's/md5/trust/' /etc/postgresql/**10**/main/pg_hba.conf
+ubuntu_user@ubuntu:~$ sudo sed -i 's/peer/trust/' /etc/postgresql/**10**/main/pg_hba.conf
 ```
-_Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando_
-_con la versión 10_
+Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando
+con la versión **10**
 
 * Abrir el editor para validar las modificaciones:
 
