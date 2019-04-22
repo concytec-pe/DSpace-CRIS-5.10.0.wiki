@@ -136,6 +136,7 @@ Los argumentos `-Xmx0000m -Xms0000m` indican cual es el rango, de en terminos de
    `-Xmx0000m` : Indica el rango mayor de RAM ha usar. 
    `-Xms0000m` : Indica el rango menor de RAM ha usar.
 <br/>
+<br>
      Ejemplo: 
       ```
       -Xmx2048m -Xms1024m
@@ -143,14 +144,17 @@ Los argumentos `-Xmx0000m -Xms0000m` indican cual es el rango, de en terminos de
      Indica que se empleará 1Gib como mínimo, hasta un máximo de 2Gib.<br/>
 
 _Nota: La cantidad asignar varía en función a la cantidad de recursos que posee el ordenador_
-<br/>
+<br/><br>
 
-* Variable `AUTHBIND` : Permite al usuario **tomcat8** utilizar puertos de red que requieran privilegios de administrator (puertos menores a 1024).
-
+* Variable `AUTHBIND` : 
+Permite al usuario **tomcat8** utilizar puertos de red que requieran privilegios de administrator (puertos menores a 1024).
+<br><br>
 * Comando `umask 0006` : Permite cambiar los permisos de creación de archivos del usuario **tomcat8**. Esto permíte que los archivos creados podrán ser leídos y escritos tanto por el usuario **tomcat8**, como por los usuarios que se encuentren dentro del grupo **tomcat8**.
-
-
-
+<br>
+<br>
+<br>
+<br>
+<br>
 * El archivo debe quedar se la siguiente forma:
 
 ```sh
