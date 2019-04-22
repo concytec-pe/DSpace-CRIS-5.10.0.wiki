@@ -207,7 +207,7 @@ ubuntu_user@ubuntu:~$ sudo chmod 0755 /etc/authbind/byport/443
 ```
 * Cambiar usuario y grupo de asignación:
 
-```
+```console
 ubuntu_user@ubuntu:~$ sudo chown tomcat8:tomcat8 /etc/authbind/byport/80
 ubuntu_user@ubuntu:~$ sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
 
@@ -282,9 +282,6 @@ En aquella oportunidad optamos por emplear un servidor con 4G de RAM, indicandol
 Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8, esto permite que tanto el usuario tomcat8 como el usuario dspace puedan escribir en los logs del `[dspace-base]/logs `<br/>
 
 
-**Opcional:**
-Para iniciar o reiniciar el tomcat8 y ver los logs:
-
 #### Política de Seguridad
 
 
@@ -327,7 +324,7 @@ ubuntu_user@ubuntu:~$ sudo usermod -G tomcat8 dspace
 ```console
 ubuntu_user@ubuntu:~$ groups dspace
 ```
-*Se muestra lo siguiente
+* Se muestra lo siguiente
 ```console
 dspace : dspace tomcat8
 ```
@@ -347,7 +344,7 @@ ubuntu_user@ubuntu:~$ groups tomcat8
 tomcat8 : tomcat8 dspace
 ```
 
-#### Iniciar o Reiniciar el Tomcat8 (en caso de que lo haya dejado prendido):
+#### Iniciar el Tomcat8 (en caso de que lo haya dejado prendido):
 
 ```console
 sudo service tomcat8 start
@@ -396,9 +393,9 @@ psql (PostgreSQL) 10.6 (Ubuntu 10.6-0ubuntu.18.04.1)
 #### Cambiar permisos de usuarios de base de datos a solo _trust_:
 
 ```console
-ubuntu_user@ubuntu:~$ sudo sed -i 's/ident/trust/' /etc/postgresql/**10**/main/pg_hba.conf
-ubuntu_user@ubuntu:~$ sudo sed -i 's/md5/trust/' /etc/postgresql/**10**/main/pg_hba.conf
-ubuntu_user@ubuntu:~$ sudo sed -i 's/peer/trust/' /etc/postgresql/**10**/main/pg_hba.conf
+ubuntu_user@ubuntu:~$ sudo sed -i 's/ident/trust/' /etc/postgresql/10/main/pg_hba.conf
+ubuntu_user@ubuntu:~$ sudo sed -i 's/md5/trust/' /etc/postgresql/10/main/pg_hba.conf
+ubuntu_user@ubuntu:~$ sudo sed -i 's/peer/trust/' /etc/postgresql/10/main/pg_hba.conf
 ```
 Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando
 con la versión **10**
@@ -406,7 +403,7 @@ con la versión **10**
 * Abrir el editor para validar las modificaciones:
 
 ```console
-sudo nano  /etc/postgresql/10/main/pg_hba.conf
+ubuntu_user@ubuntu:~$ sudo nano  /etc/postgresql/10/main/pg_hba.conf
 ```
 
 * El archivo debe tener las siguientes caracteristicas
@@ -437,16 +434,16 @@ host    all             all             ::1/128                 trust
 ```
 
 
-* Ingresar temporalmente como root.
+* Ingresar temporalmente con el usuario **postgres**.
 
 ```console
-postgres@ubuntu:~$ sudo su
+ubuntu_user@ubuntu:~$ sudo su postgres
 ```
 
 * Agregar al final del archivo **pg_hba.conf**:
 
 ```
-root@ubuntu:~$ echo "local dspace dspace md5" >> /etc/postgresql/10/main/pg_hba.conf
+postgres@ubuntu:~$ echo "local dspace dspace md5" >> /etc/postgresql/10/main/pg_hba.conf
 ```
 _Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando_
 _con la versión 10_
@@ -485,54 +482,88 @@ unix_socket_directories = '/var/run/postgresql' # comma-separated list of dire$
 #bonjour_name = ''                      # defaults to the computer name
                                         # (change requires restart)
 ```
-#### Reiniciar el PostgreSQL
-```
-exit
-sudo service postgresql restart
-```
-
-#### Agregar usuario de base de datos "dspace":
-```
-sudo su postgres
-createuser --username=postgres --no-superuser --pwprompt dspace
+* Salir del usuario **postgres**
+```console
+postgres@ubuntu:~$ exit
 ```
 
+* Reiniciar el PostgreSQL
+```console
+ubuntu_user@ubuntu:~$ sudo service postgresql restart
 ```
+
+* Iniciar sesión con usuario **postgres**:
+´´´console
+ubuntu_user@ubuntu:~$ sudo su postgres
+´´´
+
+* Crear un nuevo rol postgreSQL con nombre *dspace*:
+```console
+postgres@ubuntu:~$ createuser --username=postgres --no-superuser --pwprompt dspace
+```
+
+Se mostrará lo siguiente y se deberá agregar la contraseña del nuevo:
+```console
 Enter password for new role: dspace
+```
+
+Confirmar contraseña:
+```console
 Enter it again: dspace
 ```
 
-#### Agregar base de datos "dspace":
+* Crear nueva base de datos de nombre **dspace**:
 
-`createdb --username=postgres --owner=dspace --encoding=UNICODE dspace`
-
-#### Agregar extensión pgcrypto
-```
-psql -U postgres dspace -c "CREATE EXTENSION pgcrypto;"
-exit
+```console
+postgres@ubuntu:~$ createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
 ```
 
+* Agregar extensión pgcrypto a la base de datos **dspace**:
+```console
+postgres@ubuntu:~$ psql -U postgres dspace -c "CREATE EXTENSION pgcrypto;"
+```
+Se mostrará lo siguiente:
+```console
+CREATE EXTENSION
+```
+
+* Salir del usuario **postgres**
+´´´
+postgres@ubuntu:~$ exit
+´´´
 ***
 
-## 7. Instalación de servidor Postfix
+## 7. Servidor de Correos Postfix
 
-`sudo apt-get --assume-yes install postfix`
+* Instalar servidor de correos Postfix:
+´´´console
+ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install postfix
+```
 
-#### Seleccionar la opción "Internet with Smarthost":
+* Seleccionar la opción "Internet with Smarthost":
 
-#### Configurar por defecto el nombre del servidor de correos:
+* Configurar por defecto el nombre del servidor de correos:
 
-`sudo nano /etc/mailname`
+```console
+ubuntu_user@ubuntu:~$ sudo nano /etc/mailname
+```
 
-## 8. Instalar git
+## 8. Sistema de Control de Versiones GIT
 
-`sudo apt-get --assume-yes install git`
+* Instalar Git:
+```console
+ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install git
+```
 
-Verificación de Resultados
+* Verificar instalación: 
+```console
+ubuntu_user@ubuntu:~$ git --version
+```
 
-`git --version`
-
-`git version 2.17.1`
+Se muestra en consola lo siguiente:
+```console
+git version 2.17.1
+```
 
 
 
