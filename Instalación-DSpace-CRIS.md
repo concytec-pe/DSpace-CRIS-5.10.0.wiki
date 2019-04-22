@@ -3,26 +3,41 @@
 #### Descargar Dspace CRIS 5.10 
 
 * Ingresar con el usuario **dspace** <br/>
-`$ sudo su dspace`<br/>
+```console
+ubuntu_user@ubuntu:~$ sudo su dspace
+```
+<br/>
 
 * Ubicarse en el directorio personal del usuario **dspace**<br/>
-`$ cd ~`<br/>
+```console
+dspace@ubuntu:~$ cd ~
+```
+<br/>
 
 * Clonar el repositorio y renombrar el directorio contenedor con el nombre _dspace-src_<br/>
-`$ git clone https://github.com/concytec-pe/DSpace.git dspace-src`<br/>
+```console
+dspace@ubuntu:~$ git clone https://github.com/concytec-pe/DSpace.git dspace-src
+```
+<br/>
 
 
 #### Compilar Dspace con Maven
 
 * Ubicarse dentro del directorio _dspace-src_<br/>
-`$ cd dspace-src`<br/>
+```console
+dspace@ubuntu:~$ cd dspace-src
+```
+<br/>
 
 * Compilar<br/>
-`$ mvn package -Dhttps.protocols=TLSv1.2`<br/>
+```console
+dspace@ubuntu:~$ mvn package -Dhttps.protocols=TLSv1.2
+```
+<br/>
 
 * Una vez terminada la compilación se mostrará lo siguiente:
 
-```
+```console
 [INFO] Reactor Summary:
 [INFO] 
 [INFO] DSpace Parent Project .............................. SUCCESS [  1.602 s]
@@ -71,29 +86,43 @@
 [INFO] ------------------------------------------------------------------------
 ````
 <br/>
-Salir del usuario _dspace_<br/>
-`$ exit`<br/><br/>
+* Salir del usuario **dspace**
+```
+dspace@ubuntu:~$ exit
+```<br/><br/>
  
 #### Construir Dspace
 
-Crear carpeta 'dspace' en la raíz y cambiar permisos, de manera recursiva, hacia el usuario y grupo dspace 
-Nota Entrar con algún usuario con permisos de administrador
-
+* Crear carpeta 'dspace' en la raíz 
+```console
+ubuntu_user@ubuntu:~$ sudo mkdir /dspace
 ```
-$ sudo mkdir /dspace
-$ sudo chown -R dspace:dspace /dspace
+
+* Cambiar permisos, de manera recursiva, donde el grupo y el usuario propiertario debe ser **dspace**:
+
+```console
+ubuntu_user@ubuntu:~$ sudo chown -R dspace:dspace /dspace
 ```
 
 #### Generar el dspace
 
+* Ingresar con usuario **dspace**:
+```console
+ubuntu_user@ubuntu:~$ sudo su dspace
 ```
-$ sudo su dspace
-$ cd ~/dspace-src/dspace/target/dspace-installer/
-$ ant fresh_install
+
+* Ubicarse dentro del directorio /home/dspace-src/dspace/target/**dspace-installer**:
+```console
+dspace@ubuntu:~$ cd ~/dspace-src/dspace/target/dspace-installer/
+```
+
+* Ejecutar *Ant* para construir el proyecto DSpace:
+```console
+dspace@ubuntu:~$ ant fresh_install
 ```
 Una vez terminada la construcción se mostrará lo siguiente:
 
-```
+```console
     [untar] Expanding: /dspace/config/GeoLite2-City.tar.gz into /dspace/config
    [delete] Deleting: /dspace/config/GeoLite2-City.tar.gz
      [echo] 
@@ -128,16 +157,23 @@ Total time: 16 seconds
 
 ```
 
-Nota: Después de que se muestre el mensaje BUILD SUCCESS se creará una carpeta 'dspace' por defecto en la raíz
+_Nota: Después de que se muestre el mensaje BUILD SUCCESS se creará una carpeta 'dspace' por defecto en la raíz_
 
 
-#### Crear usuario administrador
+#### Crear usuario administrador de DSpace
+
+* Ubicarse en el directorio **bin** dentro del directorio base de DSpace **(/dspace)**:
 ```
-$ sudo su dspace
-$ cd /dspace/bin/
-$ sh dspace create-administrator
+dspace@ubuntu:~$ cd /dspace/bin/
 ```
+
+* Ejecutar el siguiente comando para crear el usuario administrator DSpace:
+```
+dspace@ubuntu:~$ sh dspace create-administrator
+```
+
 Se mostrará la siguiente salida y se deberá ingresar los datos correspondientes:
+** Salida
 ```
 E-mail address: dspace
 First name: dspace
