@@ -257,7 +257,7 @@ ubuntu_user@ubuntu:~$ sudo nano /var/lib/tomcat8/conf/server.xml
                URIEncoding="UTF-8"
                redirectPort="443" />
 ```
-* Guardar **(CTRL+O)** y salir del editor**(CTRL+X)** .
+* Guardar **(CTRL+O)** y salir del editor **(CTRL+X)** .
 
 #### Configurar variables de entornos para el servidor de aplicación Tomcat:
 
@@ -267,7 +267,7 @@ ubuntu_user@ubuntu:~$ sudo nano /etc/default/tomcat8
 
 Aumentar la cantidad asignada al Tomcat, puede variar en función a las necesidades del Repositorio, pero por defecto esta vendría a ser la cantidad.
 
-```
+```sh
   JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF-8 -Xmx2048m -Xms1024m -Djava.awt.headless=true -XX:+UseConcMarkSweepGC"
 ```
 **Importante:** 
@@ -281,33 +281,14 @@ En aquella oportunidad optamos por emplear un servidor con 4G de RAM, indicandol
 
 Nota Configurar los permisos por defecto de los archivos creados por el Tomcat8, esto permite que tanto el usuario tomcat8 como el usuario dspace puedan escribir en los logs del `[dspace-base]/logs `<br/>
 
-`umask 0002`
-
-#### Habilita el gestor de seguridad de Java.
-
-`TOMCAT8_SECURITY=yes`
-
-#### Reiniciar el Tomcat8
-
-```console
-ubuntu_user@ubuntu:~$ sudo service tomcat8 restart
-```
 
 **Opcional:**
 Para iniciar o reiniciar el tomcat8 y ver los logs:
 
-```console
-ubuntu_user@ubuntu:~$ sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out
-```
-
 #### Política de Seguridad
 
-```console
-ubuntu_user@ubuntu:~$ sudo service tomcat8 stop
-```
 
-
-#### Crear política de seguridad para DSpace:
+* Crear archivo **05dspace.policy** dentro del directorio /etc/tomcat8/**policy.d/**:
 
 ```console
 ubuntu_user@ubuntu:~$ sudo nano /etc/tomcat8/policy.d/05dspace.policy
