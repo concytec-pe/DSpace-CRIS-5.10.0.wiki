@@ -257,7 +257,7 @@ ubuntu_user@ubuntu:~$ sudo nano /var/lib/tomcat8/conf/server.xml
                URIEncoding="UTF-8"
                redirectPort="443" />
 ```
-* Guardar**(CTRL+O)** y salir del editor**(CTRL+X)**.
+* Guardar **(CTRL+O)** y salir del editor**(CTRL+X)** .
 
 #### Configurar variables de entornos para el servidor de aplicación Tomcat:
 
