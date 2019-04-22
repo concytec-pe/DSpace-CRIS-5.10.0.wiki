@@ -153,8 +153,7 @@ Permite al usuario **tomcat8** utilizar puertos de red que requieran privilegios
 <br>
 <br>
 <br>
-<br>
-<br>
+
 * El archivo debe quedar se la siguiente forma:
 
 ```sh
