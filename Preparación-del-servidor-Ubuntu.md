@@ -79,7 +79,7 @@ ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install ant
 * Verificación:
 
 ```console
-ubuntu_user@ubuntu:~$ ant -version`
+ubuntu_user@ubuntu:~$ ant -version
 ```
 
 Se muestra en consola lo siguiente:
