@@ -85,15 +85,15 @@ dspace@ubuntu:~$ mvn package -Dhttps.protocols=TLSv1.2
 [INFO] Final Memory: 87M/926M
 [INFO] ------------------------------------------------------------------------
 ````
-<br/>
-* Salir del usuario **dspace**
+
+* Salir del usuario **dspace**:
 ```
 dspace@ubuntu:~$ exit
-```<br/><br/>
+```
  
 #### Construir Dspace
 
-* Crear carpeta 'dspace' en la raíz 
+* Crear carpeta _dspace_ en la raíz 
 ```console
 ubuntu_user@ubuntu:~$ sudo mkdir /dspace
 ```
