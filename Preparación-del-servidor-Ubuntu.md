@@ -530,8 +530,9 @@ Se mostrará lo siguiente:
 CREATE EXTENSION
 ```
 
-* Salir del usuario **postgres**
-´´´
+* Salir del usuario **postgres**:
+
+´´´console
 postgres@ubuntu:~$ exit
 ´´´
 ***
