@@ -227,7 +227,7 @@ Build research object - funding
 Please relaunch the script... founded a transaction commit operation to save Research Object type... now you can continue
 ```
 
-* Ejecutar el siguiente comando por segunda véz, para registrar las entidades CRIS en el DSpace:
+* Ejecutar el comando anterior por segunda véz, para registrar las entidades CRIS en el DSpace:
 ```console
 dspace@ubuntu:~$ sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
 ```
