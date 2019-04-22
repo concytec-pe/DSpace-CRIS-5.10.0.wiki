@@ -281,8 +281,19 @@ ubuntu_user@ubuntu:~$ sudo service tomcat8 start && sudo tail -f /var/log/tomcat
 
 Nota: El procedimiento demora cierto tiempo, cuando la ultima linea sea similar a la de abajo entonces habrá iniciado el tomcat8
 
-```
-05-Jan-2019 23:00:52.147 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in 101275 ms
+```console
+log4j:WARN No appenders could be found for logger (org.dspace.servicemanager.DSpaceKernelInit).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+INFO: Loading provided config file: /dspace-pgc/config/dspace.cfg
+INFO: Using dspace provided log configuration (log.init.config)
+INFO: Loading: /dspace-pgc/config/log4j.properties
+abr 22, 2019 2:33:14 PM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deployment of web application directory /var/lib/tomcat8/webapps/pgc/oai has finished in 25.987 ms
+abr 22, 2019 2:33:14 PM org.apache.coyote.AbstractProtocol start
+INFO: Starting ProtocolHandler ["http-nio-10080"]
+abr 22, 2019 2:33:14 PM org.apache.catalina.startup.Catalina start
+INFO: Server startup in 143256 ms
 ```
 
 
