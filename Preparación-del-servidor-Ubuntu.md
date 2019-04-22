@@ -32,7 +32,7 @@ ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install openjdk-8-jre openjdk-8-
 ubuntu_user@ubuntu:~$ sudo update-java-alternatives -l
 ```
 
- * Se muestra en consola lo siguiente:
+Se muestra en consola lo siguiente:
 
 ```console
 java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64
@@ -55,7 +55,7 @@ ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install maven
 ubuntu_user@ubuntu:~$ mvn -version
 ```
 
-* Se muestra lo siguiente:
+Se muestra en consola lo siguiente:
 
 ```console
   Apache Maven 3.5.2
@@ -73,7 +73,7 @@ ubuntu_user@ubuntu:~$ mvn -version
 * Descargar e Instalar Apache Ant:
 
 ```console
-$ sudo apt-get --assume-yes install ant
+ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install ant
 ```
 
 * Verificación:
@@ -82,7 +82,7 @@ $ sudo apt-get --assume-yes install ant
 ubuntu_user@ubuntu:~$ ant -version`
 ```
 
-* Se muestra como salida:
+Se muestra en consola lo siguiente:
 
 ```console
 Apache Ant(TM) version 1.10.3 compiled on July 19 2018
@@ -92,7 +92,7 @@ Apache Ant(TM) version 1.10.3 compiled on July 19 2018
 
 ## 5. Tomcat 8
 
-* Descargar e Instalar Tomcat 8
+* Descargar e Instalar Tomcat 8:
 
 ```console
 ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install tomcat8
@@ -116,7 +116,7 @@ ubuntu_user@ubuntu:~$ sudo service tomcat8 stop
 ubuntu_user@ubuntu:~$ sudo cp /etc/default/tomcat8 /etc/default/tomcat8.default
 ```
 
-* Editar el archivo '/etc/default/tomcat8':
+* Editar el archivo **/etc/default/tomcat8** :
 
 ```console
 ubuntu_user@ubuntu:~$ sudo nano /etc/default/tomcat8
@@ -219,7 +219,7 @@ ubuntu_user@ubuntu:~$ sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
 ubuntu_user@ubuntu:~$ ls -lah /etc/authbind/byport/
 ```
 
-* Se muestra lo siguiente:
+Se muestra en consola lo siguiente:
 
 ```console
   -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:33 443
@@ -243,7 +243,7 @@ ubuntu_user@ubuntu:~$ sudo nano /var/lib/tomcat8/conf/server.xml
                redirectPort="8443">
 ```
 
-* Agregar las siguientes modificaciones:
+* Agregar las siguientes modificaciones para que quede como el siguiente fragmento:
 
 ```xml
 <Connector port="80" protocol="HTTP/1.1" 
@@ -307,24 +307,24 @@ Nota: La dirección que se menciona en **file:/dspace** hace referencia a la ubi
 
 ***
 
-* Cambiar usuario y grupo propietario del archivo **05dspace.policy**:
+* Cambiar usuario y grupo propietario del archivo **05dspace.policy** :
 
 ```console
 ubuntu_user@ubuntu:~$ sudo chown root:tomcat8 /etc/tomcat8/policy.d/05dspace.policy
 ubuntu_user@ubuntu:~$ sudo chmod 640 /etc/tomcat8/policy.d/05dspace.policy
 ```
 
-* Agregar al usuario **dspace** dentro del grupo **tomcat8**:
+* Agregar al usuario **dspace** dentro del grupo **tomcat8** :
 
 ```console
 ubuntu_user@ubuntu:~$ sudo usermod -G tomcat8 dspace
 ```
-* Validar que el usuario **dspace** se encuentre en el grupo **tomcat8**:
+* Validar que el usuario **dspace** se encuentre en el grupo **tomcat8** :
 
 ```console
 ubuntu_user@ubuntu:~$ groups dspace
 ```
-* Se muestra lo siguiente
+Se muestra en consola lo siguiente:
 ```console
 dspace : dspace tomcat8
 ```
@@ -338,16 +338,16 @@ ubuntu_user@ubuntu:~$ sudo usermod -G dspace tomcat8
 ```console
 ubuntu_user@ubuntu:~$ groups tomcat8
 ```
-* Se muestra lo siguiente:
+Se muestra en consola lo siguiente:
 
 ```console
 tomcat8 : tomcat8 dspace
 ```
 
-#### Iniciar el Tomcat8 (en caso de que lo haya dejado prendido):
+#### Iniciar el Tomcat8 :
 
 ```console
-sudo service tomcat8 start
+sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out
 ```
 
 * Validar Resultados:
@@ -380,7 +380,7 @@ ubuntu_user@ubuntu:~$ sudo su postgres
 postgres@ubuntu:~$ psql -V
 ```
 
-**Se muestra lo siguiente: **
+Se muestra en consola lo siguiente:
 
 ```console
 psql (PostgreSQL) 10.6 (Ubuntu 10.6-0ubuntu.18.04.1)
@@ -434,13 +434,13 @@ host    all             all             ::1/128                 trust
 ```
 
 
-* Ingresar temporalmente con el usuario **postgres**.
+* Ingresar temporalmente con el usuario **postgres** :
 
 ```console
 ubuntu_user@ubuntu:~$ sudo su postgres
 ```
 
-* Agregar al final del archivo **pg_hba.conf**:
+* Agregar al final del archivo **pg_hba.conf** :
 
 ```
 postgres@ubuntu:~$ echo "local dspace dspace md5" >> /etc/postgresql/10/main/pg_hba.conf
@@ -449,13 +449,13 @@ _Nota: La dirección del directorio varía según la versión de PostgreSQL, en 
 _con la versión 10_
 
 
-* Editar el archivo "postgresql.conf", ubicar la variable **max_connections** y cambiar su valor a 300 conexiones:
+* Editar el archivo **postgresql.conf**, ubicar la variable _max_connections_ y cambiar su valor a _300_ conexiones:
 
 ```console
 postgres@ubuntu:~$ nano /etc/postgresql/10/main/postgresql.conf
 ```
-_Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando_
-_con la versión 10_
+Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando
+con la versión **10**
 
 
 * El archivo debe tener las siguientes caracteristicas:
@@ -482,6 +482,7 @@ unix_socket_directories = '/var/run/postgresql' # comma-separated list of dire$
 #bonjour_name = ''                      # defaults to the computer name
                                         # (change requires restart)
 ```
+
 * Salir del usuario **postgres**
 ```console
 postgres@ubuntu:~$ exit
@@ -540,7 +541,7 @@ postgres@ubuntu:~$ exit
 ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install postfix
 ```
 
-* Seleccionar la opción "Internet with Smarthost":
+* Seleccionar la opción **Internet with Smarthost**:
 
 * Configurar por defecto el nombre del servidor de correos:
 
