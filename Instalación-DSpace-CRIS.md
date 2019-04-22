@@ -172,8 +172,9 @@ dspace@ubuntu:~$ cd /dspace/bin/
 dspace@ubuntu:~$ sh dspace create-administrator
 ```
 
-Se mostrará la siguiente salida y se deberá ingresar los datos correspondientes:
-** Salida
+<ol> Se mostrará la siguiente salida y se deberá ingresar los datos correspondientes:
+Salida
+<ol/>
 ```
 E-mail address: dspace
 First name: dspace
