@@ -163,12 +163,12 @@ _Nota: Después de que se muestre el mensaje BUILD SUCCESS se creará una carpet
 #### Crear usuario administrador de DSpace
 
 * Ubicarse en el directorio **bin** dentro del directorio base de DSpace **(/dspace)**:
-```
+```console
 dspace@ubuntu:~$ cd /dspace/bin/
 ```
 
 * Ejecutar el siguiente comando para crear el usuario administrator DSpace:
-```
+```console
 dspace@ubuntu:~$ sh dspace create-administrator
 ```
 Se mostrará la siguiente salida y se deberá ingresar los datos correspondientes:
@@ -186,7 +186,7 @@ First name: dspace
 Last name: dspace
 ```
 * Ingresar el idioma por defecto del la plataforma de administración de DSpace:
-```
+```console
 Select one of the following languages: es,en
 Language: es
 ```
