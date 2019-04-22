@@ -347,7 +347,7 @@ tomcat8 : tomcat8 dspace
 #### Iniciar el Tomcat8 :
 
 ```console
-sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out
+ubuntu_user@ubuntu:~$ sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out
 ```
 
 * Validar Resultados:
@@ -388,7 +388,9 @@ psql (PostgreSQL) 10.6 (Ubuntu 10.6-0ubuntu.18.04.1)
 
 * Salir del usuario PostgreSQL
 
-`postgres@ubuntu:~$ exit`
+```
+postgres@ubuntu:~$ exit
+```
 
 #### Cambiar permisos de usuarios de base de datos a solo _trust_:
 
@@ -442,7 +444,7 @@ ubuntu_user@ubuntu:~$ sudo su postgres
 
 * Agregar al final del archivo **pg_hba.conf** :
 
-```
+```console
 postgres@ubuntu:~$ echo "local dspace dspace md5" >> /etc/postgresql/10/main/pg_hba.conf
 ```
 _Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando_
@@ -537,7 +539,7 @@ postgres@ubuntu:~$ exit
 ## 7. Servidor de Correos Postfix
 
 * Instalar servidor de correos Postfix:
-´´´console
+```console
 ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install postfix
 ```
 
