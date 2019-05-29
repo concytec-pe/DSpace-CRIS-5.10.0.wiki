@@ -24,11 +24,11 @@ crontab -e
 
 # Actualización de vistas
 
-•	El siguiente cronjob declara que el comando /dspace/bin/view-and-download-retrieve se ejecutará a las 23 horas con 30 minutos, todos los días del mes, todos los meses, todos los días de la semana.
+El siguiente cronjob declara que el comando /dspace/bin/view-and-download-retrieve se ejecutará a las 23 horas con 30 minutos, todos los días del mes, todos los meses, todos los días de la semana.
 ```	
 30 23 * * * /dspace/bin/view-and-download-retrieve
 ```
-•	El siguiente cronjob declara que el comando /dspace/bin/network-builder se ejecutará a las 23 horas con 30 minutos, todos los días del mes, todos los meses, todos los días de la semana.
+El siguiente cronjob declara que el comando /dspace/bin/network-builder se ejecutará a las 23 horas con 30 minutos, todos los días del mes, todos los meses, todos los días de la semana.
 ```	
 59 23 * * * /dspace/bin/network-builder
 ```
