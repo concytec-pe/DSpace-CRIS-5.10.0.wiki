@@ -65,16 +65,8 @@ Agregar el correlativo
 <pre><code>browse.crisevents.sort-options = 8</code></pre>
 
 ## traducir las opciones de eventos
-### Ingreso principal
-Añadir la siguiente linea en el archivo messages_es_PE.properties   
-<pre><code>
-</code></pre>
-### Filtros
-<pre><code>
-</code></pre>
-### Visualización 
-<pre><code>
-</code></pre>
+
+Traducir el navegador de herramientas, visualización y filtros en el archivo messages_es_PE.properties   
 
 ## Configuración para relacionar entidades 
 ### Archivo de preferencia de relaciones
