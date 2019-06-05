@@ -69,6 +69,10 @@ Agregar el correlativo
 Traducir el navegador de herramientas, visualización y filtros en el archivo messages_es_PE.properties   
 
 ## Configuración para relacionar entidades 
+
+
+Agregar la caja o tab correspondiente 
+
 ### Archivo de preferencia de relaciones
 En el archivo cris-relationpreference.xml  ubicado en `[dspace-src]/dspace/config/spring/cris/`
 debe añadir una nueva relación mediante el siguiente código 
