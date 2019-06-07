@@ -295,5 +295,3 @@ INFO: Starting ProtocolHandler ["http-nio-10080"]
 abr 22, 2019 2:33:14 PM org.apache.catalina.startup.Catalina start
 INFO: Server startup in 143256 ms
 ```
-
-
