@@ -295,3 +295,35 @@ INFO: Starting ProtocolHandler ["http-nio-10080"]
 abr 22, 2019 2:33:14 PM org.apache.catalina.startup.Catalina start
 INFO: Server startup in 143256 ms
 ```
+
+####Agregar metadatos al esquema Dublin-Core
+
+* Acceder a DSPace, por medio de un navegador web. 
+    - Si se instaló DSpace CRIS localmente: 127.0.0.1
+    - Si se instaló DSpace CRIS en un servidor remoto: IP_DE_SERVIDOR.
+Nota: En el caso que se desee acceder al Solr de un DSpace CRIS alojado en un servidor remoto, se deberá hacerlo
+por medio de un tunel ssh.
+
+´´´sh
+ubuntu_user@ubuntu:~$ sudo ssh -L 8080:127.0.0.1:80 ubuntu_user@XXX.XXX.XXX.XXX
+´´´
+
+####Agregar metadatos al esquema Dublin-Core
+
+* Acceder a DSPace, por medio de un navegador web. 
+    - Si se instaló DSpace CRIS localmente: 127.0.0.1
+    - Si se instaló DSpace CRIS en un servidor remoto: IP_DE_SERVIDOR.
+
+* Iniciar sesión como administrador
+    - Presionar el Botón "Iniciar Sesión", ubicado en al parte superior derecha.
+    - Se desplegará un conjunto de opciones. Dar click en la opción "Mi DSpace"
+    - Se mostrará un formulario de inicio de sesión.
+    - Ingresar el usuario y contraseña registrados en el punto "Crear usuario administrador de DSpace".
+    - Una vez iniciado sesión, presionar el botón "admin", ubicado en la parte superior derecha (anteriormente "Iniciar Sesión.").
+    - Se desplegará un conjunto de opciones. Dar click en la opción "Administrar".
+    - En la barra de Navegación, dar click en el botón "Configuración General", una vez que se desplegue las opciones, dar click en "Registros de Metadatos".
+    - Se mostraá una lista de esquemas, dar click en el enlace "http://dublincore.org/documents/dcmi-terms/", ubicando en la primera fila de la columna de "Namespace".
+    - Buscar la sección "Añadir campo metadatos". Se deberá escribir los metadatos manualmente.
+    - Ingresar en el campo "Elemento: " el valor "identifier", ingresar en el campo "Cualificar: " el valor "journal", luego dar click en el botón "Añadir nuevo".
+    - Ingresar en el campo "Elemento: " el valor "description", ingresar en el campo "Cualificar: " el valor "peer-review", luego dar click en el botón "Añadir nuevo".
+    - Ingresar en el campo "Elemento: " el valor "subject", ingresar en el campo "Cualificar: " el valor "ocde", luego dar click en el botón "Añadir nuevo".
