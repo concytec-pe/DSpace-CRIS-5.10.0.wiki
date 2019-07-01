@@ -255,7 +255,7 @@ Se muestra en consola lo siguiente:
 * Hacer copia de respaldo del archivo **server.xml** con nombre **server.xml.default**
 
 ```console 
-ubuntu_user@ubuntu:~$ sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default`
+ubuntu_user@ubuntu:~$ sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default
 ubuntu_user@ubuntu:~$ sudo nano /var/lib/tomcat8/conf/server.xml
 ```
 
