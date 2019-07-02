@@ -219,7 +219,7 @@ dspace@ubuntu:~$ sh dspace load-cris-configuration -f /dspace/etc/configuration-
 ```
 <br/>
 
-...Se mostraá con salida:
+Se mostraá con salida:
 ```console
 Build research object - journals
 Build research object - events
@@ -241,7 +241,7 @@ dspace@ubuntu:~$ sh dspace registry-loader -metadata /dspace/config/registries/t
 
 #### Agregar metadatos adicionales de Dublic Core
 
-* Ejecutar el siguiente comando para cargar el esquema extensión de Dublin Core:
+* Ejecutar el siguiente comando para cargar metadatos adicionales a Dublin Core:
 ```console
 dspace@ubuntu:~$ sh dspace registry-loader -metadata /dspace/config/registries/dc-addon-types.xml
 ```
