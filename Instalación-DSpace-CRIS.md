@@ -239,6 +239,13 @@ dspace@ubuntu:~$ sh dspace load-cris-configuration -f /dspace/etc/configuration-
 dspace@ubuntu:~$ sh dspace registry-loader -metadata /dspace/config/registries/thesis-types.xml
 ```
 
+#### Agregar metadatos adicionales de Dublic Core
+
+* Ejecutar el siguiente comando para cargar el esquema extensión de Dublin Core:
+```console
+dspace@ubuntu:~$ sh dspace registry-loader -metadata /dspace/config/registries/dc-addon-types.xml
+```
+
 
 #### Agregar Vistas al directorio /var/lib/tomcat8/**webapps**:
 
