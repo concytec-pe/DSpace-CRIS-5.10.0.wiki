@@ -8,6 +8,7 @@ vi /dspace/config/dspace
 ```properties
 webui.itemdisplay.default = dc.title, dc.title.alternative, \
         dc.contributor.author(itemcrisref), \
+        dc.contributor.advisor(itemcrisref), \
         dc.subject(nobreakline), dc.date.issued(date), dc.publisher, \
         dc.identifier.citation, dc.relation(itemcrisref), \
         dc.relation.publication(itemref), dc.relation.dataset(itemref),\
@@ -16,24 +17,28 @@ webui.itemdisplay.default = dc.title, dc.title.alternative, \
         dc.description, \
         dc.identifier.govdoc, dc.identifier.uri(link), \
         dc.identifier.isbn, dc.identifier.issn, \
-        dc.identifier.ismn, dc.identifier, dc.identifier.doi(doi), \
-        dc.rights, dc.identifier.scopus(link), \
+        dc.identifier.ismn, dc.identifier, dc.identifier.doi(doi), dc.rights, dc.identifier.scopus(link), \
         dc.contributor.authors, dc.contributor.other
+
 ```
 
 * Agregar el valor **dc.contributor.advisor** :
 
 ```properties
-webui.itemdisplay.default = dc.title, dc.title.alternative, dc.contributor.author(itemcrisref), dc.contributor.advisor(itemcrisref), \
+webui.itemdisplay.default = dc.title, dc.title.alternative, \
+        dc.contributor.author(itemcrisref), \
+        dc.contributor.advisor(itemcrisref), \
         dc.subject(nobreakline), dc.date.issued(date), dc.publisher, \
         dc.identifier.citation, dc.relation(itemcrisref), \
         dc.relation.publication(itemref), dc.relation.dataset(itemref),\
         dc.relation.ispartof(itemcrisref), dc.relation.ispartofseries,\
-        dc.relation.conference(itemcrisref), dc.description.abstract(abstract), dc.description, \
+        dc.relation.conference(itemcrisref), dc.description.abstract(abstract), \
+        dc.description, \
         dc.identifier.govdoc, dc.identifier.uri(link), \
         dc.identifier.isbn, dc.identifier.issn, \
         dc.identifier.ismn, dc.identifier, dc.identifier.doi(doi), dc.rights, dc.identifier.scopus(link), \
         dc.contributor.authors, dc.contributor.other
+
 ```
 * Ubicarse en el siguiente fragmento de código:
 
