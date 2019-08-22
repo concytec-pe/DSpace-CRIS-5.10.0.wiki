@@ -3,7 +3,7 @@
 * Abrir el archivo _**[dspace.cfg](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-peru/dspace/config/dspace.cfg#L2053)**_ :
 
 ```sh
-vi /dspace/config/dspace
+vi /dspace-src/dspace/config/dspace
 ```
 
 * Ubicarse en el siguiente fragmento de código:
@@ -21,7 +21,7 @@ authority.controlled.dc.relation = true
 
 
 ```
-* Agregar un " plugin de elección de Autoridades para el Investigador (RPAuthority)" para el metadato **dc.contributor.advisor**  :
+* Agregar [plugin de elección de Autoridades para la Entidad Investigador **(RPAuthority)**](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/dspace.cfg#L2409) para el metadato **dc.contributor.advisor**  :
 
 ```properties
 choices.plugin.dc.contributor.author = RPAuthority
@@ -37,7 +37,7 @@ choices.presentation.dc.contributor.advisor= lookup
 authority.controlled.dc.contributor.advisor= true
 ```
 
-* Ubicarse en el la clave " webui.itemdisplay.default " :
+* Ubicarse en el la clave " [webui.itemdisplay.default](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/dspace.cfg#L2052) " :
 
 ```properties
 webui.itemdisplay.default = dc.title, dc.title.alternative, \
@@ -77,8 +77,22 @@ webui.itemdisplay.default = dc.title, dc.title.alternative, \
 
 
 ```
+### Asignandole el nombre " Asesor ", a la etiqueta del campo " dc.contributor.advisor " :
 
+* Abrir el archivo Messages_es.properties :
 
+```sh
+
+vim /dspace-src/dspace-api/src/main/resources/Messages_es.properties
+
+```
+* Agregar la siguiente clave de idioma, guardar cambios y cerrar el editor:
+
+```properties
+
+metadata.dc.contributor.advisor = Asesor
+
+```
 
 
 * Reiniciar el Tomcat8
