@@ -6,7 +6,8 @@ vi /dspace/config/dspace
 * Ubicarse en el la clave " webui.itemdisplay.default " :
 
 ```properties
-webui.itemdisplay.default = dc.title, dc.title.alternative, dc.contributor.author(itemcrisref), \
+webui.itemdisplay.default = dc.title, dc.title.alternative, \
+        dc.contributor.author(itemcrisref), \
         dc.subject(nobreakline), dc.date.issued(date), dc.publisher, \
         dc.identifier.citation, dc.relation(itemcrisref), \
         dc.relation.publication(itemref), dc.relation.dataset(itemref),\
