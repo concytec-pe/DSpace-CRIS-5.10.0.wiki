@@ -37,7 +37,7 @@ choices.presentation.dc.contributor.advisor= lookup
 authority.controlled.dc.contributor.advisor= true
 ```
 
-* Ubicarse en el la clave " **[webui.itemdisplay.default]**(https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/dspace.cfg#L2052) " :
+* Ubicarse en el la clave **"[webui.itemdisplay.default](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/dspace.cfg#L2052) "** :
 
 ```properties
 webui.itemdisplay.default = dc.title, dc.title.alternative, \
