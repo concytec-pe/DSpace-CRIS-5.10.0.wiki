@@ -12,7 +12,8 @@ webui.itemdisplay.default = dc.title, dc.title.alternative, \
         dc.identifier.citation, dc.relation(itemcrisref), \
         dc.relation.publication(itemref), dc.relation.dataset(itemref),\
         dc.relation.ispartof(itemcrisref), dc.relation.ispartofseries,\
-        dc.relation.conference(itemcrisref), dc.description.abstract(abstract), dc.description, \
+        dc.relation.conference(itemcrisref), dc.description.abstract(abstract), \
+        dc.description, \
         dc.identifier.govdoc, dc.identifier.uri(link), \
         dc.identifier.isbn, dc.identifier.issn, \
         dc.identifier.ismn, dc.identifier, dc.identifier.doi(doi), \
