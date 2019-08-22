@@ -79,7 +79,7 @@ webui.itemdisplay.default = dc.title, dc.title.alternative, \
 ```
 ### Asignandole el nombre " Asesor ", a la etiqueta del campo " dc.contributor.advisor " :
 
-* Abrir el archivo Messages_es.properties :
+* Abrir el archivo [Messages_es.properties](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace-api/src/main/resources/Messages_es.properties#L1524) :
 
 ```sh
 
