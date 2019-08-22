@@ -95,7 +95,10 @@ metadata.dc.contributor.advisor = Asesor
 ```
 
 
-* Reiniciar el Tomcat8
+* Compilar
+* Apagar el Tomcat8
+* Ejecutar `ant update`
+* Iniciar el Tomcat8
 
 
 
