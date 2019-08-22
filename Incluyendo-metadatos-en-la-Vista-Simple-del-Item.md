@@ -1,4 +1,4 @@
-* Abrir el archivo _" [dspace/config/dspace.cfg](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-peru/dspace/config/dspace.cfg#L2053) "_ :
+* Abrir el archivo _**[dspace/config/dspace.cfg](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-peru/dspace/config/dspace.cfg#L2053)**_ :
 
 ```sh
 vi /dspace/config/dspace
