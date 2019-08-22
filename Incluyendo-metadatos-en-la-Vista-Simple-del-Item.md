@@ -17,7 +17,8 @@ webui.itemdisplay.default = dc.title, dc.title.alternative, \
         dc.description, \
         dc.identifier.govdoc, dc.identifier.uri(link), \
         dc.identifier.isbn, dc.identifier.issn, \
-        dc.identifier.ismn, dc.identifier, dc.identifier.doi(doi), dc.rights, dc.identifier.scopus(link), \
+        dc.identifier.ismn, dc.identifier, dc.identifier.doi(doi), dc.rights, \
+        dc.identifier.scopus(link), \
         dc.contributor.authors, dc.contributor.other
 
 ```
@@ -36,8 +37,10 @@ webui.itemdisplay.default = dc.title, dc.title.alternative, \
         dc.description, \
         dc.identifier.govdoc, dc.identifier.uri(link), \
         dc.identifier.isbn, dc.identifier.issn, \
-        dc.identifier.ismn, dc.identifier, dc.identifier.doi(doi), dc.rights, dc.identifier.scopus(link), \
+        dc.identifier.ismn, dc.identifier, dc.identifier.doi(doi), \
+        dc.rights, dc.identifier.scopus(link), \
         dc.contributor.authors, dc.contributor.other
+
 
 ```
 * Ubicarse en el siguiente fragmento de código:
