@@ -65,4 +65,4 @@ vim dspace-src/dspace/config/spring/cris/cris-components.xml
 	</property>
 </bean>
 ```
-
+* [Configuración ṕor interfaz gráfica para visualizar listado de publicaciones por asesor](https://drive.google.com/open?id=1WQ_JGkE7Nl8CMLlIBd9Er7Hpd96j2Ygb).
