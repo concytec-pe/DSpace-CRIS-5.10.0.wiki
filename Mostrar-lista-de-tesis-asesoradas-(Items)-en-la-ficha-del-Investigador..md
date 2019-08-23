@@ -8,7 +8,7 @@ vim dspace-src/dspace/config/spring/cris/cris-relationpreference.xml
 
 ```
 
-* Crear relación [`relationAdvisorVSItemConfiguration`](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/spring/cris/cris-relationpreference.xml#L101), guardar cambios y cerrar el editor :
+* Crear relación [`relationAdvisorVSItemConfiguration`](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/spring/cris/cris-relationpreference.xml#L101), guardar cambios y cerrar el editor de texto:
 
 ```xml
 <bean id="relationAdvisorVSItemConfiguration" class="org.dspace.app.cris.configuration.RelationConfiguration">
@@ -42,7 +42,7 @@ vim dspace-src/dspace/config/spring/cris/cris-components.xml
 </bean>
 ```
 
-* Definir el **componente** [`publicationlistforadvisor`](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/spring/cris/cris-components.xml#L57) vinculado con la **relación** [`relationAdvisorVSItemConfiguration`](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/spring/cris/cris-components.xml#L59)
+* Definir el **componente** [`publicationlistforadvisor`](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/spring/cris/cris-components.xml#L57) vinculado con la **relación** [`relationAdvisorVSItemConfiguration`](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/spring/cris/cris-components.xml#L59), guardar cambios y cerrar el editor de texto.
 
 ```xml
 <bean id="publicationlistforadvisor" class="org.dspace.app.webui.cris.components.ItemsConfigurerComponent">
@@ -65,3 +65,4 @@ vim dspace-src/dspace/config/spring/cris/cris-components.xml
 	</property>
 </bean>
 ```
+
