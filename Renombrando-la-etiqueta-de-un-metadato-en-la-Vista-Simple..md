@@ -44,3 +44,7 @@ metadata.dc.contributor.author  =  Autor
 ```
 
 * Guardar cambios y cerrar el editor.
+* Compilar
+* Apagar el Tomcat8
+* Ejecutar `ant update`
+* Iniciar el Tomcat8
