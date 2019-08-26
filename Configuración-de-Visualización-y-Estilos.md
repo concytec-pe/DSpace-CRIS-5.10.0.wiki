@@ -1,6 +1,6 @@
 # Configuración de Visualización y Estilos
 
-## Fichas de Entidades CRIS:
+## Fichas de las Entidades CRIS:
 
 1. [Mostrar determinados campos de datos de la ficha, dependiendo si son Públicos o Privados](#).
 1. [Integración de todos los campos de datos del Investigador en una sola pestaña](#).
