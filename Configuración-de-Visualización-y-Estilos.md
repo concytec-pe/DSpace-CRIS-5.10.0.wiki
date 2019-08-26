@@ -9,5 +9,4 @@
 
 1. [Incluyendo metadatos en la Vista Simple del _Item_](https://github.com/concytec-pe/DSpace/wiki/Incluyendo-metadatos-en-la-Vista-Simple-del-Item).
 1. [Mostrar lista de tesis asesoradas (Items) en la ficha del Investigador](https://github.com/concytec-pe/DSpace/wiki/Mostrar-lista-de-tesis-asesoradas-(Items)-en-la-ficha-del-Investigador.).
-1. [Renombrando la etiqueta de un metadato en la Vista Simple](#).
-1. [Renombrar la etiqueta "ID de la Fuente"](#).
+1. [Renombrando la etiqueta de un metadato en la Vista Simple](https://github.com/concytec-pe/DSpace/wiki/Renombrando-la-etiqueta-de-un-metadato-en-la-Vista-Simple.).
