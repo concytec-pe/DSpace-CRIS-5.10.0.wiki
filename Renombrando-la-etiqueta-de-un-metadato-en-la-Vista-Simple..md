@@ -17,7 +17,6 @@ metadata.dc.ELEMENTO.CALIFICADOR = VALOR
 ```properties
 metadata.dc.contributor.author  =  Investigadores (DSpace)
 metadata.dc.contributor.advisor = Asesor
-metadata.dc.contributor.editor  =  Editor
 
 ```
 
@@ -48,6 +47,9 @@ metadata.dc.contributor.author  =  Autor
 * Apagar el Tomcat8
 * Ejecutar `ant update`
 * Iniciar el Tomcat8
+* Quedaría de la siguiente forma:
+
+<img src="https://drive.google.com/uc?export=view&id=1RTbKY5LfjztTH64TAJUZQrGTl9Y5zHh8" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." />
  
 ***
 
