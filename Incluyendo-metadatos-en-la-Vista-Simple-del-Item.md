@@ -112,6 +112,25 @@ metadata.dc.contributor.advisor = Asesor
 vi /dspace-src/dspace/config/dspace
 ```
 
+* Ubicarse en el la clave **"[webui.itemdisplay.default](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/dspace.cfg#L2052) "** :
+
+```properties
+webui.itemdisplay.default = dc.title, dc.title.alternative, \
+        dc.contributor.author(itemcrisref), \
+        dc.contributor.advisor(itemcrisref), \
+        dc.subject(nobreakline), dc.date.issued(date), dc.publisher, \
+        dc.identifier.citation, dc.relation(itemcrisref), \
+        dc.relation.publication(itemref), dc.relation.dataset(itemref),\
+        dc.relation.ispartof(itemcrisref), dc.relation.ispartofseries,\
+        dc.relation.conference(itemcrisref), dc.description.abstract(abstract), \
+        dc.description, \
+        dc.identifier.govdoc, dc.identifier.uri(link), \
+        dc.identifier.isbn, dc.identifier.issn, \
+        dc.identifier.ismn, dc.identifier, dc.identifier.doi(doi), \
+        dc.rights, dc.identifier.scopus(link), \
+        dc.contributor.authors, dc.contributor.other
+
+```
 
 * Incluir al metadato **[dc.relation.uri](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/dspace.cfg#L2054)** y que redireccione al _handle_ correspondiente del _Item_ **(hdl)**, guardar los cambios y cerrar el editor :
 
