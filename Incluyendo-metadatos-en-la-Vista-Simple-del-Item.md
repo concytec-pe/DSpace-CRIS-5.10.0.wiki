@@ -1,4 +1,4 @@
-### Incluyendo al metadato " dc.contributor.advisor " en la Vista Simple del Item
+### 1.1) Incluyendo al metadato " dc.contributor.advisor " en la Vista Simple del Item
 
 * Abrir el archivo _**[dspace.cfg](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-peru/dspace/config/dspace.cfg#L2053)**_ :
 
@@ -77,7 +77,7 @@ webui.itemdisplay.default = dc.title, dc.title.alternative, \
 
 
 ```
-### Asignandole el nombre " Asesor ", a la etiqueta del campo " dc.contributor.advisor " :
+### 1.2) Asignandole el nombre " Asesor ", a la etiqueta del campo " dc.contributor.advisor " :
 
 * Abrir el archivo [Messages_es.properties](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace-api/src/main/resources/Messages_es.properties#L1524) :
 
@@ -101,4 +101,35 @@ metadata.dc.contributor.advisor = Asesor
 * Iniciar el Tomcat8
 
 
+***
 
+
+### 2.1) Incluyendo al metadato " dc.relation.uri " en la Vista Simple del Item
+
+* Abrir el archivo _**[dspace.cfg](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-peru/dspace/config/dspace.cfg#L2053)**_ :
+
+```sh
+vi /dspace-src/dspace/config/dspace
+```
+
+
+* Incluir al metadato **[dc.relation.uri](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace/config/dspace.cfg#L2054)** y que redireccione al _handle_ correspondiente del _Item_ **(hdl)**, guardar los cambios y cerrar el editor :
+
+```properties
+webui.itemdisplay.default = dc.title, dc.title.alternative, \
+        dc.contributor.author(itemcrisref), \
+        dc.contributor.advisor(itemcrisref), \
+        dc.subject(nobreakline), dc.date.issued(date), dc.publisher, \
+        dc.identifier.citation, dc.relation(itemcrisref), dc.relation.uri(hdl)\
+        dc.relation.publication(itemref), dc.relation.dataset(itemref),\
+        dc.relation.ispartof(itemcrisref), dc.relation.ispartofseries,\
+        dc.relation.conference(itemcrisref), dc.description.abstract(abstract), \
+        dc.description, \
+        dc.identifier.govdoc, dc.identifier.uri(link), \
+        dc.identifier.isbn, dc.identifier.issn, \
+        dc.identifier.ismn, dc.identifier, dc.identifier.doi(doi), \
+        dc.rights, dc.identifier.scopus(link), \
+        dc.contributor.authors, dc.contributor.other
+
+
+```
