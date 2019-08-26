@@ -7,7 +7,7 @@ Para personalizar el idioma del texto que se muestra en las etiquetas de los cam
 
 
 
-* Para los metadatos del **Esquema Dublin Core**, la clave tiene el prefijo **" metadata. "** seguido del metadado
+* Para los metadatos del **Esquema Dublin Core**, la clave tiene el **prefijo** `metadata.dc.` , seguido del `ELEMENTO` y el `CUALIFICADOR`
 
 ```properties
 metadata.dc.ELEMENTO.CALIFICADOR = VALOR
@@ -21,11 +21,13 @@ metadata.dc.contributor.editor  =  Editor
 
 ```
 
-* Para 
 
-### 1.1) Renombrar la etiqueta del metadato **" dc.contributor.author "**.
+***
 
-* Abrir el archivo [Messages_es.properties](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace-api/src/main/resources/Messages_es.properties) :
+
+### 1.1) Renombrar la etiqueta del metadato `dc.contributor.author`.
+
+* Abrir el archivo [**Messages_es.properties**](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace-api/src/main/resources/Messages_es.properties) :
 
 ```sh
 
@@ -33,7 +35,7 @@ vim /dspace-src/dspace-api/src/main/resources/Messages_es.properties
 
 ```
 
-* Ubicar la clave que identifica al metadato **" dc.contributor.author "** y renombrarla su valor por **" Autor "**:
+* Ubicar la clave que identifica al metadato `dc.contributor.author` y renombrarla su valor por `Autor`:
 
 ```properties
 
