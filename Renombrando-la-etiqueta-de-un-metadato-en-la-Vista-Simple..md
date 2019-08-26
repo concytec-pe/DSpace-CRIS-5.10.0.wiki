@@ -25,6 +25,14 @@ metadata.dc.contributor.editor  =  Editor
 
 ### 1.1) Renombrar la etiqueta del metadato **" dc.contributor.author "**.
 
+* Abrir el archivo [Messages_es.properties](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace-api/src/main/resources/Messages_es.properties) :
+
+```sh
+
+vim /dspace-src/dspace-api/src/main/resources/Messages_es.properties
+
+```
+
 * Ubicar la clave que identifica al metadato **" dc.contributor.author "** y renombrarla su valor por **" Autor "**:
 
 ```properties
