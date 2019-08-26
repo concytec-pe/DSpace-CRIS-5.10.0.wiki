@@ -152,3 +152,29 @@ webui.itemdisplay.default = dc.title, dc.title.alternative, \
 
 
 ```
+
+### 2.2) Asignandole el nombre " Identificador relacionado ", a la etiqueta del campo " dc.relation.uri " :
+
+* Abrir el archivo [Messages_es.properties](https://github.com/concytec-pe/DSpace/blob/dspace-5_x_x-cris-repositorio/dspace-api/src/main/resources/Messages_es.properties#L1548) :
+
+```sh
+
+vim /dspace-src/dspace-api/src/main/resources/Messages_es.properties
+
+```
+* Agregar la siguiente clave de idioma, guardar cambios y cerrar el editor:
+
+```properties
+
+metadata.dc.relation.uri = Identificador relacionado
+
+```
+
+
+* Compilar
+* Apagar el Tomcat8
+* Ejecutar `ant update`
+* Iniciar el Tomcat8
+
+
+***
