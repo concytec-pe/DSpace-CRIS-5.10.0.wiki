@@ -12,7 +12,7 @@ Para personalizar el idioma del texto que se muestra en las etiquetas de los cam
 ```properties
 metadata.dc.ELEMENTO.CALIFICADOR = VALOR
 ```
->Ejemplo: 
+**Ejemplo: **
 
 ```properties
 metadata.dc.contributor.author  =  Investigadores (DSpace)
