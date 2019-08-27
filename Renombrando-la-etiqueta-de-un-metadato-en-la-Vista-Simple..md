@@ -49,6 +49,6 @@ metadata.dc.contributor.author  =  Autor
 * Iniciar el Tomcat8
 * Quedaría de la siguiente forma:
 
-![image2](https://drive.google.com/uc?export=view&id=1RTbKY5LfjztTH64TAJUZQrGTl9Y5zHh8)
+
 ***
 
