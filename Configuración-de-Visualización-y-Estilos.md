@@ -2,7 +2,7 @@
 
 ## Fichas de las Entidades CRIS:
 
-1. [Mostrar determinados campos de datos de la ficha, dependiendo si son Públicos o Privados](#).
+1. [Mostrar determinados campos de datos de la ficha, dependiendo si son Públicos o Privados](https://drive.google.com/open?id=1cReMKm6hih565kCDW_EwZ59bURt6UlnV).
 1. [Integración de todos los campos de datos del Investigador en una sola pestaña](#).
 
 ## Vista Simple del _"Item"_:
