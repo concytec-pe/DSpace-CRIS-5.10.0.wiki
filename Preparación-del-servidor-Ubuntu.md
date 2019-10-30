@@ -318,7 +318,7 @@ ubuntu_user@ubuntu:~$ sudo chmod 640 /etc/tomcat8/policy.d/05dspace.policy
 * Agregar al usuario **dspace** dentro del grupo **tomcat8** :
 
 ```console
-ubuntu_user@ubuntu:~$ sudo usermod -G tomcat8 dspace
+ubuntu_user@ubuntu:~$ sudo usermod -aG tomcat8 dspace
 ```
 * Validar que el usuario **dspace** se encuentre en el grupo **tomcat8** :
 
@@ -332,7 +332,7 @@ dspace : dspace tomcat8
 
 * Agregar al usuario **tomcat8** dentro del grupo **dspace**
 ```console
-ubuntu_user@ubuntu:~$ sudo usermod -G dspace tomcat8
+ubuntu_user@ubuntu:~$ sudo usermod -aG dspace tomcat8
 ```
 * Validar que el usuario **tomcat8** se encuentre en el grupo **dspace**:
 
