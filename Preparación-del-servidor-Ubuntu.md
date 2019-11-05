@@ -247,9 +247,15 @@ Se muestra en consola lo siguiente:
   -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:32 80
 ```
 
-#### Editar el archivo **server.xml** y ubicar el conector para el puerto 8080 para cambiarlo a puerto 80 debe quedar como el siguiente codigo:
+#### Editar el archivo __server.xml__ y ubicar el conector para el puerto 8080 para cambiarlo a puerto 80 debe quedar como el siguiente codigo:
 
-* Hacer copia de respaldo del archivo **server.xml** con nombre **server.xml.default**
+* Hacer copia de respaldo del archivo **server.xml** con nombre **server.xml.default**. Debe tener en cuenta que hay veces en donde el archivo de configuración del servidor de Tomcat8 cambia, por lo que puede estar alojado en **/etc/tomcat8/server.xml** o **/var/lib/tomcat8/conf/server.xml**.
+
+* En caso de que e
+```console 
+ubuntu_user@ubuntu:~$ sudo cp /etc/tomcat8/server.xml /etc/tomcat8/server.xml.default
+ubuntu_user@ubuntu:~$ sudo nano /etc/tomcat8/server.xml
+```
 
 ```console 
 ubuntu_user@ubuntu:~$ sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default
