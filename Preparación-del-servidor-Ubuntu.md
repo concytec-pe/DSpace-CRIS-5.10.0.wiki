@@ -15,7 +15,8 @@ ubuntu_user@ubuntu:~$ sudo useradd -m dspace
 ubuntu_user@ubuntu:~$ sudo passwd dspace 
 ```
 _Contraseña: dspace_
-
+<br>
+_Nota: Las credenciales del usuario dspace deben definidas a criterio del implementador_
 ***
 
 ## 2. Java Versión 8
@@ -124,7 +125,7 @@ JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF
 
 AUTHBIND=yes
 
-umask 0006
+umask 0022
 ```
 * La variable `JAVA_OPTS`: 
 
