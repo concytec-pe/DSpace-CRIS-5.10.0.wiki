@@ -98,10 +98,6 @@ Apache Ant(TM) version 1.10.3 compiled on July 19 2018
 ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install tomcat8
 ```
 
-* Probar el Tomcat8 en el Navegador:
-
-`  127.0.0.1:8080`
-
 #### Configuración del Tomcat8 para que funcione en puerto 80 y 443
 
 * Apagar el Tomcat:
@@ -207,7 +203,7 @@ JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF
 
 AUTHBIND=yes
 
-umask 0006
+umask 0022
 
 ```
 
