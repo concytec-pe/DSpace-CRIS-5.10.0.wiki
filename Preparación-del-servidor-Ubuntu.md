@@ -1,5 +1,5 @@
 
-## 1. Configuraciones en el Ubuntu
+## 1. Configuraciones en el Servidor Ubuntu 16.04.6
 
 * Actualización de Ubuntu:
 
