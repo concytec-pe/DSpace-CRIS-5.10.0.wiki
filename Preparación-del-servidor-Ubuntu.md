@@ -18,7 +18,7 @@ _Contraseña: dspace_
 
 ***
 
-## 2. Java 8
+## 2. Java Versión 8
 
 * Descargar e instalar Java 8:
 
