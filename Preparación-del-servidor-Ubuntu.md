@@ -125,7 +125,7 @@ JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF
 
 AUTHBIND=yes
 
-umask 0022
+umask 0002
 ```
 * La variable `JAVA_OPTS`: 
 
@@ -146,7 +146,7 @@ _Nota: La cantidad asignar varía en función a la cantidad de recursos que pose
 * Variable `AUTHBIND` : 
 Permite al usuario **tomcat8** utilizar puertos de red que requieran privilegios de administrator (puertos menores a 1024).
 <br><br>
-* Comando `umask 0022` : Permite cambiar los permisos de creación de archivos del usuario **tomcat8**. Esto permíte que los archivos creados podrán ser leídos y escritos tanto por el usuario **tomcat8**, como por los usuarios que se encuentren dentro del grupo **tomcat8**.
+* Comando `umask 0002` : Permite cambiar los permisos de creación de archivos del usuario **tomcat8**. Esto permíte que los archivos creados podrán ser leídos y escritos tanto por el usuario **tomcat8**, como por los usuarios que se encuentren dentro del grupo **tomcat8**.
 <br>
 <br>
 <br>
@@ -204,7 +204,7 @@ JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF
 
 AUTHBIND=yes
 
-umask 0022
+umask 0002
 
 ```
 
