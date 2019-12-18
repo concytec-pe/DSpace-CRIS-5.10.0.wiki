@@ -1,7 +1,7 @@
 ##### [Preparación del servidor Ubuntu](https://github.com/concytec-pe/DSpace/wiki/Preparaci%C3%B3n-del-servidor-Ubuntu) \ Instalación del OpenJDK 8
 <br>
 
-#### OpenJDK 8
+### OpenJDK 8
 * Descargar e instalar Java 8:
 
 ```console
@@ -23,7 +23,7 @@ OpenJDK 64-Bit Server VM (build 25.232-b09, mixed mode)
 
 ***
 
-#### En caso existan más de una versión de OpenJDK instalada
+### En caso existan más de una versión de OpenJDK instalada
 
 * Ejecutar el siguiente comando:
 ```console
