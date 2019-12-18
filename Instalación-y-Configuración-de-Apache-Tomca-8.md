@@ -1,10 +1,40 @@
 ##### [Preparación del servidor Ubuntu](https://github.com/concytec-pe/DSpace/wiki/Preparaci%C3%B3n-del-servidor-Ubuntu) \ Instalación y Configuración de Apache Tomca 8
 <br>
 
+### Instalación Básica
+
 * Descargar e Instalar Tomcat 8:
 
 ```console
 ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install tomcat8
+```
+
+* Validar que la instalación se realizó correctamente:
+
+```console
+ubuntu_user@ubuntu:~$ sudo service tomcat 8 status
+```
+
+* Se muestra en pantalla el siguiente resultado:
+
+```console
+tomcat8.service - LSB: Start Tomcat.
+   Loaded: loaded (/etc/init.d/tomcat8; bad; vendor preset: enabled)
+   Active: active (running) since Tue 2019-12-17 10:11:42 -05; 1 day 3h ago
+     Docs: man:systemd-sysv-generator(8)
+  Process: 25274 ExecStop=/etc/init.d/tomcat8 stop (code=exited, status=0/SUCCESS)
+  Process: 25707 ExecStart=/etc/init.d/tomcat8 start (code=exited, status=0/SUCCESS)
+    Tasks: 331
+   Memory: 3.3G
+      CPU: 22min 44.421s
+   CGroup: /system.slice/tomcat8.service
+           25732 /usr/lib/jvm/default-java/bin/java -Djava.util.logging.config.file=/var/lib/tomcat8/conf/logging.properties ...
+
+Dec 17 10:11:37 degc-svr2018 systemd[1]: Starting LSB: Start Tomcat....
+Dec 17 10:11:37 degc-svr2018 tomcat8[25707]:  * Starting Tomcat servlet engine tomcat8
+Dec 17 10:11:42 degc-svr2018 tomcat8[25707]:    ...done.
+Dec 17 10:11:42 degc-svr2018 systemd[1]: Started LSB: Start Tomcat..
+
 ```
 
 #### Configuración del Tomcat8 para que funcione en puerto 80 y 443
