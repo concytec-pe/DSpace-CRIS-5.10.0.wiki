@@ -239,6 +239,8 @@ Se muestra en consola lo siguiente:
 tomcat8 : tomcat8 dspace
 ```
 ***
+* [(Opcional) Aplicando política de permisos](https://github.com/concytec-pe/DSpace/wiki/Aplicando-pol%C3%ADtica-de-permisos)
+***
 #### Iniciar el Tomcat8 :
 
 ```console
