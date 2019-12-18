@@ -1,6 +1,5 @@
-***
 ##### [Preparación del servidor Ubuntu](https://github.com/concytec-pe/DSpace/wiki/Preparaci%C3%B3n-del-servidor-Ubuntu) \ Configuraciones en el Servidor Ubuntu 16.04.6
-***
+<br>
 
 * Actualización de Ubuntu:
 
