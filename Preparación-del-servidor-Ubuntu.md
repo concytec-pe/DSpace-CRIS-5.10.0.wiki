@@ -1,3 +1,10 @@
+1. [Configuraciones en el Servidor Ubuntu 16.04.6](#)
+2. [Instalación del OpenJDK 8](#)
+3. [Instalación de Apache Maven y Apache Ant](#)
+4. [Instalación y Configuración de Apache Tomca8](#)
+5. [Instalación y Configuración de PostgreSQL 9.5](#)
+6. [Instalación y Configuración del Servidor de Correos PostFix \[EN DESARROLLO\]](#)
+7. [Empleamiento de Git](#)
 
 ## 1. Configuraciones en el Servidor Ubuntu 16.04.6
 
@@ -19,7 +26,7 @@ _Contraseña: dspace_
 _Nota: Las credenciales del usuario dspace deben definidas a criterio del implementador_
 ***
 
-## 2. Java Versión 8
+## 2. Instalación del OpenJDK 8
 
 * Descargar e instalar Java 8:
 
