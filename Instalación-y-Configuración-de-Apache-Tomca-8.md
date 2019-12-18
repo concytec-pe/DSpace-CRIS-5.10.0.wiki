@@ -36,8 +36,9 @@ Dec 17 10:11:42 degc-svr2018 tomcat8[25707]:    ...done.
 Dec 17 10:11:42 degc-svr2018 systemd[1]: Started LSB: Start Tomcat..
 
 ```
+***
 
-#### Configuración del Tomcat8 para que funcione en puerto 80 y 443
+### Configuración del Tomcat8 para que funcione en puerto 80 y 443
 
 * Apagar el Tomcat:
 
