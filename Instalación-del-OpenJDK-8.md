@@ -49,5 +49,17 @@ Press <enter> to keep the current choice[*], or type selection number:
 ```console
 Press <enter> to keep the current choice[*], or type selection number: 0
 ```
+* Ingresar el siguiente comando para validar si se cambió a la versión seleccionada
+
+```console
+ubuntu_user@ubuntu:~$ java -version
+```
+* Se mostrará en pantalla el siguiente resultado:
+
+```console
+openjdk version "1.8.0_232"
+OpenJDK Runtime Environment (build 1.8.0_232-8u232-b09-0ubuntu1~19.04.1-b09)
+OpenJDK 64-Bit Server VM (build 25.232-b09, mixed mode)
+```
 
 ***
