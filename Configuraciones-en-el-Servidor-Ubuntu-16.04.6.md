@@ -1,1 +1,1 @@
-## Sección: [Preparar el servidor de Ubuntu](#)
+## Sección: [Preparación del servidor Ubuntu](#)
