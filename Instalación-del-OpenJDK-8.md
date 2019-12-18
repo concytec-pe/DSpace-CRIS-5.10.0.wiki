@@ -29,7 +29,9 @@ OpenJDK 64-Bit Server VM (build 25.232-b09, mixed mode)
 ```console
 ubuntu_user@ubuntu:~$ sudo update-alternatives --config java
 ```
-* Se mostrará en pantalla el siguiente resultado, en este caso se asume que se tienen **6** versiones de OpenJDK instaladas y que se tiene en uso la versión con el **número de selección** **2**:
+* Se mostrará en pantalla el siguiente resultado:
+<br>_En este caso se asume que se tienen **6** versiones de OpenJDK instaladas y que se tiene en uso la versión con el **número de selección** **2**_
+
 ```console
 There are 5 choices for the alternative java (providing /usr/bin/java).
 Selection    Path                                            Priority   Status
@@ -44,7 +46,9 @@ Selection    Path                                            Priority   Status
 Press <enter> to keep the current choice[*], or type selection number:
 
 ```
-* Ingrese el **número de selección** de la versión del OpenJDK que desee usar y presione <ENTER>, este caso se desea cambiar a la versión 8 del OpenJDK por lo que se ingresa el número **0**:
+
+* Ingrese el **número de selección** de la versión del OpenJDK que desee usar y presione <ENTER>:
+<br>_En este caso se desea cambiar a la versión 8 del OpenJDK por lo que se ingresa el **número de selección** **0**_
 
 ```console
 Press <enter> to keep the current choice[*], or type selection number: 0
