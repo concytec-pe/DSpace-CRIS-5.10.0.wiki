@@ -1,1 +1,1 @@
-## Sección: [Preparación del servidor Ubuntu](#)
+## Regresar a: [Preparación del servidor Ubuntu](https://github.com/concytec-pe/DSpace/wiki/Preparaci%C3%B3n-del-servidor-Ubuntu)
