@@ -38,7 +38,7 @@ Dec 17 10:11:42 degc-svr2018 systemd[1]: Started LSB: Start Tomcat..
 ```
 ***
 
-### Configuración del Tomcat8 para que funcione en puerto 80 y 443
+### Preparar puertos 80 y 443 para que Apache Tomcat8 pueda usarlos
 
 * Apagar el Tomcat:
 
@@ -46,49 +46,34 @@ Dec 17 10:11:42 degc-svr2018 systemd[1]: Started LSB: Start Tomcat..
 ubuntu_user@ubuntu:~$ sudo service tomcat8 stop
 ```
 
-* Hacer una copia de respaldo al archivo de configuración /etc/default/__tomcat8__ :
+* Hacer una copia de respaldo del archivo de configuración de variables de entorno de Tomcat 8 :
 
 ```console
-ubuntu_user@ubuntu:~$ sudo cp /etc/default/tomcat8 /etc/default/tomcat8.default
+ubuntu_user@ubuntu:~$ cd /etc/default
+ubuntu_user@ubuntu:~$ sudo cp tomcat8 tomcat8.default
 ```
 
-* Editar el archivo **/etc/default/tomcat8** :
+* Modificar el archivo de configuración de variables de entorno de Tomcat 8 :
 
 ```console
 ubuntu_user@ubuntu:~$ sudo nano /etc/default/tomcat8
 ```
 
-* Agregar las siguientes variables de entorno:
+* Incluir en el archivo las siguientes variables de entorno:
+
+##### JAVA_OPTS : 
 ```sh
-JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF-8 -Xmx2048m -Xms1024m -Djava.awt.headless=true -XX:+UseConcMarkSweepGC"
-
+JAVA_OPTS="-Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Dfile.encoding=UTF-8 -Xmx2048m -Xms1024m 
+-Djava.awt.headless=true -XX:+UseConcMarkSweepGC"
+```
+##### AUTHBIND : 
+```sh
 AUTHBIND=yes
-
+```
+##### umask : 
+```sh
 umask 0002
 ```
-* La variable `JAVA_OPTS`: 
-
-Los argumentos `-Xmx0000m -Xms0000m` indican cual es el rango, de en terminos de cantidad, que se le asignará a JAVA para ejecutar las aplicaciones, donde:
-   `-Xmx0000m` : Indica el rango mayor de RAM ha usar. 
-   `-Xms0000m` : Indica el rango menor de RAM ha usar.
-<br/>
-<br>
-     Ejemplo: 
-      ```
-      -Xmx2048m -Xms1024m
-      ```
-     Indica que se empleará 1Gib como mínimo, hasta un máximo de 2Gib.<br/>
-
-_Nota: La cantidad asignar varía en función a la cantidad de recursos que posee el ordenador_
-<br/><br>
-
-* Variable `AUTHBIND` : 
-Permite al usuario **tomcat8** utilizar puertos de red que requieran privilegios de administrator (puertos menores a 1024).
-<br><br>
-* Comando `umask 0002` : Permite cambiar los permisos de creación de archivos del usuario **tomcat8**. Esto permíte que los archivos creados podrán ser leídos y escritos tanto por el usuario **tomcat8**, como por los usuarios que se encuentren dentro del grupo **tomcat8**.
-<br>
-<br>
-<br>
 
 * El archivo debe quedar se la siguiente forma:
 
@@ -147,60 +132,59 @@ umask 0002
 
 ```
 
-* Guardar **(CTRL+O)** y salir del editor **(CTRL+X)** .
+_Para guarde los cambios con las teclas **CTRL-o** seguido de la tecla **ENTER**. Para cerrar el editor de texto presionar las teclas **CTRL-x**_
 
-#### Crear los archivos '80' y '443' en el directorio /etc/default/byport/
+***
+
+#### Configurar puerto 80 y 443 con authbind
 
 * Crear archivos **80** y **443**
 
 ```console
-ubuntu_user@ubuntu:~$ sudo touch /etc/authbind/byport/80
-ubuntu_user@ubuntu:~$ sudo touch /etc/authbind/byport/443
+ubuntu_user@ubuntu:~$ cd/etc/authbind/byport/
+ubuntu_user@ubuntu:~$ sudo touch 80
+ubuntu_user@ubuntu:~$ sudo touch 443
 ```
 
-* Cambiar permisos: 
+* Cambiar permisosde los archivos **80** y **443**: 
 
 ```console
-ubuntu_user@ubuntu:~$ sudo chmod 0755 /etc/authbind/byport/80
-ubuntu_user@ubuntu:~$ sudo chmod 0755 /etc/authbind/byport/443
+ubuntu_user@ubuntu:~$ sudo chmod 0755 80
+ubuntu_user@ubuntu:~$ sudo chmod 0755 443
 
 ```
 * Cambiar usuario y grupo de asignación:
 
 ```console
-ubuntu_user@ubuntu:~$ sudo chown tomcat8:tomcat8 /etc/authbind/byport/80
-ubuntu_user@ubuntu:~$ sudo chown tomcat8:tomcat8 /etc/authbind/byport/443
-
+ubuntu_user@ubuntu:~$ sudo chown tomcat8:tomcat8 80
+ubuntu_user@ubuntu:~$ sudo chown tomcat8:tomcat8 443
 ```
 
-* Validar resultados:
+* Validar la creación de los archivos resultados:
 
 ```console
-ubuntu_user@ubuntu:~$ ls -lah /etc/authbind/byport/
+ubuntu_user@ubuntu:~$ ls -lah
 ```
 
-Se muestra en consola lo siguiente:
+* Se muestra en consola lo siguiente:
 
 ```console
   -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:33 443
   -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:32 80
 ```
+***
 
-#### Editar el archivo __server.xml__ y ubicar el conector para el puerto 8080 para cambiarlo a puerto 80 debe quedar como el siguiente codigo:
+#### Configurar puertos 80 y 443 en Tomcat8
 
-* Hacer copia de respaldo del archivo **server.xml** con nombre **server.xml.default**. Debe tener en cuenta que hay veces en donde el archivo de configuración del servidor de Tomcat8 cambia, por lo que puede estar alojado en **/etc/tomcat8/server.xml** o **/var/lib/tomcat8/conf/server.xml**.
-
-* En caso de que e
+* Hacer copia de seguridad del archivo **server.xml**:
 ```console 
-ubuntu_user@ubuntu:~$ sudo cp /etc/tomcat8/server.xml /etc/tomcat8/server.xml.default
-ubuntu_user@ubuntu:~$ sudo nano /etc/tomcat8/server.xml
+ubuntu_user@ubuntu:~$ cd /etc/tomcat8/
+ubuntu_user@ubuntu:~$ sudo cp server.xml server.xml.default
 ```
-
-```console 
-ubuntu_user@ubuntu:~$ sudo cp /var/lib/tomcat8/conf/server.xml /var/lib/tomcat8/conf/server.xml.default
-ubuntu_user@ubuntu:~$ sudo nano /var/lib/tomcat8/conf/server.xml
+* Editar el archivo **server.xml**:
+```console
+ubuntu_user@ubuntu:~$ sudo nano server.xml
 ```
-
 * Ubicar el siguiente conector:
 
 ```xml
@@ -223,41 +207,10 @@ ubuntu_user@ubuntu:~$ sudo nano /var/lib/tomcat8/conf/server.xml
                URIEncoding="UTF-8"
                redirectPort="443" />
 ```
-* Guardar **(CTRL+O)** y salir del editor **(CTRL+X)** .
-
-#### Política de Seguridad
+_Para guarde los cambios con las teclas **CTRL-o** seguido de la tecla **ENTER**. Para cerrar el editor de texto presionar las teclas **CTRL-x**_
 
 
-* Crear archivo **05dspace.policy** dentro del directorio /etc/tomcat8/**policy.d/**:
-
-```console
-ubuntu_user@ubuntu:~$ sudo nano /etc/tomcat8/policy.d/05dspace.policy
-```
-
-* Agregar el siguiente fragmento de código:
-
-```sh
-grant codeBase "file:/dspace/-" {
-  permission java.security.AllPermission;
-};
-grant codeBase "file:/tmp/-" {
-  permission java.security.AllPermission;
-};
-```
-Nota: La dirección que se menciona en **file:/dspace** hace referencia a la ubicación del directorio dspace base **(/dspace)**, por lo tanto si tu carpeta base se encuentra en otra dirección se deberá cambiar en la política.
-
-* Guardar **(CTRL+O)** y salir del editor Nano **(CTRL+X)**
-
-***
-
-* Cambiar usuario y grupo propietario del archivo **05dspace.policy** :
-
-```console
-ubuntu_user@ubuntu:~$ sudo chown root:tomcat8 /etc/tomcat8/policy.d/05dspace.policy
-ubuntu_user@ubuntu:~$ sudo chmod 640 /etc/tomcat8/policy.d/05dspace.policy
-```
-
-* Agregar al usuario **dspace** dentro del grupo **tomcat8** :
+* Incluir el usuario **dspace** en el grupo **tomcat8** :
 
 ```console
 ubuntu_user@ubuntu:~$ sudo usermod -aG tomcat8 dspace
@@ -267,12 +220,12 @@ ubuntu_user@ubuntu:~$ sudo usermod -aG tomcat8 dspace
 ```console
 ubuntu_user@ubuntu:~$ groups dspace
 ```
-Se muestra en consola lo siguiente:
+* Se muestra en consola lo siguiente:
 ```console
 dspace : dspace tomcat8
 ```
 
-* Agregar al usuario **tomcat8** dentro del grupo **dspace**
+* Incluir el usuario **tomcat8** en el grupo **dspace**
 ```console
 ubuntu_user@ubuntu:~$ sudo usermod -aG dspace tomcat8
 ```
@@ -286,7 +239,7 @@ Se muestra en consola lo siguiente:
 ```console
 tomcat8 : tomcat8 dspace
 ```
-
+***
 #### Iniciar el Tomcat8 :
 
 ```console
