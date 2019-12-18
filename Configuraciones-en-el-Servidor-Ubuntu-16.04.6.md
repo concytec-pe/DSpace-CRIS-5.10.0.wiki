@@ -9,12 +9,14 @@ ubuntu_user@ubuntu:~$ sudo apt-get update
 ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes upgrade
 ```
 * Crear cuenta Unix **dspace**:
+<br>
 
 ```console
 ubuntu_user@ubuntu:~$ sudo useradd -m dspace
 ubuntu_user@ubuntu:~$ sudo passwd dspace 
 ```
+***
 _Contraseña: dspace_
 <br>
-_Nota: Las credenciales del usuario dspace deben definidas a criterio del implementador_
+_Nota: Las credenciales del usuario dspace deben definidas a criterio del implementador._
 ***
