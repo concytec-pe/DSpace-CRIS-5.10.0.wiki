@@ -1,7 +1,7 @@
-##### [Preparación del servidor Ubuntu](https://github.com/concytec-pe/DSpace/wiki/Preparaci%C3%B3n-del-servidor-Ubuntu) \ Instalación y Configuración de Apache Tomca 8
+##### [Preparación del servidor Ubuntu](https://github.com/concytec-pe/DSpace/wiki/Preparaci%C3%B3n-del-servidor-Ubuntu) \ Instalación y Configuración de Apache Tomcat 8
 <br>
 
-### Instalación Básica
+### Instalación
 
 * Descargar e Instalar Tomcat 8:
 
@@ -37,8 +37,9 @@ Dec 17 10:11:42 degc-svr2018 systemd[1]: Started LSB: Start Tomcat..
 
 ```
 ***
+### Configuración
 
-### Preparar puertos 80 y 443 para que Apache Tomcat8 pueda usarlos
+#### Configuración de Variables de Entorno de Tomcat8
 
 * Apagar el Tomcat:
 
@@ -136,7 +137,7 @@ _Para guarde los cambios con las teclas **CTRL-o** seguido de la tecla **ENTER**
 
 ***
 
-#### Configurar puerto 80 y 443 con authbind
+#### Configurar Tomcat8 para que use los puertos 80 y 443
 
 * Crear archivos **80** y **443**
 
@@ -173,8 +174,6 @@ ubuntu_user@ubuntu:~$ ls -lah
   -rwxr-xr-x 1 tomcat8 tomcat8    0 Pet  18 09:32 80
 ```
 ***
-
-#### Configurar puertos 80 y 443 en Tomcat8
 
 * Hacer copia de seguridad del archivo **server.xml**:
 ```console 
