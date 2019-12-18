@@ -8,13 +8,13 @@
 ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install maven
 ```
 
-* Verificar instalación:
+* Ingresar el siguiente comando para validar la instalación:
 
 ```console
 ubuntu_user@ubuntu:~$ mvn -version
 ```
 
-Se muestra en consola lo siguiente:
+* Se muestra en consola lo siguiente:
 
 ```console
   Apache Maven 3.5.2
@@ -36,13 +36,13 @@ Se muestra en consola lo siguiente:
 ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install ant
 ```
 
-* Verificación:
+* Ingresar el siguiente comando para validar la instalación:
 
 ```console
 ubuntu_user@ubuntu:~$ ant -version
 ```
 
-Se muestra en consola lo siguiente:
+* Se muestra en consola lo siguiente:
 
 ```console
 Apache Ant(TM) version 1.10.3 compiled on July 19 2018
