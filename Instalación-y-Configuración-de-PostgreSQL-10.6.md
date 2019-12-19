@@ -34,7 +34,7 @@ postgres@ubuntu:~$ exit
 
 ***
 
-### Cambiar permisos de usuarios de base de datos a solo _trust_:
+### Configuración:
 
 ```console
 ubuntu_user@ubuntu:~$ sudo sed -i 's/ident/trust/' /etc/postgresql/10/main/pg_hba.conf
