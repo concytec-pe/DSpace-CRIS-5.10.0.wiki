@@ -1,4 +1,4 @@
-##### [Menú Principal](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10) / Preparación del servidor Ubuntu
+##### [Menú Principal](https://github.com/concytec-pe/DSpace/wiki) / Preparación del servidor Ubuntu
 <br>
 
 ## Contenido:
