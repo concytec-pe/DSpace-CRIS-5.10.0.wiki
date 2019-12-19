@@ -1,6 +1,7 @@
 ##### [Preparación del servidor Ubuntu](https://github.com/concytec-pe/DSpace/wiki/Preparaci%C3%B3n-del-servidor-Ubuntu) \ Instalación y Configuración de PostgreSQL 10.6
 <br>
 
+### Instalación
 * Descargar e Instalar PostgreSQL
 
 ```console
@@ -31,7 +32,7 @@ psql (PostgreSQL) 10.6 (Ubuntu 10.6-0ubuntu.18.04.1)
 postgres@ubuntu:~$ exit
 ```
 
-#### Cambiar permisos de usuarios de base de datos a solo _trust_:
+### Cambiar permisos de usuarios de base de datos a solo _trust_:
 
 ```console
 ubuntu_user@ubuntu:~$ sudo sed -i 's/ident/trust/' /etc/postgresql/10/main/pg_hba.conf
@@ -40,7 +41,7 @@ ubuntu_user@ubuntu:~$ sudo sed -i 's/peer/trust/' /etc/postgresql/10/main/pg_hba
 ```
 _**Nota**: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando
 con la versión **10**_
-
+<br><br>
 * Abrir el editor para validar las modificaciones:
 
 ```console
@@ -88,8 +89,7 @@ postgres@ubuntu:~$ echo "local dspace dspace md5" >> /etc/postgresql/10/main/pg_
 ```
 _**Nota**: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando_
 _con la versión 10_
-
-
+<br><br>
 * Editar el archivo **postgresql.conf**, ubicar la variable _max_connections_ y cambiar su valor a _300_ conexiones:
 
 ```console
@@ -97,8 +97,7 @@ postgres@ubuntu:~$ nano /etc/postgresql/10/main/postgresql.conf
 ```
 _**Nota**: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando
 con la versión **10**_
-
-
+<br><br>
 * El archivo debe tener las siguientes caracteristicas:
 
 ```sh
@@ -129,11 +128,11 @@ unix_socket_directories = '/var/run/postgresql' # comma-separated list of dire$
 postgres@ubuntu:~$ exit
 ```
 
-* Reiniciar el PostgreSQL
+* Reiniciar el servicio de PostgreSQL 10
 ```console
 ubuntu_user@ubuntu:~$ sudo service postgresql restart
 ```
-
+### Creación del usuario de base de datos "dspace"
 * Iniciar sesión con usuario **postgres** :
 ```console
 ubuntu_user@ubuntu:~$ sudo su postgres
@@ -153,8 +152,11 @@ Confirmar contraseña:
 ```console
 Enter it again: dspace
 ```
+_**Nota\: **Las credenciales pueden variar según a criterio del implementador_
 
-* Crear nueva base de datos de nombre **dspace**:
+### Creación de la base de datos "dspace":
+
+* Crear nueva base de datos con el nombre **dspace**:
 
 ```console
 postgres@ubuntu:~$ createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
@@ -164,7 +166,7 @@ postgres@ubuntu:~$ createdb --username=postgres --owner=dspace --encoding=UNICOD
 ```console
 postgres@ubuntu:~$ psql -U postgres dspace -c "CREATE EXTENSION pgcrypto;"
 ```
-Se mostrará lo siguiente:
+* Se mostrará lo siguiente:
 ```console
 CREATE EXTENSION
 ```
