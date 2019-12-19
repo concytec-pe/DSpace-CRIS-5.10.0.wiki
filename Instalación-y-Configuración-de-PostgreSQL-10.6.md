@@ -95,8 +95,8 @@ _con la versión 10_
 ```console
 postgres@ubuntu:~$ nano /etc/postgresql/10/main/postgresql.conf
 ```
-Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando
-con la versión **10**
+_Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando
+con la versión **10**_
 
 
 * El archivo debe tener las siguientes caracteristicas:
