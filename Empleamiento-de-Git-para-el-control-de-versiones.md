@@ -12,7 +12,7 @@ ubuntu_user@ubuntu:~$ sudo apt-get --assume-yes install git
 ubuntu_user@ubuntu:~$ git --version
 ```
 
-Se muestra en consola lo siguiente:
+* Se muestra en consola lo siguiente:
 ```console
 git version 2.17.1
 ```
