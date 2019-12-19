@@ -19,7 +19,7 @@ ubuntu_user@ubuntu:~$ sudo su postgres
 postgres@ubuntu:~$ psql -V
 ```
 
-Se muestra en consola lo siguiente:
+* Se muestra en consola lo siguiente:
 
 ```console
 psql (PostgreSQL) 10.6 (Ubuntu 10.6-0ubuntu.18.04.1)
