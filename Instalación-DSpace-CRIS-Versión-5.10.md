@@ -207,7 +207,7 @@ Administrator account created
 
 ***
 
-### Cargar entidades CRIS:
+### Cargar archivo de configuración de entidades CRIS:
 
 * Ejecutar el siguiente comando para cargar el archivo de configuración CRIS:
 ```console
