@@ -153,7 +153,7 @@ Total time: 16 seconds
 
 ```
 
-_**Nota:** Después de que se muestre el mensaje BUILD SUCCESS se creará dentro de carpeta 'dspace', ubicada en la raíz, todos los componentes necesarios para el funcionamiento del DSpaceCRIS_
+_**Nota:** Después de que se muestre el mensaje BUILD SUCCESS se creará dentro de carpeta **dspace**, ubicada en la raíz, todos los componentes necesarios para el funcionamiento del DSpaceCRIS_
 
 ***
 
