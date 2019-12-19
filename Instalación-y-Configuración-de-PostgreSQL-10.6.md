@@ -1,6 +1,15 @@
 ##### [Preparación del servidor Ubuntu](https://github.com/concytec-pe/DSpace/wiki/Preparaci%C3%B3n-del-servidor-Ubuntu) \ Instalación y Configuración de PostgreSQL 10.6
 <br>
 
+### Índice
+
+1. [Instalación](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-10.6/_edit#instalaci%C3%B3n)
+2. [Configuración](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-10.6/_edit#configuraci%C3%B3n)
+3. [Creación de la base de datos "dspace"](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-10.6/_edit#creaci%C3%B3n-de-la-base-de-datos-dspace)
+4. [Creación del usuario de base de datos "dspace"](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-10.6/_edit#creaci%C3%B3n-de-la-base-de-datos-dspace)
+
+***
+
 ### Instalación
 * Descargar e Instalar PostgreSQL
 
