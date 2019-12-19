@@ -172,20 +172,17 @@ _**Nota:** A continuación, solicitará el ingreso de determinados datos que se 
 
 * Ingresar el correo del administrador de DSpace:
 ```console
-E-mail address: dspace
+E-mail address: dspace@dspace.dspace
 ```
+
 * Ingresar el Primer Nombre del Administrador de DSpace
 ```console
 First name: dspace
 ```
+
 * Ingresar el Segundo Nombre del Administrador de DSpace
 ```console
 Last name: dspace
-```
-* Ingresar el idioma por defecto del la plataforma de administración de DSpace:
-```console
-Select one of the following languages: es,en
-Language: es
 ```
 
 * Ingresar la contraseña del administrador de DSpace:
@@ -208,7 +205,9 @@ Is the above data correct? (y or n): y
 Administrator account created
 ```
 
-#### Cargar entidades CRIS:
+***
+
+### Cargar entidades CRIS:
 
 * Ejecutar el siguiente comando para cargar el archivo de configuración CRIS:
 ```console
@@ -216,7 +215,7 @@ dspace@ubuntu:~$ sh dspace load-cris-configuration -f /dspace/etc/configuration-
 ```
 <br/>
 
-Se mostraá con salida:
+* Se mostraá con salida:
 ```console
 Build research object - journals
 Build research object - events
@@ -229,26 +228,36 @@ Please relaunch the script... founded a transaction commit operation to save Res
 dspace@ubuntu:~$ sh dspace load-cris-configuration -f /dspace/etc/configuration-tool-concytec.xls`
 ```
 
-#### Agregar Esquema Thesis
+***
+
+### Agregar Esquema Thesis
 
 * Ejecutar el siguiente comando para cargar el esquema Thesis:
 ```console
 dspace@ubuntu:~$ sh dspace registry-loader -metadata /dspace/config/registries/thesis-types.xml
 ```
 
-#### Agregar metadatos adicionales de Dublic Core
+***
+
+### Agregar metadatos adicionales al esquema Dublin Core
 
 * Ejecutar el siguiente comando para cargar metadatos adicionales a Dublin Core:
 ```console
 dspace@ubuntu:~$ sh dspace registry-loader -metadata /dspace/config/registries/dc-addon-types.xml
 ```
 
+***
 
-#### Agregar Vistas al directorio /var/lib/tomcat8/**webapps**:
+### Desplegar DSpaceCRIS en Apache Tomcat8:
 
 * Salir del usuario **dspace**:
 ```console
 dspace@ubuntu:~$ exit
+```
+
+_**Nota:** El servicio de Apache Tomcat8 debe estar apagado para poder continuar_
+```console
+ubuntu_user@ubuntu:~$ sudo service tomcat8 stop
 ```
 
 * Ubicarse en el directorio /var/lib/tomcat8/**webapps*:
@@ -258,32 +267,35 @@ ubuntu_user@ubuntu:~$ cd /var/lib/tomcat8/webapps/
 
 * Eliminar el directorio existente **ROOT**
 ```console
-ubuntu_user@ubuntu:~$ sudo rm -dfrv ROOT/
+ubuntu_user@ubuntu:~$ sudo mv ROOT ROOT.old
 ```
-* Crear enlace simbólico para del directorio /dspace/webapps/**jspui** con el nombre de **ROOT**:
+
+* Crear enlace simbólico para del directorio **jspui** con el nombre de **ROOT**:
 ```console
 ubuntu_user@ubuntu:~$ sudo ln -s /dspace/webapps/jspui /var/lib/tomcat8/webapps/ROOT
 ```
 
-* Crear enlace simbólico para del directorio /dspace/webapps/**oai** con el nombre de **oai**:
+* Crear enlace simbólico para del directorio **oai** con el nombre de **oai**:
 ```console
 ubuntu_user@ubuntu:~$ sudo ln -s /dspace/webapps/oai /var/lib/tomcat8/webapps/oai
 ```
 
-* Crear enlace simbólico para del directorio /dspace/webapps/**solr** con el nombre de **solr**:
+* Crear enlace simbólico para del directorio **solr** con el nombre de **solr**:
 ```console
 ubuntu_user@ubuntu:~$ sudo ln -s /dspace/webapps/solr /var/lib/tomcat8/webapps/solr
 ```
 
-#### Iniciar tomcat8 y abrir navegador: iniciar Tomcat8 y ver Logs:
+***
+
+### Iniciar tomcat8 y abrir navegador: iniciar Tomcat8 y ver Logs:
 
 ```console
 ubuntu_user@ubuntu:~$ sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out
 ```
 
-#### Ver Logs del Dspace:
+* Visualizar Logs de estado del despliege del DspaceCRIS:
 
-Nota: El procedimiento demora cierto tiempo, cuando la ultima linea sea similar a la de abajo entonces habrá iniciado el tomcat8
+_**Nota:** El procedimiento demora cierto tiempo, cuando la ultima linea sea similar a la de abajo entonces habrá iniciado el tomcat8_
 
 ```console
 log4j:WARN No appenders could be found for logger (org.dspace.servicemanager.DSpaceKernelInit).
