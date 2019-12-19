@@ -11,7 +11,7 @@
 ## Instalación
 
 1. [Preparación del servidor Ubuntu](Preparación-del-servidor-Ubuntu)
-1. [Instalación de DSpace](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS)
+1. [Instalación de DSpaceCRIS](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS)
 
 ## Configuración
 
