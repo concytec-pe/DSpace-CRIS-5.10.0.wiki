@@ -10,6 +10,8 @@
 7. [Agregar metadatos adicionales al esquema Dublin Core](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#7-agregar-metadatos-adicionales-al-esquema-dublin-core)
 8. [Desplegar DSpaceCRIS en Apache Tomcat8](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#8-desplegar-dspacecris-en-apache-tomcat8)
 
+***
+
 ### 1. Descargar directorio fuente de DSpaceCRIS:
 
 * Ingresar con el usuario **dspace** <br/>
