@@ -1,6 +1,7 @@
 ## Instalación del DSpace CRIS 5.10
 
-#### Descargar Dspace CRIS 5.10 
+
+### Descargar directorio fuente:
 
 * Ingresar con el usuario **dspace** <br/>
 ```console
