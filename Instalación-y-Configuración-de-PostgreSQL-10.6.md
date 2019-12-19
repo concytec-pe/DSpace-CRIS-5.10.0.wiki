@@ -42,8 +42,10 @@ postgres@ubuntu:~$ exit
 ```
 
 ***
-
+_**Nota**: Cabe destacar que apartir de este punto la guía de **Instalación y Configuración de PostgreSQL 10.6** también aplica para la Versión **9.5** de PostgreSQL_
+<br>
 ### Configuración:
+
 
 ```console
 ubuntu_user@ubuntu:~$ sudo sed -i 's/ident/trust/' /etc/postgresql/10/main/pg_hba.conf
