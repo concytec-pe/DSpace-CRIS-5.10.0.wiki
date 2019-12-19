@@ -38,8 +38,8 @@ ubuntu_user@ubuntu:~$ sudo sed -i 's/ident/trust/' /etc/postgresql/10/main/pg_hb
 ubuntu_user@ubuntu:~$ sudo sed -i 's/md5/trust/' /etc/postgresql/10/main/pg_hba.conf
 ubuntu_user@ubuntu:~$ sudo sed -i 's/peer/trust/' /etc/postgresql/10/main/pg_hba.conf
 ```
-Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando
-con la versión **10**
+_**Nota**: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando
+con la versión **10**_
 
 * Abrir el editor para validar las modificaciones:
 
@@ -86,7 +86,7 @@ ubuntu_user@ubuntu:~$ sudo su postgres
 ```console
 postgres@ubuntu:~$ echo "local dspace dspace md5" >> /etc/postgresql/10/main/pg_hba.conf
 ```
-_Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando_
+_**Nota**: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando_
 _con la versión 10_
 
 
@@ -95,7 +95,7 @@ _con la versión 10_
 ```console
 postgres@ubuntu:~$ nano /etc/postgresql/10/main/postgresql.conf
 ```
-_Nota: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando
+_**Nota**: La dirección del directorio varía según la versión de PostgreSQL, en esta caso se esta trabajando
 con la versión **10**_
 
 
