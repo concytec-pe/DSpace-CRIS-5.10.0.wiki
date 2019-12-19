@@ -4,7 +4,7 @@
 2. [Instalación del OpenJDK 8](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-del-OpenJDK-8)
 3. [Instalación de Apache Maven y Apache Ant](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-de-Apache-Maven-y-Apache-Ant)
 4. [Instalación y Configuración de Apache Tomca8](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-Apache-Tomca-8)
-5. [Instalación y Configuración de PostgreSQL 9.5](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-9.5)
+5. [Instalación y Configuración de PostgreSQL 10.6](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-9.5)
 6. [Instalación y Configuración del Servidor de Correos PostFix \[EN DESARROLLO\]](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-del-Servidor-de-Correos-PostFix-%5BEN-DESARROLLO%5D)
 7. [Empleamiento de Git](https://github.com/concytec-pe/DSpace/wiki/Empleamiento-de-Git-para-el-control-de-versiones)
 
