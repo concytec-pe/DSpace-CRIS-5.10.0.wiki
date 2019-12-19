@@ -3,8 +3,8 @@
 
 ### Índice
 
-1. [Instalación](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-10.6/_edit#instalaci%C3%B3n)
-2. [Configuración](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-10.6/_edit#configuraci%C3%B3n)
+1. [Instalación](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-10.6#instalaci%C3%B3n)
+2. [Configuración](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-10.6#configuraci%C3%B3n)
 3. [Creación del usuario de base de datos "dspace"](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-10.6#creaci%C3%B3n-del-usuario-de-base-de-datos-dspace)
 4. [Creación de la base de datos "dspace"](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-10.6#creaci%C3%B3n-de-la-base-de-datos-dspace)
 
