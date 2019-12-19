@@ -1,6 +1,17 @@
 ##### [Menú Principal](https://github.com/concytec-pe/DSpace/wiki) / Instalación DSpace CRIS Versión 5.10
+### Índice
 
-### Descargar directorio fuente de DSpaceCRIS:
+1. [Descargar directorio fuente de DSpaceCRIS](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#descargar-directorio-fuente-de-dspacecris)
+2. [Compilar DspaceCRIS empleado Apache Maven](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#compilar-dspacecris-empleado-apache-maven)
+3. [Construir DspaceCRIS desde el directorio fuente](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#construir-dspacecris-desde-el-directorio-fuente)
+4. [Crear usuario administrador del sistemas DSpaceCRIS](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#crear-usuario-administrador-del-sistemas-dspacecris)
+5. [Cargar archivo de configuración de entidades CRIS](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#cargar-archivo-de-configuraci%C3%B3n-de-entidades-cris)
+6. [Agregar Esquema Thesis](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#agregar-esquema-thesis)
+7. [Agregar metadatos adicionales al esquema Dublin Core](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#agregar-metadatos-adicionales-al-esquema-dublin-core)
+8. [Desplegar DSpaceCRIS en Apache Tomcat8](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#desplegar-dspacecris-en-apache-tomcat8)
+
+<br>
+### 1. Descargar directorio fuente de DSpaceCRIS:
 
 * Ingresar con el usuario **dspace** <br/>
 ```console
@@ -19,7 +30,7 @@ dspace@ubuntu:~$ git clone https://github.com/concytec-pe/DSpace.git dspace-src
 
 ***
 
-### Compilar DspaceCRIS empleado Apache Maven
+### 2. Compilar DspaceCRIS empleado Apache Maven
 
 * Ubicarse dentro del directorio _**dspace-src**_
 ```console
@@ -89,7 +100,7 @@ dspace@ubuntu:~$ exit
  
 ***
 
-### Construir DspaceCRIS desde el directorio fuente
+### 3. Construir DspaceCRIS desde el directorio fuente
 
 * Crear el directorio base de nombre **dspace** en la raíz del sistema :
 ```console
@@ -157,7 +168,7 @@ _**Nota:** Después de que se muestre el mensaje BUILD SUCCESS se creará dentro
 
 ***
 
-### Crear usuario administrador del sistemas DSpaceCRIS
+### 4. Crear usuario administrador del sistemas DSpaceCRIS
 
 * Ubicarse en el directorio **bin** dentro del directorio base de DSpace **(/dspace)**:
 ```console
@@ -207,7 +218,7 @@ Administrator account created
 
 ***
 
-### Cargar archivo de configuración de entidades CRIS:
+### 5. Cargar archivo de configuración de entidades CRIS:
 
 * Ejecutar el siguiente comando para cargar el archivo de configuración CRIS:
 ```console
@@ -230,7 +241,7 @@ dspace@ubuntu:~$ sh dspace load-cris-configuration -f /dspace/etc/configuration-
 
 ***
 
-### Agregar Esquema Thesis
+### 6. Agregar Esquema Thesis
 
 * Ejecutar el siguiente comando para cargar el esquema Thesis:
 ```console
@@ -239,7 +250,7 @@ dspace@ubuntu:~$ sh dspace registry-loader -metadata /dspace/config/registries/t
 
 ***
 
-### Agregar metadatos adicionales al esquema Dublin Core
+### 7. Agregar metadatos adicionales al esquema Dublin Core
 
 * Ejecutar el siguiente comando para cargar metadatos adicionales a Dublin Core:
 ```console
@@ -248,7 +259,7 @@ dspace@ubuntu:~$ sh dspace registry-loader -metadata /dspace/config/registries/d
 
 ***
 
-### Desplegar DSpaceCRIS en Apache Tomcat8:
+### 8. Desplegar DSpaceCRIS en Apache Tomcat8:
 
 * Salir del usuario **dspace**:
 ```console
