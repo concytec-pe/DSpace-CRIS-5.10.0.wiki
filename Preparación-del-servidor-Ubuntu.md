@@ -1,5 +1,4 @@
 ##### [Menú Principal](https://github.com/concytec-pe/DSpace/wiki) / Preparación del servidor Ubuntu
-<br>
 
 ## Contenido:
 
