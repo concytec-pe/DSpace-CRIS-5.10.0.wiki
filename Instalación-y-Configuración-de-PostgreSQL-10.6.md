@@ -32,6 +32,8 @@ psql (PostgreSQL) 10.6 (Ubuntu 10.6-0ubuntu.18.04.1)
 postgres@ubuntu:~$ exit
 ```
 
+***
+
 ### Cambiar permisos de usuarios de base de datos a solo _trust_:
 
 ```console
@@ -74,7 +76,6 @@ host    all             all             ::1/128                 trust
 #host    replication     all             127.0.0.1/32            trust
 #host    replication     all             ::1/128                 trust
 ```
-
 
 * Ingresar temporalmente con el usuario **postgres** :
 
@@ -132,6 +133,9 @@ postgres@ubuntu:~$ exit
 ```console
 ubuntu_user@ubuntu:~$ sudo service postgresql restart
 ```
+
+***
+
 ### Creación del usuario de base de datos "dspace"
 * Iniciar sesión con usuario **postgres** :
 ```console
@@ -153,6 +157,8 @@ Confirmar contraseña:
 Enter it again: dspace
 ```
 _**Nota\: **Las credenciales pueden variar según a criterio del implementador_
+
+***
 
 ### Creación de la base de datos "dspace":
 
