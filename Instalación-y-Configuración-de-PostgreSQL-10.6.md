@@ -137,6 +137,7 @@ ubuntu_user@ubuntu:~$ sudo service postgresql restart
 ***
 
 ### Creación del usuario de base de datos "dspace"
+
 * Iniciar sesión con usuario **postgres** :
 ```console
 ubuntu_user@ubuntu:~$ sudo su postgres
@@ -152,18 +153,17 @@ Se mostrará lo siguiente y se deberá agregar la contraseña del nuevo:
 Enter password for new role: dspace
 ```
 
-Confirmar contraseña:
+* Confirmar contraseña:
 ```console
 Enter it again: dspace
 ```
-_**Nota\: **Las credenciales pueden variar según a criterio del implementador_
+_**Nota:**Las credenciales pueden variar según a criterio del implementador_
 
 ***
 
 ### Creación de la base de datos "dspace":
 
 * Crear nueva base de datos con el nombre **dspace**:
-
 ```console
 postgres@ubuntu:~$ createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
 ```
@@ -172,13 +172,13 @@ postgres@ubuntu:~$ createdb --username=postgres --owner=dspace --encoding=UNICOD
 ```console
 postgres@ubuntu:~$ psql -U postgres dspace -c "CREATE EXTENSION pgcrypto;"
 ```
+
 * Se mostrará lo siguiente:
 ```console
 CREATE EXTENSION
 ```
 
 * Salir del usuario **postgres**:
-
 ```console
 postgres@ubuntu:~$ exit
 ```
