@@ -27,7 +27,7 @@ psql (PostgreSQL) 10.6 (Ubuntu 10.6-0ubuntu.18.04.1)
 
 * Salir del usuario PostgreSQL
 
-```
+```console
 postgres@ubuntu:~$ exit
 ```
 
