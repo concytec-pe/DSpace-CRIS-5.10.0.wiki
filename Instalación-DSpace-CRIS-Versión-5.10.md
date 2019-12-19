@@ -8,9 +8,8 @@
 5. [Cargar archivo de configuración de entidades CRIS](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#cargar-archivo-de-configuraci%C3%B3n-de-entidades-cris)
 6. [Agregar Esquema Thesis](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#agregar-esquema-thesis)
 7. [Agregar metadatos adicionales al esquema Dublin Core](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#agregar-metadatos-adicionales-al-esquema-dublin-core)
-8. [Desplegar DSpaceCRIS en Apache Tomcat8](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#desplegar-dspacecris-en-apache-tomcat8)
+8. [Desplegar DSpaceCRIS en Apache Tomcat8](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-DSpace-CRIS-Versi%C3%B3n-5.10#8-desplegar-dspacecris-en-apache-tomcat8)
 
-<br>
 ### 1. Descargar directorio fuente de DSpaceCRIS:
 
 * Ingresar con el usuario **dspace** <br/>
