@@ -1,6 +1,6 @@
 ##### [Menú Principal](https://github.com/concytec-pe/DSpace/wiki) / Instalación DSpace CRIS Versión 5.10
 
-### Descargar directorio fuente:
+### Descargar directorio fuente de DSpaceCRIS:
 
 * Ingresar con el usuario **dspace** <br/>
 ```console
