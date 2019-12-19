@@ -6,34 +6,30 @@
 ```console
 ubuntu_user@ubuntu:~$ sudo su dspace
 ```
-<br/>
 
 * Ubicarse en el directorio personal del usuario **dspace**<br/>
 ```console
 dspace@ubuntu:~$ cd ~
 ```
-<br/>
 
-* Clonar el repositorio y renombrar el directorio contenedor con el nombre _dspace-src_<br/>
+* Clonar el repositorio y renombrar el directorio contenedor con el nombre _**dspace-src**_<br/>
 ```console
 dspace@ubuntu:~$ git clone https://github.com/concytec-pe/DSpace.git dspace-src
 ```
-<br/>
 
+***
 
-#### Compilar Dspace con Maven
+### Compilar DspaceCRIS empleado Apache Maven
 
-* Ubicarse dentro del directorio _dspace-src_<br/>
+* Ubicarse dentro del directorio _**dspace-src**_
 ```console
 dspace@ubuntu:~$ cd dspace-src
 ```
-<br/>
 
-* Compilar<br/>
+* Compilar
 ```console
 dspace@ubuntu:~$ mvn package -Dhttps.protocols=TLSv1.2
 ```
-<br/>
 
 * Una vez terminada la compilación se mostrará lo siguiente:
 
@@ -87,26 +83,26 @@ dspace@ubuntu:~$ mvn package -Dhttps.protocols=TLSv1.2
 ````
 
 * Salir del usuario **dspace**:
-```
+```console
 dspace@ubuntu:~$ exit
 ```
  
-#### Construir Dspace
+***
 
-* Crear el directorio base de nombre **dspace** en la raíz :
+### Construir DspaceCRIS desde el directorio fuente
+
+* Crear el directorio base de nombre **dspace** en la raíz del sistema :
 ```console
 ubuntu_user@ubuntu:~$ sudo mkdir /dspace
 ```
 
-* Cambiar permisos, de manera recursiva, donde el grupo y el usuario propiertario debe ser **dspace**:
+* Cambiar permisos, de manera recursiva, donde el grupo y el usuario propiertario deben ser **dspace**:
 
 ```console
 ubuntu_user@ubuntu:~$ sudo chown -R dspace:dspace /dspace
 ```
 
-#### Generar el dspace
-
-* Ingresar con usuario **dspace**:
+* Ingresar con el usuario **dspace**:
 ```console
 ubuntu_user@ubuntu:~$ sudo su dspace
 ```
@@ -120,7 +116,7 @@ dspace@ubuntu:~$ cd ~/dspace-src/dspace/target/dspace-installer/
 ```console
 dspace@ubuntu:~$ ant fresh_install
 ```
-Una vez terminada la construcción se mostrará lo siguiente:
+* Una vez terminada la construcción se mostrará lo siguiente:
 
 ```console
     [untar] Expanding: /dspace/config/GeoLite2-City.tar.gz into /dspace/config
@@ -157,10 +153,11 @@ Total time: 16 seconds
 
 ```
 
-_Nota: Después de que se muestre el mensaje BUILD SUCCESS se creará una carpeta 'dspace' por defecto en la raíz_
+_**Nota:** Después de que se muestre el mensaje BUILD SUCCESS se creará dentro de carpeta 'dspace', ubicada en la raíz, todos los componentes necesarios para el funcionamiento del DSpaceCRIS_
 
+***
 
-#### Crear usuario administrador de DSpace
+### Crear usuario administrador del sistemas DSpaceCRIS
 
 * Ubicarse en el directorio **bin** dentro del directorio base de DSpace **(/dspace)**:
 ```console
@@ -171,7 +168,7 @@ dspace@ubuntu:~$ cd /dspace/bin/
 ```console
 dspace@ubuntu:~$ sh dspace create-administrator
 ```
-Se mostrará la siguiente salida y se deberá ingresar los datos correspondientes:
+_**Nota:** A continuación, solicitará el ingreso de determinados datos que se especifícan en los siguientes enunciados. Los datos a ingresar deben ser personalizados a criterios de la institución o implementador_
 
 * Ingresar el correo del administrador de DSpace:
 ```console
