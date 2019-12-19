@@ -287,15 +287,19 @@ ubuntu_user@ubuntu:~$ sudo ln -s /dspace/webapps/solr /var/lib/tomcat8/webapps/s
 
 ***
 
-### Iniciar tomcat8 y abrir navegador: iniciar Tomcat8 y ver Logs:
+* Iniciar servicio de Apache Tomcat8:
 
 ```console
-ubuntu_user@ubuntu:~$ sudo service tomcat8 start && sudo tail -f /var/log/tomcat8/catalina.out
+ubuntu_user@ubuntu:~$ sudo service tomcat8 start
 ```
 
 * Visualizar Logs de estado del despliege del DspaceCRIS:
 
-_**Nota:** El procedimiento demora cierto tiempo, cuando la ultima linea sea similar a la de abajo entonces habrá iniciado el tomcat8_
+_**Nota:** El procedimiento demora cierto tiempo, cuando la ultima linea sea similar a la de abajo entonces habrá iniciado el tomcat8. El resultado se final se visualizar en el navegador._
+
+```console
+ubuntu_user@ubuntu:~$ sudo tail -f /var/log/tomcat8/catalina.out
+```
 
 ```console
 log4j:WARN No appenders could be found for logger (org.dspace.servicemanager.DSpaceKernelInit).
