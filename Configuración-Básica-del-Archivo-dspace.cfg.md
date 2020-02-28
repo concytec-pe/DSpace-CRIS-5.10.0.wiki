@@ -1,0 +1,1 @@
+En esta sección trataremos algunos aspectos básicos de como personalizar el archivo de configuración de DSpace CRIS 5.10 __dspace.cfg__
