@@ -1,2 +1,2 @@
-##### [Menú Principal](https://github.com/concytec-pe/DSpace/wiki) / [Archivos de Configuración](https://github.com/concytec-pe/DSpace/wiki/Archivos-de-Configuraci%C3%B3n)
+##### [Menú Principal](https://github.com/concytec-pe/DSpace/wiki) / [Archivos de Configuración de DSpace CRIS 5.10](https://github.com/concytec-pe/DSpace/wiki/Archivos-de-Configuración-de-DSpace-CRIS-5.10)
 ### Índice
