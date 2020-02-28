@@ -18,6 +18,7 @@
 1. [Configuración de entidades CRIS](https://github.com/concytec-pe/DSpace/wiki/Configuraci%C3%B3n-de-entidades-CRIS)
 1. [Añadir entidad events](https://github.com/concytec-pe/DSpace/wiki/A%C3%B1adir-entidad-Events)
 1. [Configuración de Visualización y Estilos](Configuración-de-Visualización-y-Estilos) 
+1. [Archivos de Configuración]
 
 ## Migración de datos
 
