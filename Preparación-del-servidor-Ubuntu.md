@@ -7,8 +7,7 @@
 3. [Instalación de Apache Maven y Apache Ant](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-de-Apache-Maven-y-Apache-Ant)
 4. [Instalación y Configuración de Apache Tomcat 8](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-Apache-Tomcat-8)
 5. [Instalación y Configuración de PostgreSQL 10.6](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-PostgreSQL-10.6)
-6. [Instalación y Configuración del Servidor de Correos PostFix \[EN DESARROLLO\]](https://github.com/concytec-pe/DSpace/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-del-Servidor-de-Correos-PostFix-%5BEN-DESARROLLO%5D)
-7. [Empleamiento de Git](https://github.com/concytec-pe/DSpace/wiki/Empleamiento-de-Git-para-el-control-de-versiones)
+6. [Empleamiento de Git](https://github.com/concytec-pe/DSpace/wiki/Empleamiento-de-Git-para-el-control-de-versiones)
 
 Documentación basada en:
 * [SUNScholar DSpace Wiki](http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/Prepare_Ubuntu)
